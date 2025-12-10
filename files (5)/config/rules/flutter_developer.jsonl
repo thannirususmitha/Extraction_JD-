@@ -1,0 +1,50 @@
+{"pattern": "\\bFlutter\\b", "skill": "Flutter", "case_sensitive": false}
+{"pattern": "\\bFlutter\\s*development\\b", "skill": "Flutter Development", "case_sensitive": false}
+{"pattern": "\\bDart\\b", "skill": "Dart", "case_sensitive": false}
+{"pattern": "\\bWidget\\b", "skill": "Flutter Widgets", "case_sensitive": false}
+{"pattern": "\\bStatelessWidget\\b", "skill": "StatelessWidget", "case_sensitive": false}
+{"pattern": "\\bStatefulWidget\\b", "skill": "StatefulWidget", "case_sensitive": false}
+{"pattern": "\\bMaterial\\s*Design\\b", "skill": "Material Design", "case_sensitive": false}
+{"pattern": "\\bCupertino\\b", "skill": "Cupertino Widgets", "case_sensitive": false}
+{"pattern": "\\bFlutter\\s*SDK\\b", "skill": "Flutter SDK", "case_sensitive": false}
+{"pattern": "\\bBLoC\\b", "skill": "BLoC", "case_sensitive": true}
+{"pattern": "\\bflutter_bloc\\b", "skill": "flutter_bloc", "case_sensitive": false}
+{"pattern": "\\bRiverpod\\b", "skill": "Riverpod", "case_sensitive": false}
+{"pattern": "\\bProvider\\b", "skill": "Provider", "case_sensitive": false}
+{"pattern": "\\bGetX\\b", "skill": "GetX", "case_sensitive": false}
+{"pattern": "\\bMobX\\b", "skill": "MobX", "case_sensitive": false}
+{"pattern": "\\bstate\\s*management\\b", "skill": "State Management", "case_sensitive": false}
+{"pattern": "\\bGo\\s*Router\\b", "skill": "Go Router", "case_sensitive": false}
+{"pattern": "\\bAutoRoute\\b", "skill": "AutoRoute", "case_sensitive": false}
+{"pattern": "\\bDio\\b", "skill": "Dio", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"pattern": "\\bFirestore\\b", "skill": "Firestore", "case_sensitive": false}
+{"pattern": "\\bCloud\\s*Firestore\\b", "skill": "Cloud Firestore", "case_sensitive": false}
+{"pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false}
+{"pattern": "\\bHive\\b", "skill": "Hive Database", "case_sensitive": false}
+{"pattern": "\\bSharedPreferences\\b", "skill": "SharedPreferences", "case_sensitive": false}
+{"pattern": "\\bSecure\\s*Storage\\b", "skill": "Secure Storage", "case_sensitive": false}
+{"pattern": "\\bplatform\\s*channels\\b", "skill": "Platform Channels", "case_sensitive": false}
+{"pattern": "\\bMethod\\s*Channel\\b", "skill": "Method Channel", "case_sensitive": false}
+{"pattern": "\\bFlutter\\s*Web\\b", "skill": "Flutter Web", "case_sensitive": false}
+{"pattern": "\\bFlutter\\s*Desktop\\b", "skill": "Flutter Desktop", "case_sensitive": false}
+{"pattern": "\\bcross-platform\\b", "skill": "Cross-Platform Development", "case_sensitive": false}
+{"pattern": "\\bresponsive\\s*design\\b", "skill": "Responsive Design", "case_sensitive": false}
+{"pattern": "\\bFlutter\\s*animation\\b", "skill": "Flutter Animations", "case_sensitive": false}
+{"pattern": "\\bTween\\b", "skill": "Tween Animations", "case_sensitive": false}
+{"pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false}
+{"pattern": "\\bwidget\\s*testing\\b", "skill": "Widget Testing", "case_sensitive": false}
+{"pattern": "\\bintegration\\s*testing\\b", "skill": "Integration Testing", "case_sensitive": false}
+{"pattern": "\\bMockito\\b", "skill": "Mockito", "case_sensitive": false}
+{"pattern": "\\bfreezed\\b", "skill": "Freezed", "case_sensitive": false}
+{"pattern": "\\bjson_serializable\\b", "skill": "json_serializable", "case_sensitive": false}
+{"pattern": "\\bRetrofit\\b", "skill": "Retrofit", "case_sensitive": false}
+{"pattern": "\\bPub\\.dev\\b", "skill": "Pub.dev", "case_sensitive": false}
+{"pattern": "\\bpubspec\\b", "skill": "pubspec.yaml", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Play\\b", "skill": "Google Play", "case_sensitive": false}
+{"pattern": "\\bApp\\s*Store\\b", "skill": "App Store", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bCodemagic\\b", "skill": "Codemagic", "case_sensitive": false}
+{"pattern": "\\bFastlane\\b", "skill": "Fastlane", "case_sensitive": false}

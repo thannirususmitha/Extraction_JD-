@@ -1,0 +1,40 @@
+{"pattern": "\\binformation\\s*security\\b", "skill": "Information Security", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*analyst\\b", "skill": "Security Analyst", "case_sensitive": false}
+{"pattern": "\\brisk\\s*assessment\\b", "skill": "Risk Assessment", "case_sensitive": false}
+{"pattern": "\\brisk\\s*management\\b", "skill": "Risk Management", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*audit\\b", "skill": "Security Audit", "case_sensitive": false}
+{"pattern": "\\bcompliance\\b", "skill": "Compliance", "case_sensitive": false}
+{"pattern": "\\bGRC\\b", "skill": "GRC", "case_sensitive": true}
+{"pattern": "\\bgovernance\\b", "skill": "Governance", "case_sensitive": false}
+{"pattern": "\\bISO\\s*27001\\b", "skill": "ISO 27001", "case_sensitive": false}
+{"pattern": "\\bISO\\s*27002\\b", "skill": "ISO 27002", "case_sensitive": false}
+{"pattern": "\\bNIST\\b", "skill": "NIST", "case_sensitive": true}
+{"pattern": "\\bNIST\\s*CSF\\b", "skill": "NIST CSF", "case_sensitive": true}
+{"pattern": "\\bCOBIT\\b", "skill": "COBIT", "case_sensitive": true}
+{"pattern": "\\bSOX\\b", "skill": "SOX", "case_sensitive": true}
+{"pattern": "\\bGDPR\\b", "skill": "GDPR", "case_sensitive": true}
+{"pattern": "\\bHIPAA\\b", "skill": "HIPAA", "case_sensitive": true}
+{"pattern": "\\bPCI\\s*DSS\\b", "skill": "PCI DSS", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*policy\\b", "skill": "Security Policy", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*awareness\\b", "skill": "Security Awareness", "case_sensitive": false}
+{"pattern": "\\bvendor\\s*risk\\b", "skill": "Vendor Risk Management", "case_sensitive": false}
+{"pattern": "\\bthird\\s*party\\s*risk\\b", "skill": "Third Party Risk", "case_sensitive": false}
+{"pattern": "\\bBCP\\b", "skill": "BCP", "case_sensitive": true}
+{"pattern": "\\bbusiness\\s*continuity\\b", "skill": "Business Continuity", "case_sensitive": false}
+{"pattern": "\\bDR\\b", "skill": "Disaster Recovery", "case_sensitive": true}
+{"pattern": "\\bdisaster\\s*recovery\\b", "skill": "Disaster Recovery", "case_sensitive": false}
+{"pattern": "\\bSIEM\\b", "skill": "SIEM", "case_sensitive": true}
+{"pattern": "\\bvulnerability\\s*assessment\\b", "skill": "Vulnerability Assessment", "case_sensitive": false}
+{"pattern": "\\bpenetration\\s*testing\\b", "skill": "Penetration Testing", "case_sensitive": false}
+{"pattern": "\\baccess\\s*control\\b", "skill": "Access Control", "case_sensitive": false}
+{"pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"pattern": "\\bidentity\\s*management\\b", "skill": "Identity Management", "case_sensitive": false}
+{"pattern": "\\bdata\\s*classification\\b", "skill": "Data Classification", "case_sensitive": false}
+{"pattern": "\\bdata\\s*protection\\b", "skill": "Data Protection", "case_sensitive": false}
+{"pattern": "\\bencryption\\b", "skill": "Encryption", "case_sensitive": false}
+{"pattern": "\\bCISA\\b", "skill": "CISA", "case_sensitive": true}
+{"pattern": "\\bCISM\\b", "skill": "CISM", "case_sensitive": true}
+{"pattern": "\\bCISSP\\b", "skill": "CISSP", "case_sensitive": true}
+{"pattern": "\\bCRISC\\b", "skill": "CRISC", "case_sensitive": true}
+{"pattern": "\\bsecurity\\s*controls\\b", "skill": "Security Controls", "case_sensitive": false}
+{"pattern": "\\bcontrol\\s*framework\\b", "skill": "Control Framework", "case_sensitive": false}

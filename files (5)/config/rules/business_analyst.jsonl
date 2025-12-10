@@ -1,0 +1,34 @@
+{"pattern": "\\bbusiness\\s*analyst\\b", "skill": "Business Analyst", "case_sensitive": false}
+{"pattern": "\\bbusiness\\s*analysis\\b", "skill": "Business Analysis", "case_sensitive": false}
+{"pattern": "\\brequirement\\s*gathering\\b", "skill": "Requirement Gathering", "case_sensitive": false}
+{"pattern": "\\brequirements\\s*analysis\\b", "skill": "Requirements Analysis", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"pattern": "\\bcommunication\\b", "skill": "Communication", "case_sensitive": false}
+{"pattern": "\\bdocumentation\\b", "skill": "Documentation", "case_sensitive": false}
+{"pattern": "\\bBRD\\b", "skill": "BRD", "case_sensitive": true}
+{"pattern": "\\bbusiness\\s*requirements\\s*document\\b", "skill": "BRD", "case_sensitive": false}
+{"pattern": "\\bFRD\\b", "skill": "FRD", "case_sensitive": true}
+{"pattern": "\\bfunctional\\s*requirements\\b", "skill": "Functional Requirements", "case_sensitive": false}
+{"pattern": "\\buse\\s*case\\b", "skill": "Use Cases", "case_sensitive": false}
+{"pattern": "\\buser\\s*story\\b", "skill": "User Stories", "case_sensitive": false}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bVisio\\b", "skill": "Visio", "case_sensitive": false}
+{"pattern": "\\bLucidchart\\b", "skill": "Lucidchart", "case_sensitive": false}
+{"pattern": "\\bprocess\\s*mapping\\b", "skill": "Process Mapping", "case_sensitive": false}
+{"pattern": "\\bworkflow\\b", "skill": "Workflow", "case_sensitive": false}
+{"pattern": "\\bBPMN\\b", "skill": "BPMN", "case_sensitive": true}
+{"pattern": "\\bgap\\s*analysis\\b", "skill": "Gap Analysis", "case_sensitive": false}
+{"pattern": "\\bSWOT\\b", "skill": "SWOT Analysis", "case_sensitive": true}
+{"pattern": "\\bdata\\s*analysis\\b", "skill": "Data Analysis", "case_sensitive": false}
+{"pattern": "\\breporting\\b", "skill": "Reporting", "case_sensitive": false}
+{"pattern": "\\bproject\\s*management\\b", "skill": "Project Management", "case_sensitive": false}
+{"pattern": "\\bUAT\\b", "skill": "UAT", "case_sensitive": true}
+{"pattern": "\\buser\\s*acceptance\\s*testing\\b", "skill": "User Acceptance Testing", "case_sensitive": false}

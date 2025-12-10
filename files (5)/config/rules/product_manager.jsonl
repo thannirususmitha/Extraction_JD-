@@ -1,0 +1,50 @@
+{"pattern": "\\bproduct\\s*management\\b", "skill": "Product Management", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*strategy\\b", "skill": "Product Strategy", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*roadmap\\b", "skill": "Product Roadmap", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*vision\\b", "skill": "Product Vision", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*discovery\\b", "skill": "Product Discovery", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*lifecycle\\b", "skill": "Product Lifecycle", "case_sensitive": false}
+{"pattern": "\\brequirements\\s*gathering\\b", "skill": "Requirements Gathering", "case_sensitive": false}
+{"pattern": "\\bPRD\\b", "skill": "PRD", "case_sensitive": true}
+{"pattern": "\\bproduct\\s*requirements\\s*document\\b", "skill": "Product Requirements Document", "case_sensitive": false}
+{"pattern": "\\buser\\s*stories\\b", "skill": "User Stories", "case_sensitive": false}
+{"pattern": "\\bepics\\b", "skill": "Epics", "case_sensitive": false}
+{"pattern": "\\bbacklog\\s*management\\b", "skill": "Backlog Management", "case_sensitive": false}
+{"pattern": "\\bbacklog\\s*prioritization\\b", "skill": "Backlog Prioritization", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"pattern": "\\bcross-functional\\b", "skill": "Cross-Functional Collaboration", "case_sensitive": false}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}
+{"pattern": "\\bSAFe\\b", "skill": "SAFe", "case_sensitive": true}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bAsana\\b", "skill": "Asana", "case_sensitive": false}
+{"pattern": "\\bTrello\\b", "skill": "Trello", "case_sensitive": false}
+{"pattern": "\\bNotion\\b", "skill": "Notion", "case_sensitive": false}
+{"pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"pattern": "\\bProductboard\\b", "skill": "Productboard", "case_sensitive": false}
+{"pattern": "\\bAha\\b", "skill": "Aha!", "case_sensitive": false}
+{"pattern": "\\bmarket\\s*research\\b", "skill": "Market Research", "case_sensitive": false}
+{"pattern": "\\bcompetitive\\s*analysis\\b", "skill": "Competitive Analysis", "case_sensitive": false}
+{"pattern": "\\bcustomer\\s*research\\b", "skill": "Customer Research", "case_sensitive": false}
+{"pattern": "\\buser\\s*research\\b", "skill": "User Research", "case_sensitive": false}
+{"pattern": "\\bcustomer\\s*interviews\\b", "skill": "Customer Interviews", "case_sensitive": false}
+{"pattern": "\\bpersona\\b", "skill": "Persona Development", "case_sensitive": false}
+{"pattern": "\\bcustomer\\s*journey\\b", "skill": "Customer Journey Mapping", "case_sensitive": false}
+{"pattern": "\\bA/B\\s*testing\\b", "skill": "A/B Testing", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*metrics\\b", "skill": "Product Metrics", "case_sensitive": false}
+{"pattern": "\\bKPIs\\b", "skill": "KPIs", "case_sensitive": true}
+{"pattern": "\\bOKRs\\b", "skill": "OKRs", "case_sensitive": true}
+{"pattern": "\\bdata-driven\\b", "skill": "Data-Driven Decision Making", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*analytics\\b", "skill": "Product Analytics", "case_sensitive": false}
+{"pattern": "\\bMixpanel\\b", "skill": "Mixpanel", "case_sensitive": false}
+{"pattern": "\\bAmplitude\\b", "skill": "Amplitude", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Analytics\\b", "skill": "Google Analytics", "case_sensitive": false}
+{"pattern": "\\bgo-to-market\\b", "skill": "Go-to-Market Strategy", "case_sensitive": false}
+{"pattern": "\\bGTM\\b", "skill": "GTM", "case_sensitive": true}
+{"pattern": "\\bproduct\\s*launch\\b", "skill": "Product Launch", "case_sensitive": false}
+{"pattern": "\\bpricing\\s*strategy\\b", "skill": "Pricing Strategy", "case_sensitive": false}
+{"pattern": "\\bFigma\\b", "skill": "Figma", "case_sensitive": false}
+{"pattern": "\\bwireframing\\b", "skill": "Wireframing", "case_sensitive": false}
+{"pattern": "\\bprototyping\\b", "skill": "Prototyping", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}

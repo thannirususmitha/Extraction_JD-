@@ -1,0 +1,536 @@
+{
+  "jobs_processed": 7,
+  "unique_skills_found": 60,
+  "all_skills": [
+    "AWS",
+    "Adobe XD",
+    "Agile",
+    "Automation",
+    "Automation Testing",
+    "Azure",
+    "Bug Tracking",
+    "Business Analyst",
+    "Business Intelligence",
+    "CI/CD",
+    "Communication",
+    "Dashboard",
+    "Data Analyst",
+    "Data Cleaning",
+    "Data Visualization",
+    "Design Systems",
+    "DevOps",
+    "Docker",
+    "Documentation",
+    "Excel",
+    "Express.js",
+    "Feature Engineering",
+    "Figma",
+    "Full Stack",
+    "Git",
+    "JUnit",
+    "JavaScript",
+    "Jenkins",
+    "Kubernetes",
+    "Linux",
+    "MLOps",
+    "Machine Learning",
+    "Manual Testing",
+    "MongoDB",
+    "Node.js",
+    "Power BI",
+    "Prototyping",
+    "PyTorch",
+    "Python",
+    "REST API",
+    "React",
+    "Regression",
+    "Regression Testing",
+    "Reporting",
+    "Requirement Gathering",
+    "Responsive Design",
+    "SQL",
+    "Selenium",
+    "Stakeholder Management",
+    "TensorFlow",
+    "Terraform",
+    "Test Case Writing",
+    "TestNG",
+    "UI Design",
+    "UI/UX Design",
+    "UX Design",
+    "UX Research",
+    "User Testing",
+    "Version Control",
+    "Wireframing"
+  ],
+  "skill_frequency": {
+    "Business Intelligence": 2,
+    "Power BI": 2,
+    "Python": 2,
+    "SQL": 2,
+    "Dashboard": 1,
+    "Data Analyst": 1,
+    "Data Cleaning": 1,
+    "Data Visualization": 1,
+    "Excel": 1,
+    "Reporting": 1,
+    "Express.js": 1,
+    "Full Stack": 1,
+    "Git": 1,
+    "JavaScript": 1,
+    "MongoDB": 1,
+    "Node.js": 1,
+    "REST API": 1,
+    "React": 1,
+    "Version Control": 1,
+    "Feature Engineering": 1,
+    "MLOps": 1,
+    "Machine Learning": 1,
+    "PyTorch": 1,
+    "TensorFlow": 1,
+    "AWS": 1,
+    "Azure": 1,
+    "CI/CD": 1,
+    "DevOps": 1,
+    "Docker": 1,
+    "Jenkins": 1,
+    "Kubernetes": 1,
+    "Linux": 1,
+    "Terraform": 1,
+    "Adobe XD": 1,
+    "Design Systems": 1,
+    "Figma": 1,
+    "Prototyping": 1,
+    "Responsive Design": 1,
+    "UI Design": 1,
+    "UI/UX Design": 1,
+    "UX Design": 1,
+    "UX Research": 1,
+    "User Testing": 1,
+    "Wireframing": 1,
+    "Agile": 1,
+    "Business Analyst": 1,
+    "Communication": 1,
+    "Documentation": 1,
+    "Requirement Gathering": 1,
+    "Stakeholder Management": 1,
+    "Automation": 1,
+    "Automation Testing": 1,
+    "Bug Tracking": 1,
+    "JUnit": 1,
+    "Manual Testing": 1,
+    "Regression": 1,
+    "Regression Testing": 1,
+    "Selenium": 1,
+    "Test Case Writing": 1,
+    "TestNG": 1
+  },
+  "category_frequency": {
+    "backend_developer": 4,
+    "rules": 3,
+    "ai_engineer": 2,
+    "business_analyst": 2,
+    "data_analyst": 2,
+    "data_scientist": 2,
+    "automation_architect": 2,
+    "application_security_engineer": 1,
+    "frontend_developer": 1,
+    "fullstack_developer": 1,
+    "game_developer": 1,
+    "machine_learning": 1,
+    "cloud_security_engineer": 1,
+    "devops_engineer": 1,
+    "flutter_developer": 1,
+    "graphic_designer": 1,
+    "product_manager": 1,
+    "uiux_designer": 1,
+    "manual_tester": 1,
+    "operations_analyst": 1,
+    "software_tester": 1
+  },
+  "skills_by_role": {
+    "Data Analyst": [
+      "Business Intelligence",
+      "Dashboard",
+      "Data Analyst",
+      "Data Cleaning",
+      "Data Visualization",
+      "Excel",
+      "Power BI",
+      "Python",
+      "Reporting",
+      "SQL"
+    ],
+    "Full Stack Developer": [
+      "Express.js",
+      "Full Stack",
+      "Git",
+      "JavaScript",
+      "MongoDB",
+      "Node.js",
+      "REST API",
+      "React",
+      "Version Control"
+    ],
+    "Machine Learning Engineer": [
+      "Feature Engineering",
+      "MLOps",
+      "Machine Learning",
+      "PyTorch",
+      "Python",
+      "TensorFlow"
+    ],
+    "DevOps Engineer": [
+      "AWS",
+      "Azure",
+      "CI/CD",
+      "DevOps",
+      "Docker",
+      "Jenkins",
+      "Kubernetes",
+      "Linux",
+      "Terraform"
+    ],
+    "UI/UX Designer": [
+      "Adobe XD",
+      "Design Systems",
+      "Figma",
+      "Prototyping",
+      "Responsive Design",
+      "UI Design",
+      "UI/UX Design",
+      "UX Design",
+      "UX Research",
+      "User Testing",
+      "Wireframing"
+    ],
+    "Business Analyst": [
+      "Agile",
+      "Business Analyst",
+      "Business Intelligence",
+      "Communication",
+      "Documentation",
+      "Power BI",
+      "Requirement Gathering",
+      "SQL",
+      "Stakeholder Management"
+    ],
+    "Software Tester": [
+      "Automation",
+      "Automation Testing",
+      "Bug Tracking",
+      "JUnit",
+      "Manual Testing",
+      "Regression",
+      "Regression Testing",
+      "Selenium",
+      "Test Case Writing",
+      "TestNG"
+    ]
+  },
+  "individual_results": [
+    {
+      "job_id": 1,
+      "role": "Data Analyst",
+      "skills": [
+        "Business Intelligence",
+        "Dashboard",
+        "Data Analyst",
+        "Data Cleaning",
+        "Data Visualization",
+        "Excel",
+        "Power BI",
+        "Python",
+        "Reporting",
+        "SQL"
+      ],
+      "skills_by_category": {
+        "ai_engineer": [
+          "Python"
+        ],
+        "backend_developer": [
+          "SQL"
+        ],
+        "business_analyst": [
+          "Excel",
+          "Power BI",
+          "Reporting",
+          "SQL"
+        ],
+        "data_analyst": [
+          "Business Intelligence",
+          "Dashboard",
+          "Data Analyst",
+          "Data Cleaning",
+          "Data Visualization"
+        ]
+      },
+      "skill_count": 10,
+      "categories_found": [
+        "ai_engineer",
+        "backend_developer",
+        "business_analyst",
+        "data_analyst"
+      ]
+    },
+    {
+      "job_id": 2,
+      "role": "Full Stack Developer",
+      "skills": [
+        "Express.js",
+        "Full Stack",
+        "Git",
+        "JavaScript",
+        "MongoDB",
+        "Node.js",
+        "REST API",
+        "React",
+        "Version Control"
+      ],
+      "skills_by_category": {
+        "application_security_engineer": [
+          "JavaScript"
+        ],
+        "backend_developer": [
+          "MongoDB",
+          "Node.js",
+          "REST API"
+        ],
+        "frontend_developer": [
+          "React"
+        ],
+        "fullstack_developer": [
+          "Express.js",
+          "Full Stack",
+          "Git"
+        ],
+        "game_developer": [
+          "Version Control"
+        ]
+      },
+      "skill_count": 9,
+      "categories_found": [
+        "application_security_engineer",
+        "backend_developer",
+        "frontend_developer",
+        "fullstack_developer",
+        "game_developer"
+      ]
+    },
+    {
+      "job_id": 3,
+      "role": "Machine Learning Engineer",
+      "skills": [
+        "Feature Engineering",
+        "MLOps",
+        "Machine Learning",
+        "PyTorch",
+        "Python",
+        "TensorFlow"
+      ],
+      "skills_by_category": {
+        "ai_engineer": [
+          "MLOps",
+          "Machine Learning",
+          "PyTorch",
+          "Python",
+          "TensorFlow"
+        ],
+        "data_scientist": [
+          "Feature Engineering"
+        ],
+        "machine_learning": [
+          "MLOps",
+          "Machine Learning"
+        ]
+      },
+      "skill_count": 6,
+      "categories_found": [
+        "ai_engineer",
+        "data_scientist",
+        "machine_learning"
+      ]
+    },
+    {
+      "job_id": 4,
+      "role": "DevOps Engineer",
+      "skills": [
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "DevOps",
+        "Docker",
+        "Jenkins",
+        "Kubernetes",
+        "Linux",
+        "Terraform"
+      ],
+      "skills_by_category": {
+        "automation_architect": [
+          "CI/CD",
+          "Docker",
+          "Jenkins",
+          "Kubernetes"
+        ],
+        "backend_developer": [
+          "AWS",
+          "Azure"
+        ],
+        "cloud_security_engineer": [
+          "Terraform"
+        ],
+        "devops_engineer": [
+          "CI/CD",
+          "DevOps",
+          "Linux"
+        ]
+      },
+      "skill_count": 9,
+      "categories_found": [
+        "automation_architect",
+        "backend_developer",
+        "cloud_security_engineer",
+        "devops_engineer"
+      ]
+    },
+    {
+      "job_id": 5,
+      "role": "UI/UX Designer",
+      "skills": [
+        "Adobe XD",
+        "Design Systems",
+        "Figma",
+        "Prototyping",
+        "Responsive Design",
+        "UI Design",
+        "UI/UX Design",
+        "UX Design",
+        "UX Research",
+        "User Testing",
+        "Wireframing"
+      ],
+      "skills_by_category": {
+        "flutter_developer": [
+          "Responsive Design"
+        ],
+        "graphic_designer": [
+          "Adobe XD",
+          "Design Systems",
+          "Figma"
+        ],
+        "product_manager": [
+          "Prototyping",
+          "Wireframing"
+        ],
+        "rules": [
+          "UI/UX Design",
+          "UX Research",
+          "User Testing"
+        ],
+        "uiux_designer": [
+          "UI Design",
+          "UX Design"
+        ]
+      },
+      "skill_count": 11,
+      "categories_found": [
+        "flutter_developer",
+        "graphic_designer",
+        "product_manager",
+        "rules",
+        "uiux_designer"
+      ]
+    },
+    {
+      "job_id": 6,
+      "role": "Business Analyst",
+      "skills": [
+        "Agile",
+        "Business Analyst",
+        "Business Intelligence",
+        "Communication",
+        "Documentation",
+        "Power BI",
+        "Requirement Gathering",
+        "SQL",
+        "Stakeholder Management"
+      ],
+      "skills_by_category": {
+        "backend_developer": [
+          "SQL"
+        ],
+        "business_analyst": [
+          "Agile",
+          "Business Analyst",
+          "Communication",
+          "Documentation",
+          "Power BI",
+          "SQL",
+          "Stakeholder Management"
+        ],
+        "data_analyst": [
+          "Business Intelligence"
+        ],
+        "rules": [
+          "Requirement Gathering"
+        ]
+      },
+      "skill_count": 9,
+      "categories_found": [
+        "backend_developer",
+        "business_analyst",
+        "data_analyst",
+        "rules"
+      ]
+    },
+    {
+      "job_id": 7,
+      "role": "Software Tester",
+      "skills": [
+        "Automation",
+        "Automation Testing",
+        "Bug Tracking",
+        "JUnit",
+        "Manual Testing",
+        "Regression",
+        "Regression Testing",
+        "Selenium",
+        "Test Case Writing",
+        "TestNG"
+      ],
+      "skills_by_category": {
+        "automation_architect": [
+          "JUnit",
+          "Selenium",
+          "TestNG"
+        ],
+        "data_scientist": [
+          "Regression"
+        ],
+        "manual_tester": [
+          "Manual Testing",
+          "Regression Testing",
+          "Test Case Writing"
+        ],
+        "operations_analyst": [
+          "Automation"
+        ],
+        "rules": [
+          "Automation Testing"
+        ],
+        "software_tester": [
+          "Bug Tracking"
+        ]
+      },
+      "skill_count": 10,
+      "categories_found": [
+        "automation_architect",
+        "data_scientist",
+        "manual_tester",
+        "operations_analyst",
+        "rules",
+        "software_tester"
+      ]
+    }
+  ]
+}

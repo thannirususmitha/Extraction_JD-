@@ -1,0 +1,48 @@
+{"pattern": "\\bpenetration\\s*testing\\b", "skill": "Penetration Testing", "case_sensitive": false}
+{"pattern": "\\bpen\\s*test\\b", "skill": "Penetration Testing", "case_sensitive": false}
+{"pattern": "\\bethical\\s*hacking\\b", "skill": "Ethical Hacking", "case_sensitive": false}
+{"pattern": "\\bred\\s*team\\b", "skill": "Red Team", "case_sensitive": false}
+{"pattern": "\\boffensive\\s*security\\b", "skill": "Offensive Security", "case_sensitive": false}
+{"pattern": "\\bKali\\s*Linux\\b", "skill": "Kali Linux", "case_sensitive": false}
+{"pattern": "\\bParrot\\s*OS\\b", "skill": "Parrot OS", "case_sensitive": false}
+{"pattern": "\\bMetasploit\\b", "skill": "Metasploit", "case_sensitive": false}
+{"pattern": "\\bBurp\\s*Suite\\b", "skill": "Burp Suite", "case_sensitive": false}
+{"pattern": "\\bNmap\\b", "skill": "Nmap", "case_sensitive": false}
+{"pattern": "\\bNessus\\b", "skill": "Nessus", "case_sensitive": false}
+{"pattern": "\\bNikto\\b", "skill": "Nikto", "case_sensitive": false}
+{"pattern": "\\bSQLmap\\b", "skill": "SQLmap", "case_sensitive": false}
+{"pattern": "\\bWireshark\\b", "skill": "Wireshark", "case_sensitive": false}
+{"pattern": "\\bJohn\\s*the\\s*Ripper\\b", "skill": "John the Ripper", "case_sensitive": false}
+{"pattern": "\\bHashcat\\b", "skill": "Hashcat", "case_sensitive": false}
+{"pattern": "\\bHydra\\b", "skill": "Hydra", "case_sensitive": false}
+{"pattern": "\\bAircrack-ng\\b", "skill": "Aircrack-ng", "case_sensitive": false}
+{"pattern": "\\bCobalt\\s*Strike\\b", "skill": "Cobalt Strike", "case_sensitive": false}
+{"pattern": "\\bBloodHound\\b", "skill": "BloodHound", "case_sensitive": false}
+{"pattern": "\\bMimikatz\\b", "skill": "Mimikatz", "case_sensitive": false}
+{"pattern": "\\bOWASP\\b", "skill": "OWASP", "case_sensitive": true}
+{"pattern": "\\bOWASP\\s*Top\\s*10\\b", "skill": "OWASP Top 10", "case_sensitive": false}
+{"pattern": "\\bweb\\s*application\\s*security\\b", "skill": "Web Application Security", "case_sensitive": false}
+{"pattern": "\\bSQL\\s*injection\\b", "skill": "SQL Injection", "case_sensitive": false}
+{"pattern": "\\bXSS\\b", "skill": "XSS", "case_sensitive": true}
+{"pattern": "\\bcross-site\\s*scripting\\b", "skill": "Cross-Site Scripting", "case_sensitive": false}
+{"pattern": "\\bCSRF\\b", "skill": "CSRF", "case_sensitive": true}
+{"pattern": "\\bprivilege\\s*escalation\\b", "skill": "Privilege Escalation", "case_sensitive": false}
+{"pattern": "\\bsocial\\s*engineering\\b", "skill": "Social Engineering", "case_sensitive": false}
+{"pattern": "\\bphishing\\b", "skill": "Phishing", "case_sensitive": false}
+{"pattern": "\\bnetwork\\s*penetration\\b", "skill": "Network Penetration Testing", "case_sensitive": false}
+{"pattern": "\\bwireless\\s*security\\b", "skill": "Wireless Security", "case_sensitive": false}
+{"pattern": "\\bActive\\s*Directory\\b", "skill": "Active Directory", "case_sensitive": false}
+{"pattern": "\\bexploit\\s*development\\b", "skill": "Exploit Development", "case_sensitive": false}
+{"pattern": "\\breverse\\s*engineering\\b", "skill": "Reverse Engineering", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false}
+{"pattern": "\\bPowerShell\\b", "skill": "PowerShell", "case_sensitive": false}
+{"pattern": "\\bOSCP\\b", "skill": "OSCP", "case_sensitive": true}
+{"pattern": "\\bOSWE\\b", "skill": "OSWE", "case_sensitive": true}
+{"pattern": "\\bOSEP\\b", "skill": "OSEP", "case_sensitive": true}
+{"pattern": "\\bCEH\\b", "skill": "CEH", "case_sensitive": true}
+{"pattern": "\\bGPEN\\b", "skill": "GPEN", "case_sensitive": true}
+{"pattern": "\\bGWAPT\\b", "skill": "GWAPT", "case_sensitive": true}
+{"pattern": "\\breport\\s*writing\\b", "skill": "Report Writing", "case_sensitive": false}
+{"pattern": "\\bCVE\\b", "skill": "CVE", "case_sensitive": true}
+{"pattern": "\\bCVSS\\b", "skill": "CVSS", "case_sensitive": true}

@@ -1,0 +1,53 @@
+{"pattern": "\\bgame\\s*development\\b", "skill": "Game Development", "case_sensitive": false}
+{"pattern": "\\bgame\\s*programming\\b", "skill": "Game Programming", "case_sensitive": false}
+{"pattern": "\\bUnity\\b", "skill": "Unity", "case_sensitive": false}
+{"pattern": "\\bUnity\\s*3D\\b", "skill": "Unity 3D", "case_sensitive": false}
+{"pattern": "\\bUnreal\\s*Engine\\b", "skill": "Unreal Engine", "case_sensitive": false}
+{"pattern": "\\bUE4\\b", "skill": "UE4", "case_sensitive": true}
+{"pattern": "\\bUE5\\b", "skill": "UE5", "case_sensitive": true}
+{"pattern": "\\bGodot\\b", "skill": "Godot", "case_sensitive": false}
+{"pattern": "\\bC#\\b", "skill": "C#", "case_sensitive": false}
+{"pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false}
+{"pattern": "\\bBlueprints\\b", "skill": "Blueprints", "case_sensitive": false}
+{"pattern": "\\bGDScript\\b", "skill": "GDScript", "case_sensitive": false}
+{"pattern": "\\bLua\\b", "skill": "Lua", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\b3D\\s*modeling\\b", "skill": "3D Modeling", "case_sensitive": false}
+{"pattern": "\\b3D\\s*graphics\\b", "skill": "3D Graphics", "case_sensitive": false}
+{"pattern": "\\b2D\\s*graphics\\b", "skill": "2D Graphics", "case_sensitive": false}
+{"pattern": "\\bBlender\\b", "skill": "Blender", "case_sensitive": false}
+{"pattern": "\\bMaya\\b", "skill": "Maya", "case_sensitive": false}
+{"pattern": "\\b3ds\\s*Max\\b", "skill": "3ds Max", "case_sensitive": false}
+{"pattern": "\\bOpenGL\\b", "skill": "OpenGL", "case_sensitive": false}
+{"pattern": "\\bDirectX\\b", "skill": "DirectX", "case_sensitive": false}
+{"pattern": "\\bVulkan\\b", "skill": "Vulkan", "case_sensitive": false}
+{"pattern": "\\bshader\\s*programming\\b", "skill": "Shader Programming", "case_sensitive": false}
+{"pattern": "\\bHLSL\\b", "skill": "HLSL", "case_sensitive": true}
+{"pattern": "\\bGLSL\\b", "skill": "GLSL", "case_sensitive": true}
+{"pattern": "\\bgame\\s*physics\\b", "skill": "Game Physics", "case_sensitive": false}
+{"pattern": "\\bPhysX\\b", "skill": "PhysX", "case_sensitive": false}
+{"pattern": "\\bBox2D\\b", "skill": "Box2D", "case_sensitive": false}
+{"pattern": "\\bcollision\\s*detection\\b", "skill": "Collision Detection", "case_sensitive": false}
+{"pattern": "\\bAI\\s*programming\\b", "skill": "AI Programming", "case_sensitive": false}
+{"pattern": "\\bpathfinding\\b", "skill": "Pathfinding", "case_sensitive": false}
+{"pattern": "\\bA\\*\\s*algorithm\\b", "skill": "A* Algorithm", "case_sensitive": false}
+{"pattern": "\\bstate\\s*machine\\b", "skill": "State Machine", "case_sensitive": false}
+{"pattern": "\\bbehavior\\s*tree\\b", "skill": "Behavior Tree", "case_sensitive": false}
+{"pattern": "\\banimation\\b", "skill": "Animation", "case_sensitive": false}
+{"pattern": "\\brigging\\b", "skill": "Rigging", "case_sensitive": false}
+{"pattern": "\\bskeletal\\s*animation\\b", "skill": "Skeletal Animation", "case_sensitive": false}
+{"pattern": "\\bmultiplayer\\b", "skill": "Multiplayer", "case_sensitive": false}
+{"pattern": "\\bnetworking\\b", "skill": "Networking", "case_sensitive": false}
+{"pattern": "\\bPhoton\\b", "skill": "Photon", "case_sensitive": false}
+{"pattern": "\\bMirror\\b", "skill": "Mirror Networking", "case_sensitive": false}
+{"pattern": "\\bgame\\s*design\\b", "skill": "Game Design", "case_sensitive": false}
+{"pattern": "\\blevel\\s*design\\b", "skill": "Level Design", "case_sensitive": false}
+{"pattern": "\\bUI\\s*design\\b", "skill": "UI Design", "case_sensitive": false}
+{"pattern": "\\bUX\\s*design\\b", "skill": "UX Design", "case_sensitive": false}
+{"pattern": "\\baudio\\s*programming\\b", "skill": "Audio Programming", "case_sensitive": false}
+{"pattern": "\\bFMOD\\b", "skill": "FMOD", "case_sensitive": true}
+{"pattern": "\\bWwise\\b", "skill": "Wwise", "case_sensitive": false}
+{"pattern": "\\bversion\\s*control\\b", "skill": "Version Control", "case_sensitive": false}
+{"pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false}
+{"pattern": "\\bPerforce\\b", "skill": "Perforce", "case_sensitive": false}
+{"pattern": "\\bPlastic\\s*SCM\\b", "skill": "Plastic SCM", "case_sensitive": false}

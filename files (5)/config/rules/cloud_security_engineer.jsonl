@@ -1,0 +1,47 @@
+{"pattern": "\\bcloud\\s*security\\b", "skill": "Cloud Security", "case_sensitive": false}
+{"pattern": "\\bAWS\\s*security\\b", "skill": "AWS Security", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*security\\b", "skill": "Azure Security", "case_sensitive": false}
+{"pattern": "\\bGCP\\s*security\\b", "skill": "GCP Security", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"pattern": "\\bAWS\\s*IAM\\b", "skill": "AWS IAM", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*AD\\b", "skill": "Azure AD", "case_sensitive": false}
+{"pattern": "\\bCloud\\s*IAM\\b", "skill": "Cloud IAM", "case_sensitive": false}
+{"pattern": "\\bVPC\\b", "skill": "VPC", "case_sensitive": true}
+{"pattern": "\\bsecurity\\s*groups\\b", "skill": "Security Groups", "case_sensitive": false}
+{"pattern": "\\bNACL\\b", "skill": "NACL", "case_sensitive": true}
+{"pattern": "\\bWAF\\b", "skill": "WAF", "case_sensitive": true}
+{"pattern": "\\bAWS\\s*WAF\\b", "skill": "AWS WAF", "case_sensitive": false}
+{"pattern": "\\bCloudFront\\b", "skill": "CloudFront", "case_sensitive": false}
+{"pattern": "\\bAWS\\s*Shield\\b", "skill": "AWS Shield", "case_sensitive": false}
+{"pattern": "\\bGuardDuty\\b", "skill": "GuardDuty", "case_sensitive": false}
+{"pattern": "\\bAWS\\s*Config\\b", "skill": "AWS Config", "case_sensitive": false}
+{"pattern": "\\bCloudTrail\\b", "skill": "CloudTrail", "case_sensitive": false}
+{"pattern": "\\bSecurity\\s*Hub\\b", "skill": "Security Hub", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Security\\s*Center\\b", "skill": "Azure Security Center", "case_sensitive": false}
+{"pattern": "\\bDefender\\s*for\\s*Cloud\\b", "skill": "Defender for Cloud", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Sentinel\\b", "skill": "Azure Sentinel", "case_sensitive": false}
+{"pattern": "\\bKey\\s*Vault\\b", "skill": "Key Vault", "case_sensitive": false}
+{"pattern": "\\bKMS\\b", "skill": "KMS", "case_sensitive": true}
+{"pattern": "\\bAWS\\s*KMS\\b", "skill": "AWS KMS", "case_sensitive": false}
+{"pattern": "\\bSecrets\\s*Manager\\b", "skill": "Secrets Manager", "case_sensitive": false}
+{"pattern": "\\bHashiCorp\\s*Vault\\b", "skill": "HashiCorp Vault", "case_sensitive": false}
+{"pattern": "\\bTerraform\\b", "skill": "Terraform", "case_sensitive": false}
+{"pattern": "\\bCloudFormation\\b", "skill": "CloudFormation", "case_sensitive": false}
+{"pattern": "\\binfrastructure\\s*as\\s*code\\b", "skill": "Infrastructure as Code", "case_sensitive": false}
+{"pattern": "\\bIaC\\b", "skill": "IaC", "case_sensitive": true}
+{"pattern": "\\bcontainer\\s*security\\b", "skill": "Container Security", "case_sensitive": false}
+{"pattern": "\\bKubernetes\\s*security\\b", "skill": "Kubernetes Security", "case_sensitive": false}
+{"pattern": "\\bDocker\\s*security\\b", "skill": "Docker Security", "case_sensitive": false}
+{"pattern": "\\bPrisma\\s*Cloud\\b", "skill": "Prisma Cloud", "case_sensitive": false}
+{"pattern": "\\bAqua\\s*Security\\b", "skill": "Aqua Security", "case_sensitive": false}
+{"pattern": "\\bTwistlock\\b", "skill": "Twistlock", "case_sensitive": false}
+{"pattern": "\\bCSPM\\b", "skill": "CSPM", "case_sensitive": true}
+{"pattern": "\\bCWPP\\b", "skill": "CWPP", "case_sensitive": true}
+{"pattern": "\\bCNAPP\\b", "skill": "CNAPP", "case_sensitive": true}
+{"pattern": "\\bzero\\s*trust\\b", "skill": "Zero Trust", "case_sensitive": false}
+{"pattern": "\\bCIS\\s*Benchmarks\\b", "skill": "CIS Benchmarks", "case_sensitive": false}
+{"pattern": "\\bCCSP\\b", "skill": "CCSP", "case_sensitive": true}
+{"pattern": "\\bAWS\\s*Security\\s*Specialty\\b", "skill": "AWS Security Specialty", "case_sensitive": false}

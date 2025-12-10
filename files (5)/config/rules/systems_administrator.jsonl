@@ -1,0 +1,49 @@
+{"pattern": "\\bsystem\\s*administrator\\b", "skill": "System Administrator", "case_sensitive": false}
+{"pattern": "\\bsysadmin\\b", "skill": "Sysadmin", "case_sensitive": false}
+{"pattern": "\\bsystem\\s*administration\\b", "skill": "System Administration", "case_sensitive": false}
+{"pattern": "\\bLinux\\b", "skill": "Linux", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*Server\\b", "skill": "Windows Server", "case_sensitive": false}
+{"pattern": "\\bActive\\s*Directory\\b", "skill": "Active Directory", "case_sensitive": false}
+{"pattern": "\\bAD\\b", "skill": "Active Directory", "case_sensitive": true}
+{"pattern": "\\bGroup\\s*Policy\\b", "skill": "Group Policy", "case_sensitive": false}
+{"pattern": "\\bGPO\\b", "skill": "GPO", "case_sensitive": true}
+{"pattern": "\\bDNS\\b", "skill": "DNS", "case_sensitive": true}
+{"pattern": "\\bDHCP\\b", "skill": "DHCP", "case_sensitive": true}
+{"pattern": "\\bVMware\\b", "skill": "VMware", "case_sensitive": false}
+{"pattern": "\\bvSphere\\b", "skill": "vSphere", "case_sensitive": false}
+{"pattern": "\\bESXi\\b", "skill": "ESXi", "case_sensitive": true}
+{"pattern": "\\bHyper-V\\b", "skill": "Hyper-V", "case_sensitive": false}
+{"pattern": "\\bvirtualization\\b", "skill": "Virtualization", "case_sensitive": false}
+{"pattern": "\\bVirtual\\s*Machine\\b", "skill": "Virtual Machine", "case_sensitive": false}
+{"pattern": "\\bVM\\b", "skill": "VM", "case_sensitive": true}
+{"pattern": "\\bbackup\\b", "skill": "Backup", "case_sensitive": false}
+{"pattern": "\\bVeeam\\b", "skill": "Veeam", "case_sensitive": false}
+{"pattern": "\\bCommvault\\b", "skill": "Commvault", "case_sensitive": false}
+{"pattern": "\\bdisaster\\s*recovery\\b", "skill": "Disaster Recovery", "case_sensitive": false}
+{"pattern": "\\bstorage\\b", "skill": "Storage", "case_sensitive": false}
+{"pattern": "\\bSAN\\b", "skill": "SAN", "case_sensitive": true}
+{"pattern": "\\bNAS\\b", "skill": "NAS", "case_sensitive": true}
+{"pattern": "\\bRAID\\b", "skill": "RAID", "case_sensitive": true}
+{"pattern": "\\bNetApp\\b", "skill": "NetApp", "case_sensitive": false}
+{"pattern": "\\bEMC\\b", "skill": "EMC", "case_sensitive": true}
+{"pattern": "\\bPowerShell\\b", "skill": "PowerShell", "case_sensitive": false}
+{"pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false}
+{"pattern": "\\bshell\\s*scripting\\b", "skill": "Shell Scripting", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false}
+{"pattern": "\\bPuppet\\b", "skill": "Puppet", "case_sensitive": false}
+{"pattern": "\\bChef\\b", "skill": "Chef", "case_sensitive": false}
+{"pattern": "\\bSCCM\\b", "skill": "SCCM", "case_sensitive": true}
+{"pattern": "\\bIntune\\b", "skill": "Intune", "case_sensitive": false}
+{"pattern": "\\bpatching\\b", "skill": "Patching", "case_sensitive": false}
+{"pattern": "\\bWSUS\\b", "skill": "WSUS", "case_sensitive": true}
+{"pattern": "\\bmonitoring\\b", "skill": "Monitoring", "case_sensitive": false}
+{"pattern": "\\bNagios\\b", "skill": "Nagios", "case_sensitive": false}
+{"pattern": "\\bZabbix\\b", "skill": "Zabbix", "case_sensitive": false}
+{"pattern": "\\bSolarWinds\\b", "skill": "SolarWinds", "case_sensitive": false}
+{"pattern": "\\bPRTG\\b", "skill": "PRTG", "case_sensitive": true}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bITIL\\b", "skill": "ITIL", "case_sensitive": true}
+{"pattern": "\\bServiceNow\\b", "skill": "ServiceNow", "case_sensitive": false}
+{"pattern": "\\bticketing\\b", "skill": "Ticketing", "case_sensitive": false}

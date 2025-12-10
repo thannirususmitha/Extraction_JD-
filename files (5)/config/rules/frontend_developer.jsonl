@@ -1,0 +1,53 @@
+{"pattern": "\\bfrontend\\s*development\\b", "skill": "Frontend Development", "case_sensitive": false}
+{"pattern": "\\bfront-end\\b", "skill": "Frontend", "case_sensitive": false}
+{"pattern": "\\bclient-side\\b", "skill": "Client-Side Development", "case_sensitive": false}
+{"pattern": "\\bHTML\\b", "skill": "HTML", "case_sensitive": true}
+{"pattern": "\\bHTML5\\b", "skill": "HTML5", "case_sensitive": true}
+{"pattern": "\\bCSS\\b", "skill": "CSS", "case_sensitive": true}
+{"pattern": "\\bCSS3\\b", "skill": "CSS3", "case_sensitive": true}
+{"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false}
+{"pattern": "\\bES6\\b", "skill": "ES6", "case_sensitive": true}
+{"pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false}
+{"pattern": "\\bReact\\.js\\b", "skill": "React.js", "case_sensitive": false}
+{"pattern": "\\bAngular\\b", "skill": "Angular", "case_sensitive": false}
+{"pattern": "\\bVue\\.js\\b", "skill": "Vue.js", "case_sensitive": false}
+{"pattern": "\\bVue\\b", "skill": "Vue", "case_sensitive": false}
+{"pattern": "\\bSvelte\\b", "skill": "Svelte", "case_sensitive": false}
+{"pattern": "\\bNext\\.js\\b", "skill": "Next.js", "case_sensitive": false}
+{"pattern": "\\bNuxt\\.js\\b", "skill": "Nuxt.js", "case_sensitive": false}
+{"pattern": "\\bGatsby\\b", "skill": "Gatsby", "case_sensitive": false}
+{"pattern": "\\bRedux\\b", "skill": "Redux", "case_sensitive": false}
+{"pattern": "\\bZustand\\b", "skill": "Zustand", "case_sensitive": false}
+{"pattern": "\\bMobX\\b", "skill": "MobX", "case_sensitive": false}
+{"pattern": "\\bVuex\\b", "skill": "Vuex", "case_sensitive": false}
+{"pattern": "\\bPinia\\b", "skill": "Pinia", "case_sensitive": false}
+{"pattern": "\\bSASS\\b", "skill": "SASS", "case_sensitive": true}
+{"pattern": "\\bSCSS\\b", "skill": "SCSS", "case_sensitive": true}
+{"pattern": "\\bLESS\\b", "skill": "LESS", "case_sensitive": true}
+{"pattern": "\\bTailwind\\s*CSS\\b", "skill": "Tailwind CSS", "case_sensitive": false}
+{"pattern": "\\bBootstrap\\b", "skill": "Bootstrap", "case_sensitive": false}
+{"pattern": "\\bMaterial\\s*UI\\b", "skill": "Material UI", "case_sensitive": false}
+{"pattern": "\\bChakra\\s*UI\\b", "skill": "Chakra UI", "case_sensitive": false}
+{"pattern": "\\bAnt\\s*Design\\b", "skill": "Ant Design", "case_sensitive": false}
+{"pattern": "\\bstyled-components\\b", "skill": "styled-components", "case_sensitive": false}
+{"pattern": "\\bCSS-in-JS\\b", "skill": "CSS-in-JS", "case_sensitive": false}
+{"pattern": "\\bresponsive\\s*design\\b", "skill": "Responsive Design", "case_sensitive": false}
+{"pattern": "\\bmobile-first\\b", "skill": "Mobile-First Design", "case_sensitive": false}
+{"pattern": "\\bWebpack\\b", "skill": "Webpack", "case_sensitive": false}
+{"pattern": "\\bVite\\b", "skill": "Vite", "case_sensitive": false}
+{"pattern": "\\bParcel\\b", "skill": "Parcel", "case_sensitive": false}
+{"pattern": "\\bBabel\\b", "skill": "Babel", "case_sensitive": false}
+{"pattern": "\\bnpm\\b", "skill": "npm", "case_sensitive": false}
+{"pattern": "\\bYarn\\b", "skill": "Yarn", "case_sensitive": false}
+{"pattern": "\\bpnpm\\b", "skill": "pnpm", "case_sensitive": false}
+{"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"pattern": "\\bCypress\\b", "skill": "Cypress", "case_sensitive": false}
+{"pattern": "\\bPlaywright\\b", "skill": "Playwright", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"pattern": "\\baccessibility\\b", "skill": "Accessibility", "case_sensitive": false}
+{"pattern": "\\bWCAG\\b", "skill": "WCAG", "case_sensitive": true}
+{"pattern": "\\bSEO\\b", "skill": "SEO", "case_sensitive": true}
+{"pattern": "\\bweb\\s*performance\\b", "skill": "Web Performance", "case_sensitive": false}
+{"pattern": "\\bPWA\\b", "skill": "PWA", "case_sensitive": true}

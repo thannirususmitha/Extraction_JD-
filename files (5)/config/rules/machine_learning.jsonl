@@ -1,0 +1,45 @@
+{"pattern": "\\bmachine\\s*learning\\b", "skill": "Machine Learning", "case_sensitive": false}
+{"pattern": "\\bML\\b", "skill": "Machine Learning", "case_sensitive": true}
+{"pattern": "\\bdeep\\s*learning\\b", "skill": "Deep Learning", "case_sensitive": false}
+{"pattern": "\\bDL\\b", "skill": "Deep Learning", "case_sensitive": true}
+{"pattern": "\\bneural\\s*network\\b", "skill": "Neural Networks", "case_sensitive": false}
+{"pattern": "\\bCNN\\b", "skill": "CNN", "case_sensitive": true}
+{"pattern": "\\bconvolutional\\s*neural\\s*network\\b", "skill": "CNN", "case_sensitive": false}
+{"pattern": "\\bRNN\\b", "skill": "RNN", "case_sensitive": true}
+{"pattern": "\\brecurrent\\s*neural\\s*network\\b", "skill": "RNN", "case_sensitive": false}
+{"pattern": "\\bLSTM\\b", "skill": "LSTM", "case_sensitive": true}
+{"pattern": "\\bGAN\\b", "skill": "GAN", "case_sensitive": true}
+{"pattern": "\\btransformer\\b", "skill": "Transformers", "case_sensitive": false}
+{"pattern": "\\bBERT\\b", "skill": "BERT", "case_sensitive": true}
+{"pattern": "\\bGPT\\b", "skill": "GPT", "case_sensitive": true}
+{"pattern": "\\bLLM\\b", "skill": "LLM", "case_sensitive": true}
+{"pattern": "\\blarge\\s*language\\s*model\\b", "skill": "LLM", "case_sensitive": false}
+{"pattern": "\\bTensorFlow\\b", "skill": "TensorFlow", "case_sensitive": false}
+{"pattern": "\\bPyTorch\\b", "skill": "PyTorch", "case_sensitive": false}
+{"pattern": "\\bKeras\\b", "skill": "Keras", "case_sensitive": false}
+{"pattern": "\\bScikit-Learn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"pattern": "\\bXGBoost\\b", "skill": "XGBoost", "case_sensitive": false}
+{"pattern": "\\bLightGBM\\b", "skill": "LightGBM", "case_sensitive": false}
+{"pattern": "\\bCatBoost\\b", "skill": "CatBoost", "case_sensitive": false}
+{"pattern": "\\bHugging\\s*Face\\b", "skill": "Hugging Face", "case_sensitive": false}
+{"pattern": "\\bOpenCV\\b", "skill": "OpenCV", "case_sensitive": false}
+{"pattern": "\\bNLP\\b", "skill": "NLP", "case_sensitive": true}
+{"pattern": "\\bnatural\\s*language\\s*processing\\b", "skill": "NLP", "case_sensitive": false}
+{"pattern": "\\bcomputer\\s*vision\\b", "skill": "Computer Vision", "case_sensitive": false}
+{"pattern": "\\bimage\\s*recognition\\b", "skill": "Image Recognition", "case_sensitive": false}
+{"pattern": "\\bobject\\s*detection\\b", "skill": "Object Detection", "case_sensitive": false}
+{"pattern": "\\bfeature\\s*engineering\\b", "skill": "Feature Engineering", "case_sensitive": false}
+{"pattern": "\\bmodel\\s*training\\b", "skill": "Model Training", "case_sensitive": false}
+{"pattern": "\\bmodel\\s*deployment\\b", "skill": "Model Deployment", "case_sensitive": false}
+{"pattern": "\\bMLOps\\b", "skill": "MLOps", "case_sensitive": false}
+{"pattern": "\\bML\\s*Ops\\b", "skill": "MLOps", "case_sensitive": false}
+{"pattern": "\\bMLflow\\b", "skill": "MLflow", "case_sensitive": false}
+{"pattern": "\\bKubeflow\\b", "skill": "Kubeflow", "case_sensitive": false}
+{"pattern": "\\bSageMaker\\b", "skill": "SageMaker", "case_sensitive": false}
+{"pattern": "\\bVertex\\s*AI\\b", "skill": "Vertex AI", "case_sensitive": false}
+{"pattern": "\\bRAG\\b", "skill": "RAG", "case_sensitive": true}
+{"pattern": "\\bLangChain\\b", "skill": "LangChain", "case_sensitive": false}
+{"pattern": "\\breinforcement\\s*learning\\b", "skill": "Reinforcement Learning", "case_sensitive": false}
+{"pattern": "\\bsupervised\\s*learning\\b", "skill": "Supervised Learning", "case_sensitive": false}
+{"pattern": "\\bunsupervised\\s*learning\\b", "skill": "Unsupervised Learning", "case_sensitive": false}
+{"pattern": "\\bOllama\\b", "skill": "Ollama", "case_sensitive": false}

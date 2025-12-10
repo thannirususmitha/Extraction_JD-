@@ -1,0 +1,44 @@
+{"pattern": "\\bsecurity\\s*architecture\\b", "skill": "Security Architecture", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*architect\\b", "skill": "Security Architect", "case_sensitive": false}
+{"pattern": "\\benterprise\\s*security\\b", "skill": "Enterprise Security", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*framework\\b", "skill": "Security Framework", "case_sensitive": false}
+{"pattern": "\\bTOGAF\\b", "skill": "TOGAF", "case_sensitive": true}
+{"pattern": "\\bSABSA\\b", "skill": "SABSA", "case_sensitive": true}
+{"pattern": "\\bNIST\\b", "skill": "NIST", "case_sensitive": true}
+{"pattern": "\\bNIST\\s*CSF\\b", "skill": "NIST CSF", "case_sensitive": true}
+{"pattern": "\\bISO\\s*27001\\b", "skill": "ISO 27001", "case_sensitive": false}
+{"pattern": "\\bISO\\s*27002\\b", "skill": "ISO 27002", "case_sensitive": false}
+{"pattern": "\\bzero\\s*trust\\b", "skill": "Zero Trust", "case_sensitive": false}
+{"pattern": "\\bzero\\s*trust\\s*architecture\\b", "skill": "Zero Trust Architecture", "case_sensitive": false}
+{"pattern": "\\bdefense\\s*in\\s*depth\\b", "skill": "Defense in Depth", "case_sensitive": false}
+{"pattern": "\\bnetwork\\s*architecture\\b", "skill": "Network Architecture", "case_sensitive": false}
+{"pattern": "\\bcloud\\s*architecture\\b", "skill": "Cloud Architecture", "case_sensitive": false}
+{"pattern": "\\bmicroservices\\s*security\\b", "skill": "Microservices Security", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*security\\b", "skill": "API Security", "case_sensitive": false}
+{"pattern": "\\bidentity\\s*architecture\\b", "skill": "Identity Architecture", "case_sensitive": false}
+{"pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"pattern": "\\bPAM\\b", "skill": "PAM", "case_sensitive": true}
+{"pattern": "\\bprivileged\\s*access\\b", "skill": "Privileged Access Management", "case_sensitive": false}
+{"pattern": "\\bSSO\\b", "skill": "SSO", "case_sensitive": true}
+{"pattern": "\\bsingle\\s*sign-on\\b", "skill": "Single Sign-On", "case_sensitive": false}
+{"pattern": "\\bfederation\\b", "skill": "Federation", "case_sensitive": false}
+{"pattern": "\\bPKI\\b", "skill": "PKI", "case_sensitive": true}
+{"pattern": "\\bcertificate\\s*management\\b", "skill": "Certificate Management", "case_sensitive": false}
+{"pattern": "\\bcryptography\\b", "skill": "Cryptography", "case_sensitive": false}
+{"pattern": "\\bencryption\\s*architecture\\b", "skill": "Encryption Architecture", "case_sensitive": false}
+{"pattern": "\\bdata\\s*protection\\b", "skill": "Data Protection", "case_sensitive": false}
+{"pattern": "\\bDLP\\b", "skill": "DLP", "case_sensitive": true}
+{"pattern": "\\bthreat\\s*modeling\\b", "skill": "Threat Modeling", "case_sensitive": false}
+{"pattern": "\\brisk\\s*assessment\\b", "skill": "Risk Assessment", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*controls\\b", "skill": "Security Controls", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bhybrid\\s*cloud\\b", "skill": "Hybrid Cloud", "case_sensitive": false}
+{"pattern": "\\bmulti-cloud\\b", "skill": "Multi-Cloud", "case_sensitive": false}
+{"pattern": "\\bCISSP\\b", "skill": "CISSP", "case_sensitive": true}
+{"pattern": "\\bCISSP-ISSAP\\b", "skill": "CISSP-ISSAP", "case_sensitive": true}
+{"pattern": "\\bSABSA\\b", "skill": "SABSA", "case_sensitive": true}
+{"pattern": "\\bsecurity\\s*roadmap\\b", "skill": "Security Roadmap", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*strategy\\b", "skill": "Security Strategy", "case_sensitive": false}
+{"pattern": "\\bvendor\\s*evaluation\\b", "skill": "Vendor Evaluation", "case_sensitive": false}

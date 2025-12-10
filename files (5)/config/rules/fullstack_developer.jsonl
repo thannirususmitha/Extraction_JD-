@@ -1,0 +1,40 @@
+{"pattern": "\\bfull\\s*stack\\b", "skill": "Full Stack", "case_sensitive": false}
+{"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"pattern": "\\bJS\\b", "skill": "JavaScript", "case_sensitive": true}
+{"pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false}
+{"pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false}
+{"pattern": "\\bReact\\.js\\b", "skill": "React", "case_sensitive": false}
+{"pattern": "\\bAngular\\b", "skill": "Angular", "case_sensitive": false}
+{"pattern": "\\bVue\\b", "skill": "Vue.js", "case_sensitive": false}
+{"pattern": "\\bVue\\.js\\b", "skill": "Vue.js", "case_sensitive": false}
+{"pattern": "\\bNode\\.js\\b", "skill": "Node.js", "case_sensitive": false}
+{"pattern": "\\bNodeJS\\b", "skill": "Node.js", "case_sensitive": false}
+{"pattern": "\\bExpress\\b", "skill": "Express.js", "case_sensitive": false}
+{"pattern": "\\bExpress\\.js\\b", "skill": "Express.js", "case_sensitive": false}
+{"pattern": "\\bNext\\.js\\b", "skill": "Next.js", "case_sensitive": false}
+{"pattern": "\\bNextJS\\b", "skill": "Next.js", "case_sensitive": false}
+{"pattern": "\\bNuxt\\b", "skill": "Nuxt.js", "case_sensitive": false}
+{"pattern": "\\bHTML\\b", "skill": "HTML", "case_sensitive": false}
+{"pattern": "\\bHTML5\\b", "skill": "HTML5", "case_sensitive": false}
+{"pattern": "\\bCSS\\b", "skill": "CSS", "case_sensitive": false}
+{"pattern": "\\bCSS3\\b", "skill": "CSS3", "case_sensitive": false}
+{"pattern": "\\bSASS\\b", "skill": "SASS", "case_sensitive": false}
+{"pattern": "\\bSCSS\\b", "skill": "SCSS", "case_sensitive": false}
+{"pattern": "\\bTailwind\\b", "skill": "Tailwind CSS", "case_sensitive": false}
+{"pattern": "\\bBootstrap\\b", "skill": "Bootstrap", "case_sensitive": false}
+{"pattern": "\\bMongoDB\\b", "skill": "MongoDB", "case_sensitive": false}
+{"pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false}
+{"pattern": "\\bRedis\\b", "skill": "Redis", "case_sensitive": false}
+{"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bRESTful\\b", "skill": "RESTful", "case_sensitive": false}
+{"pattern": "\\bWebpack\\b", "skill": "Webpack", "case_sensitive": false}
+{"pattern": "\\bVite\\b", "skill": "Vite", "case_sensitive": false}
+{"pattern": "\\bBabel\\b", "skill": "Babel", "case_sensitive": false}
+{"pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false}
+{"pattern": "\\bGitHub\\b", "skill": "GitHub", "case_sensitive": false}
+{"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"pattern": "\\bMocha\\b", "skill": "Mocha", "case_sensitive": false}
+{"pattern": "\\bNPM\\b", "skill": "NPM", "case_sensitive": true}
+{"pattern": "\\bYarn\\b", "skill": "Yarn", "case_sensitive": false}

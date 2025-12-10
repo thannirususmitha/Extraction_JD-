@@ -1,0 +1,48 @@
+{"pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"pattern": "\\bidentity\\s*and\\s*access\\s*management\\b", "skill": "Identity and Access Management", "case_sensitive": false}
+{"pattern": "\\bidentity\\s*management\\b", "skill": "Identity Management", "case_sensitive": false}
+{"pattern": "\\baccess\\s*management\\b", "skill": "Access Management", "case_sensitive": false}
+{"pattern": "\\bSSO\\b", "skill": "SSO", "case_sensitive": true}
+{"pattern": "\\bsingle\\s*sign-on\\b", "skill": "Single Sign-On", "case_sensitive": false}
+{"pattern": "\\bOkta\\b", "skill": "Okta", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*AD\\b", "skill": "Azure AD", "case_sensitive": false}
+{"pattern": "\\bEntra\\s*ID\\b", "skill": "Microsoft Entra ID", "case_sensitive": false}
+{"pattern": "\\bActive\\s*Directory\\b", "skill": "Active Directory", "case_sensitive": false}
+{"pattern": "\\bAD\\s*FS\\b", "skill": "AD FS", "case_sensitive": true}
+{"pattern": "\\bLDAP\\b", "skill": "LDAP", "case_sensitive": true}
+{"pattern": "\\bPing\\s*Identity\\b", "skill": "Ping Identity", "case_sensitive": false}
+{"pattern": "\\bPingFederate\\b", "skill": "PingFederate", "case_sensitive": false}
+{"pattern": "\\bForgeRock\\b", "skill": "ForgeRock", "case_sensitive": false}
+{"pattern": "\\bSailPoint\\b", "skill": "SailPoint", "case_sensitive": false}
+{"pattern": "\\bCyberArk\\b", "skill": "CyberArk", "case_sensitive": false}
+{"pattern": "\\bBeyondTrust\\b", "skill": "BeyondTrust", "case_sensitive": false}
+{"pattern": "\\bPAM\\b", "skill": "PAM", "case_sensitive": true}
+{"pattern": "\\bprivileged\\s*access\\s*management\\b", "skill": "Privileged Access Management", "case_sensitive": false}
+{"pattern": "\\bOAuth\\b", "skill": "OAuth", "case_sensitive": false}
+{"pattern": "\\bOAuth\\s*2\\.0\\b", "skill": "OAuth 2.0", "case_sensitive": false}
+{"pattern": "\\bOpenID\\s*Connect\\b", "skill": "OpenID Connect", "case_sensitive": false}
+{"pattern": "\\bOIDC\\b", "skill": "OIDC", "case_sensitive": true}
+{"pattern": "\\bSAML\\b", "skill": "SAML", "case_sensitive": true}
+{"pattern": "\\bSAML\\s*2\\.0\\b", "skill": "SAML 2.0", "case_sensitive": true}
+{"pattern": "\\bfederation\\b", "skill": "Federation", "case_sensitive": false}
+{"pattern": "\\bidentity\\s*federation\\b", "skill": "Identity Federation", "case_sensitive": false}
+{"pattern": "\\bMFA\\b", "skill": "MFA", "case_sensitive": true}
+{"pattern": "\\bmulti-factor\\s*authentication\\b", "skill": "Multi-Factor Authentication", "case_sensitive": false}
+{"pattern": "\\b2FA\\b", "skill": "2FA", "case_sensitive": true}
+{"pattern": "\\bRBAC\\b", "skill": "RBAC", "case_sensitive": true}
+{"pattern": "\\brole-based\\s*access\\s*control\\b", "skill": "Role-Based Access Control", "case_sensitive": false}
+{"pattern": "\\bABAC\\b", "skill": "ABAC", "case_sensitive": true}
+{"pattern": "\\battribute-based\\s*access\\s*control\\b", "skill": "Attribute-Based Access Control", "case_sensitive": false}
+{"pattern": "\\bprovisioning\\b", "skill": "Provisioning", "case_sensitive": false}
+{"pattern": "\\bde-provisioning\\b", "skill": "De-provisioning", "case_sensitive": false}
+{"pattern": "\\buser\\s*lifecycle\\b", "skill": "User Lifecycle Management", "case_sensitive": false}
+{"pattern": "\\bSCIM\\b", "skill": "SCIM", "case_sensitive": true}
+{"pattern": "\\baccess\\s*review\\b", "skill": "Access Review", "case_sensitive": false}
+{"pattern": "\\baccess\\s*certification\\b", "skill": "Access Certification", "case_sensitive": false}
+{"pattern": "\\bidentity\\s*governance\\b", "skill": "Identity Governance", "case_sensitive": false}
+{"pattern": "\\bIGA\\b", "skill": "IGA", "case_sensitive": true}
+{"pattern": "\\bAWS\\s*IAM\\b", "skill": "AWS IAM", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*RBAC\\b", "skill": "Azure RBAC", "case_sensitive": false}
+{"pattern": "\\bGCP\\s*IAM\\b", "skill": "GCP IAM", "case_sensitive": false}
+{"pattern": "\\bPowerShell\\b", "skill": "PowerShell", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}

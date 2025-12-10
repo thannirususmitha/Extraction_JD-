@@ -1,0 +1,348 @@
+{"category": "programming_languages", "pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bJS\\b", "skill": "JavaScript", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bTS\\b", "skill": "TypeScript", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bC#\\b", "skill": "C#", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bGo\\b", "skill": "Go", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bGolang\\b", "skill": "Go", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bRuby\\b", "skill": "Ruby", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bPHP\\b", "skill": "PHP", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bScala\\b", "skill": "Scala", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bKotlin\\b", "skill": "Kotlin", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bSwift\\b", "skill": "Swift", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bR\\b", "skill": "R", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bShell\\s*Script", "skill": "Shell Scripting", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bPerl\\b", "skill": "Perl", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bLua\\b", "skill": "Lua", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bHaskell\\b", "skill": "Haskell", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bClojure\\b", "skill": "Clojure", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bElixir\\b", "skill": "Elixir", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bErlang\\b", "skill": "Erlang", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bDart\\b", "skill": "Dart", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bGroovy\\b", "skill": "Groovy", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bObjective-C\\b", "skill": "Objective-C", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bVBA\\b", "skill": "VBA", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bMATLAB\\b", "skill": "MATLAB", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bSAS\\b", "skill": "SAS", "case_sensitive": true}
+{"category": "programming_languages", "pattern": "\\bFortran\\b", "skill": "Fortran", "case_sensitive": false}
+{"category": "programming_languages", "pattern": "\\bCOBOL\\b", "skill": "COBOL", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bReact\\.js\\b", "skill": "React", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bReactJS\\b", "skill": "React", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bAngular\\b", "skill": "Angular", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bAngularJS\\b", "skill": "Angular", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bVue\\b", "skill": "Vue.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bVue\\.js\\b", "skill": "Vue.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bVueJS\\b", "skill": "Vue.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNode\\.js\\b", "skill": "Node.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNodeJS\\b", "skill": "Node.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bExpress\\b", "skill": "Express.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bExpress\\.js\\b", "skill": "Express.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bDjango\\b", "skill": "Django", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bFlask\\b", "skill": "Flask", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bFastAPI\\b", "skill": "FastAPI", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bSpring\\s*Boot\\b", "skill": "Spring Boot", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bSpring\\b", "skill": "Spring", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bRails\\b", "skill": "Ruby on Rails", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bRuby\\s*on\\s*Rails\\b", "skill": "Ruby on Rails", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNext\\.js\\b", "skill": "Next.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNextJS\\b", "skill": "Next.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNuxt\\b", "skill": "Nuxt.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNuxt\\.js\\b", "skill": "Nuxt.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\b\\.NET\\b", "skill": ".NET", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bASP\\.NET\\b", "skill": "ASP.NET", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bLaravel\\b", "skill": "Laravel", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bSymfony\\b", "skill": "Symfony", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bFlutter\\b", "skill": "Flutter", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bReact\\s*Native\\b", "skill": "React Native", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bSwiftUI\\b", "skill": "SwiftUI", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bjQuery\\b", "skill": "jQuery", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bBootstrap\\b", "skill": "Bootstrap", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bTailwind\\b", "skill": "Tailwind CSS", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bTailwindCSS\\b", "skill": "Tailwind CSS", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bSvelte\\b", "skill": "Svelte", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bEmber\\b", "skill": "Ember.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bBackbone\\b", "skill": "Backbone.js", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNestJS\\b", "skill": "NestJS", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bNest\\.js\\b", "skill": "NestJS", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bKoa\\b", "skill": "Koa", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bHapi\\b", "skill": "Hapi", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bGin\\b", "skill": "Gin", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bEcho\\b", "skill": "Echo", "case_sensitive": false}
+{"category": "frameworks_libraries", "pattern": "\\bFiber\\b", "skill": "Fiber", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bPostgres\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMongoDB\\b", "skill": "MongoDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMongo\\b", "skill": "MongoDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bRedis\\b", "skill": "Redis", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bElastic\\s*Search\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bCassandra\\b", "skill": "Cassandra", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bDynamoDB\\b", "skill": "DynamoDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bSQL\\s*Server\\b", "skill": "SQL Server", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMSSQL\\b", "skill": "SQL Server", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bOracle\\b", "skill": "Oracle", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bFirestore\\b", "skill": "Firestore", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMariaDB\\b", "skill": "MariaDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bCouchDB\\b", "skill": "CouchDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bCouchbase\\b", "skill": "Couchbase", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bNeo4j\\b", "skill": "Neo4j", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bInfluxDB\\b", "skill": "InfluxDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bTimescaleDB\\b", "skill": "TimescaleDB", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bClickHouse\\b", "skill": "ClickHouse", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bPinecone\\b", "skill": "Pinecone", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bWeaviate\\b", "skill": "Weaviate", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bMilvus\\b", "skill": "Milvus", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bSupabase\\b", "skill": "Supabase", "case_sensitive": false}
+{"category": "databases", "pattern": "\\bPlanetScale\\b", "skill": "PlanetScale", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"category": "cloud_platforms", "pattern": "\\bAmazon\\s*Web\\s*Services\\b", "skill": "AWS", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bMicrosoft\\s*Azure\\b", "skill": "Azure", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"category": "cloud_platforms", "pattern": "\\bGoogle\\s*Cloud\\b", "skill": "GCP", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bGoogle\\s*Cloud\\s*Platform\\b", "skill": "GCP", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bHeroku\\b", "skill": "Heroku", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bDigitalOcean\\b", "skill": "DigitalOcean", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bVercel\\b", "skill": "Vercel", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bNetlify\\b", "skill": "Netlify", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bCloudflare\\b", "skill": "Cloudflare", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bLinode\\b", "skill": "Linode", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bIBM\\s*Cloud\\b", "skill": "IBM Cloud", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bOracle\\s*Cloud\\b", "skill": "Oracle Cloud", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bAlibaba\\s*Cloud\\b", "skill": "Alibaba Cloud", "case_sensitive": false}
+{"category": "cloud_platforms", "pattern": "\\bOpenStack\\b", "skill": "OpenStack", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bK8s\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bJenkins\\b", "skill": "Jenkins", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bTerraform\\b", "skill": "Terraform", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bPuppet\\b", "skill": "Puppet", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bChef\\b", "skill": "Chef", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bGitHub\\b", "skill": "GitHub", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bGitLab\\b", "skill": "GitLab", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bBitbucket\\b", "skill": "Bitbucket", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bCI\\s*/\\s*CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bCircleCI\\b", "skill": "CircleCI", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bTravis\\s*CI\\b", "skill": "Travis CI", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bGitHub\\s*Actions\\b", "skill": "GitHub Actions", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bArgoCD\\b", "skill": "ArgoCD", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bArgo\\s*CD\\b", "skill": "ArgoCD", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bLinux\\b", "skill": "Linux", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bUbuntu\\b", "skill": "Ubuntu", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bCentOS\\b", "skill": "CentOS", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bDebian\\b", "skill": "Debian", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bNginx\\b", "skill": "Nginx", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bApache\\b", "skill": "Apache", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bGrafana\\b", "skill": "Grafana", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bPrometheus\\b", "skill": "Prometheus", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bDatadog\\b", "skill": "Datadog", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bNew\\s*Relic\\b", "skill": "New Relic", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bSplunk\\b", "skill": "Splunk", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bELK\\b", "skill": "ELK Stack", "case_sensitive": true}
+{"category": "devops_tools", "pattern": "\\bHelm\\b", "skill": "Helm", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bVagrant\\b", "skill": "Vagrant", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bPacker\\b", "skill": "Packer", "case_sensitive": false}
+{"category": "devops_tools", "pattern": "\\bPulumi\\b", "skill": "Pulumi", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bTensorFlow\\b", "skill": "TensorFlow", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bPyTorch\\b", "skill": "PyTorch", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bKeras\\b", "skill": "Keras", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bScikit-Learn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bscikit\\s*learn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bsklearn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bPandas\\b", "skill": "Pandas", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bNumPy\\b", "skill": "NumPy", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bSciPy\\b", "skill": "SciPy", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bMatplotlib\\b", "skill": "Matplotlib", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bSeaborn\\b", "skill": "Seaborn", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bPlotly\\b", "skill": "Plotly", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bOpenCV\\b", "skill": "OpenCV", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bNLP\\b", "skill": "NLP", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\bnatural\\s*language\\s*processing\\b", "skill": "NLP", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bdeep\\s*learning\\b", "skill": "Deep Learning", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bmachine\\s*learning\\b", "skill": "Machine Learning", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bML\\b", "skill": "Machine Learning", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\bMLOps\\b", "skill": "MLOps", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bML\\s*Ops\\b", "skill": "MLOps", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bHugging\\s*Face\\b", "skill": "Hugging Face", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bLangChain\\b", "skill": "LangChain", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bLLM\\b", "skill": "LLM", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\blarge\\s*language\\s*model\\b", "skill": "LLM", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bOpenAI\\b", "skill": "OpenAI", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bGPT\\b", "skill": "GPT", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\bChatGPT\\b", "skill": "ChatGPT", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bBERT\\b", "skill": "BERT", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\bTransformers\\b", "skill": "Transformers", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bSpaCy\\b", "skill": "SpaCy", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bNLTK\\b", "skill": "NLTK", "case_sensitive": true}
+{"category": "ml_ai_tools", "pattern": "\\bXGBoost\\b", "skill": "XGBoost", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bLightGBM\\b", "skill": "LightGBM", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bCatBoost\\b", "skill": "CatBoost", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bMLflow\\b", "skill": "MLflow", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bKubeflow\\b", "skill": "Kubeflow", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bSageMaker\\b", "skill": "SageMaker", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bVertex\\s*AI\\b", "skill": "Vertex AI", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bcomputer\\s*vision\\b", "skill": "Computer Vision", "case_sensitive": false}
+{"category": "ml_ai_tools", "pattern": "\\bRAG\\b", "skill": "RAG", "case_sensitive": true}
+{"category": "data_tools", "pattern": "\\bApache\\s*Spark\\b", "skill": "Apache Spark", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bPySpark\\b", "skill": "PySpark", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bApache\\s*Kafka\\b", "skill": "Apache Kafka", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bKafka\\b", "skill": "Apache Kafka", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bAirflow\\b", "skill": "Apache Airflow", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bApache\\s*Airflow\\b", "skill": "Apache Airflow", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bDatabricks\\b", "skill": "Databricks", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdbt\\b", "skill": "dbt", "case_sensitive": true}
+{"category": "data_tools", "pattern": "\\bdata\\s*build\\s*tool\\b", "skill": "dbt", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bPowerBI\\b", "skill": "Power BI", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bLooker\\b", "skill": "Looker", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bMetabase\\b", "skill": "Metabase", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bSuperset\\b", "skill": "Apache Superset", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bGoogle\\s*Sheets\\b", "skill": "Google Sheets", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bETL\\b", "skill": "ETL", "case_sensitive": true}
+{"category": "data_tools", "pattern": "\\bELT\\b", "skill": "ELT", "case_sensitive": true}
+{"category": "data_tools", "pattern": "\\bdata\\s*visualization\\b", "skill": "Data Visualization", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdata\\s*cleaning\\b", "skill": "Data Cleaning", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdata\\s*modeling\\b", "skill": "Data Modeling", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdata\\s*warehousing\\b", "skill": "Data Warehousing", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdata\\s*pipeline\\b", "skill": "Data Pipeline", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bdata\\s*lake\\b", "skill": "Data Lake", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bFivetran\\b", "skill": "Fivetran", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bStitch\\b", "skill": "Stitch", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bTalend\\b", "skill": "Talend", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bInformatica\\b", "skill": "Informatica", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bPrefect\\b", "skill": "Prefect", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bDagster\\b", "skill": "Dagster", "case_sensitive": false}
+{"category": "data_tools", "pattern": "\\bGreat\\s*Expectations\\b", "skill": "Great Expectations", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bSelenium\\b", "skill": "Selenium", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bJUnit\\b", "skill": "JUnit", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bTestNG\\b", "skill": "TestNG", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bPytest\\b", "skill": "Pytest", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bMocha\\b", "skill": "Mocha", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bChai\\b", "skill": "Chai", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bCypress\\b", "skill": "Cypress", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bPlaywright\\b", "skill": "Playwright", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bPuppeteer\\b", "skill": "Puppeteer", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bInsomnia\\b", "skill": "Insomnia", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bmanual\\s*testing\\b", "skill": "Manual Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bautomation\\s*testing\\b", "skill": "Automation Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bautomated\\s*testing\\b", "skill": "Automation Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bregression\\s*testing\\b", "skill": "Regression Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bintegration\\s*testing\\b", "skill": "Integration Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\btest\\s*case\\b", "skill": "Test Case Writing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bTDD\\b", "skill": "TDD", "case_sensitive": true}
+{"category": "testing_tools", "pattern": "\\bBDD\\b", "skill": "BDD", "case_sensitive": true}
+{"category": "testing_tools", "pattern": "\\bload\\s*testing\\b", "skill": "Load Testing", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bJMeter\\b", "skill": "JMeter", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bLocust\\b", "skill": "Locust", "case_sensitive": false}
+{"category": "testing_tools", "pattern": "\\bAppium\\b", "skill": "Appium", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bFigma\\b", "skill": "Figma", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bAdobe\\s*XD\\b", "skill": "Adobe XD", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bSketch\\b", "skill": "Sketch", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bInVision\\b", "skill": "InVision", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bPhotoshop\\b", "skill": "Photoshop", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bIllustrator\\b", "skill": "Illustrator", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bAfter\\s*Effects\\b", "skill": "After Effects", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bPremiere\\b", "skill": "Premiere Pro", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bCanva\\b", "skill": "Canva", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bZeplin\\b", "skill": "Zeplin", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bwireframing\\b", "skill": "Wireframing", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bprototyping\\b", "skill": "Prototyping", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\buser\\s*testing\\b", "skill": "User Testing", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bUX\\s*research\\b", "skill": "UX Research", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bUI/UX\\b", "skill": "UI/UX Design", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bUI\\s*/\\s*UX\\b", "skill": "UI/UX Design", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bresponsive\\s*design\\b", "skill": "Responsive Design", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\bdesign\\s*systems\\b", "skill": "Design Systems", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\buser\\s*experience\\b", "skill": "User Experience", "case_sensitive": false}
+{"category": "design_tools", "pattern": "\\buser\\s*interface\\b", "skill": "User Interface", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bTrello\\b", "skill": "Trello", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bAsana\\b", "skill": "Asana", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bNotion\\b", "skill": "Notion", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bcommunication\\b", "skill": "Communication", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\brequirement.*gathering\\b", "skill": "Requirement Gathering", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bdocumentation\\b", "skill": "Documentation", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bproblem\\s*solving\\b", "skill": "Problem Solving", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bteam\\s*work\\b", "skill": "Teamwork", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bleadership\\b", "skill": "Leadership", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\bproject\\s*management\\b", "skill": "Project Management", "case_sensitive": false}
+{"category": "soft_skills", "pattern": "\\btime\\s*management\\b", "skill": "Time Management", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bRESTful\\b", "skill": "REST API", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bgRPC\\b", "skill": "gRPC", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bWebSocket\\b", "skill": "WebSocket", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bWebSockets\\b", "skill": "WebSocket", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bOAuth\\b", "skill": "OAuth", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bOAuth2\\b", "skill": "OAuth", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bJWT\\b", "skill": "JWT", "case_sensitive": true}
+{"category": "api_concepts", "pattern": "\\bJSON\\s*Web\\s*Token\\b", "skill": "JWT", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bmicroservices\\b", "skill": "Microservices", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bSOAP\\b", "skill": "SOAP", "case_sensitive": true}
+{"category": "api_concepts", "pattern": "\\bAPI\\s*Gateway\\b", "skill": "API Gateway", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bSwagger\\b", "skill": "Swagger", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bOpenAPI\\b", "skill": "OpenAPI", "case_sensitive": false}
+{"category": "api_concepts", "pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false}
+{"category": "security", "pattern": "\\bOWASP\\b", "skill": "OWASP", "case_sensitive": true}
+{"category": "security", "pattern": "\\bpenetration\\s*testing\\b", "skill": "Penetration Testing", "case_sensitive": false}
+{"category": "security", "pattern": "\\bpen\\s*testing\\b", "skill": "Penetration Testing", "case_sensitive": false}
+{"category": "security", "pattern": "\\bsecurity\\s*audit\\b", "skill": "Security Audit", "case_sensitive": false}
+{"category": "security", "pattern": "\\bSSL\\b", "skill": "SSL/TLS", "case_sensitive": true}
+{"category": "security", "pattern": "\\bTLS\\b", "skill": "SSL/TLS", "case_sensitive": true}
+{"category": "security", "pattern": "\\bencryption\\b", "skill": "Encryption", "case_sensitive": false}
+{"category": "security", "pattern": "\\bVPN\\b", "skill": "VPN", "case_sensitive": true}
+{"category": "security", "pattern": "\\bfirewall\\b", "skill": "Firewall", "case_sensitive": false}
+{"category": "security", "pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"category": "security", "pattern": "\\bSOC\\s*2\\b", "skill": "SOC 2", "case_sensitive": false}
+{"category": "security", "pattern": "\\bGDPR\\b", "skill": "GDPR", "case_sensitive": true}
+{"category": "security", "pattern": "\\bHIPAA\\b", "skill": "HIPAA", "case_sensitive": true}
+{"category": "security", "pattern": "\\bcybersecurity\\b", "skill": "Cybersecurity", "case_sensitive": false}
+{"category": "security", "pattern": "\\bDevSecOps\\b", "skill": "DevSecOps", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\biOS\\b", "skill": "iOS", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bAndroid\\b", "skill": "Android", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bReact\\s*Native\\b", "skill": "React Native", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bFlutter\\b", "skill": "Flutter", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bSwift\\b", "skill": "Swift", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bSwiftUI\\b", "skill": "SwiftUI", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bKotlin\\b", "skill": "Kotlin", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bXcode\\b", "skill": "Xcode", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bAndroid\\s*Studio\\b", "skill": "Android Studio", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bXamarin\\b", "skill": "Xamarin", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bIonic\\b", "skill": "Ionic", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bCordova\\b", "skill": "Cordova", "case_sensitive": false}
+{"category": "mobile", "pattern": "\\bPWA\\b", "skill": "PWA", "case_sensitive": true}
+{"category": "mobile", "pattern": "\\bprogressive\\s*web\\s*app\\b", "skill": "PWA", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bRabbitMQ\\b", "skill": "RabbitMQ", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bActiveMQ\\b", "skill": "ActiveMQ", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bSQS\\b", "skill": "AWS SQS", "case_sensitive": true}
+{"category": "messaging_queues", "pattern": "\\bSNS\\b", "skill": "AWS SNS", "case_sensitive": true}
+{"category": "messaging_queues", "pattern": "\\bCelery\\b", "skill": "Celery", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bZeroMQ\\b", "skill": "ZeroMQ", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bPub/Sub\\b", "skill": "Pub/Sub", "case_sensitive": false}
+{"category": "messaging_queues", "pattern": "\\bmessage\\s*queue\\b", "skill": "Message Queue", "case_sensitive": false}

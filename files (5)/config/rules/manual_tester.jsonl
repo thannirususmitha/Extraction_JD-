@@ -1,0 +1,48 @@
+{"pattern": "\\bmanual\\s*testing\\b", "skill": "Manual Testing", "case_sensitive": false}
+{"pattern": "\\bfunctional\\s*testing\\b", "skill": "Functional Testing", "case_sensitive": false}
+{"pattern": "\\bregression\\s*testing\\b", "skill": "Regression Testing", "case_sensitive": false}
+{"pattern": "\\bsmoke\\s*testing\\b", "skill": "Smoke Testing", "case_sensitive": false}
+{"pattern": "\\bsanity\\s*testing\\b", "skill": "Sanity Testing", "case_sensitive": false}
+{"pattern": "\\bexploratory\\s*testing\\b", "skill": "Exploratory Testing", "case_sensitive": false}
+{"pattern": "\\bad-hoc\\s*testing\\b", "skill": "Ad-hoc Testing", "case_sensitive": false}
+{"pattern": "\\bUAT\\b", "skill": "UAT", "case_sensitive": true}
+{"pattern": "\\buser\\s*acceptance\\s*testing\\b", "skill": "User Acceptance Testing", "case_sensitive": false}
+{"pattern": "\\btest\\s*case\\b", "skill": "Test Case Writing", "case_sensitive": false}
+{"pattern": "\\btest\\s*scenario\\b", "skill": "Test Scenarios", "case_sensitive": false}
+{"pattern": "\\btest\\s*plan\\b", "skill": "Test Plan", "case_sensitive": false}
+{"pattern": "\\btest\\s*strategy\\b", "skill": "Test Strategy", "case_sensitive": false}
+{"pattern": "\\btest\\s*execution\\b", "skill": "Test Execution", "case_sensitive": false}
+{"pattern": "\\bdefect\\s*tracking\\b", "skill": "Defect Tracking", "case_sensitive": false}
+{"pattern": "\\bbug\\s*reporting\\b", "skill": "Bug Reporting", "case_sensitive": false}
+{"pattern": "\\bdefect\\s*management\\b", "skill": "Defect Management", "case_sensitive": false}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bBugzilla\\b", "skill": "Bugzilla", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*DevOps\\b", "skill": "Azure DevOps", "case_sensitive": false}
+{"pattern": "\\bTestRail\\b", "skill": "TestRail", "case_sensitive": false}
+{"pattern": "\\bZephyr\\b", "skill": "Zephyr", "case_sensitive": false}
+{"pattern": "\\bqTest\\b", "skill": "qTest", "case_sensitive": false}
+{"pattern": "\\bHP\\s*ALM\\b", "skill": "HP ALM", "case_sensitive": false}
+{"pattern": "\\bQuality\\s*Center\\b", "skill": "Quality Center", "case_sensitive": false}
+{"pattern": "\\bTestLink\\b", "skill": "TestLink", "case_sensitive": false}
+{"pattern": "\\bSTLC\\b", "skill": "STLC", "case_sensitive": true}
+{"pattern": "\\bsoftware\\s*testing\\s*life\\s*cycle\\b", "skill": "Software Testing Life Cycle", "case_sensitive": false}
+{"pattern": "\\bSDLC\\b", "skill": "SDLC", "case_sensitive": true}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bblack\\s*box\\s*testing\\b", "skill": "Black Box Testing", "case_sensitive": false}
+{"pattern": "\\bwhite\\s*box\\s*testing\\b", "skill": "White Box Testing", "case_sensitive": false}
+{"pattern": "\\bgrey\\s*box\\s*testing\\b", "skill": "Grey Box Testing", "case_sensitive": false}
+{"pattern": "\\bboundary\\s*value\\s*analysis\\b", "skill": "Boundary Value Analysis", "case_sensitive": false}
+{"pattern": "\\bequivalence\\s*partitioning\\b", "skill": "Equivalence Partitioning", "case_sensitive": false}
+{"pattern": "\\bdecision\\s*table\\b", "skill": "Decision Table Testing", "case_sensitive": false}
+{"pattern": "\\bstate\\s*transition\\b", "skill": "State Transition Testing", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bdatabase\\s*testing\\b", "skill": "Database Testing", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*testing\\b", "skill": "API Testing", "case_sensitive": false}
+{"pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false}
+{"pattern": "\\bmobile\\s*testing\\b", "skill": "Mobile Testing", "case_sensitive": false}
+{"pattern": "\\bweb\\s*testing\\b", "skill": "Web Testing", "case_sensitive": false}
+{"pattern": "\\bISTQB\\b", "skill": "ISTQB", "case_sensitive": true}
+{"pattern": "\\bCTFL\\b", "skill": "CTFL", "case_sensitive": true}
+{"pattern": "\\btest\\s*metrics\\b", "skill": "Test Metrics", "case_sensitive": false}
+{"pattern": "\\btest\\s*report\\b", "skill": "Test Reporting", "case_sensitive": false}

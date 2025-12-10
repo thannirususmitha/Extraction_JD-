@@ -1,0 +1,51 @@
+{"pattern": "\\bIoT\\b", "skill": "IoT", "case_sensitive": true}
+{"pattern": "\\bInternet\\s*of\\s*Things\\b", "skill": "Internet of Things", "case_sensitive": false}
+{"pattern": "\\bIoT\\s*development\\b", "skill": "IoT Development", "case_sensitive": false}
+{"pattern": "\\bIoT\\s*architecture\\b", "skill": "IoT Architecture", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*systems\\b", "skill": "Embedded Systems", "case_sensitive": false}
+{"pattern": "\\bsensor\\b", "skill": "Sensors", "case_sensitive": false}
+{"pattern": "\\bactuator\\b", "skill": "Actuators", "case_sensitive": false}
+{"pattern": "\\bmicrocontroller\\b", "skill": "Microcontroller", "case_sensitive": false}
+{"pattern": "\\bArduino\\b", "skill": "Arduino", "case_sensitive": false}
+{"pattern": "\\bRaspberry\\s*Pi\\b", "skill": "Raspberry Pi", "case_sensitive": false}
+{"pattern": "\\bESP32\\b", "skill": "ESP32", "case_sensitive": true}
+{"pattern": "\\bESP8266\\b", "skill": "ESP8266", "case_sensitive": true}
+{"pattern": "\\bSTM32\\b", "skill": "STM32", "case_sensitive": true}
+{"pattern": "\\bMQTT\\b", "skill": "MQTT", "case_sensitive": true}
+{"pattern": "\\bCoAP\\b", "skill": "CoAP", "case_sensitive": true}
+{"pattern": "\\bHTTP\\b", "skill": "HTTP", "case_sensitive": true}
+{"pattern": "\\bWebSocket\\b", "skill": "WebSocket", "case_sensitive": false}
+{"pattern": "\\bBluetooth\\b", "skill": "Bluetooth", "case_sensitive": false}
+{"pattern": "\\bBLE\\b", "skill": "BLE", "case_sensitive": true}
+{"pattern": "\\bBluetooth\\s*Low\\s*Energy\\b", "skill": "Bluetooth Low Energy", "case_sensitive": false}
+{"pattern": "\\bZigbee\\b", "skill": "Zigbee", "case_sensitive": false}
+{"pattern": "\\bZ-Wave\\b", "skill": "Z-Wave", "case_sensitive": false}
+{"pattern": "\\bLoRa\\b", "skill": "LoRa", "case_sensitive": false}
+{"pattern": "\\bLoRaWAN\\b", "skill": "LoRaWAN", "case_sensitive": false}
+{"pattern": "\\bNB-IoT\\b", "skill": "NB-IoT", "case_sensitive": false}
+{"pattern": "\\bLTE-M\\b", "skill": "LTE-M", "case_sensitive": false}
+{"pattern": "\\bWi-Fi\\b", "skill": "Wi-Fi", "case_sensitive": false}
+{"pattern": "\\bAWS\\s*IoT\\b", "skill": "AWS IoT", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*IoT\\b", "skill": "Azure IoT", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*IoT\\s*Hub\\b", "skill": "Azure IoT Hub", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Cloud\\s*IoT\\b", "skill": "Google Cloud IoT", "case_sensitive": false}
+{"pattern": "\\bThingsBoard\\b", "skill": "ThingsBoard", "case_sensitive": false}
+{"pattern": "\\bHome\\s*Assistant\\b", "skill": "Home Assistant", "case_sensitive": false}
+{"pattern": "\\bedge\\s*computing\\b", "skill": "Edge Computing", "case_sensitive": false}
+{"pattern": "\\bedge\\s*device\\b", "skill": "Edge Device", "case_sensitive": false}
+{"pattern": "\\bgateway\\b", "skill": "IoT Gateway", "case_sensitive": false}
+{"pattern": "\\bC\\s*programming\\b", "skill": "C Programming", "case_sensitive": false}
+{"pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bMicroPython\\b", "skill": "MicroPython", "case_sensitive": false}
+{"pattern": "\\bCircuitPython\\b", "skill": "CircuitPython", "case_sensitive": false}
+{"pattern": "\\bNode-RED\\b", "skill": "Node-RED", "case_sensitive": false}
+{"pattern": "\\bRTOS\\b", "skill": "RTOS", "case_sensitive": true}
+{"pattern": "\\bFreeRTOS\\b", "skill": "FreeRTOS", "case_sensitive": false}
+{"pattern": "\\bI2C\\b", "skill": "I2C", "case_sensitive": true}
+{"pattern": "\\bSPI\\b", "skill": "SPI", "case_sensitive": true}
+{"pattern": "\\bUART\\b", "skill": "UART", "case_sensitive": true}
+{"pattern": "\\bGPIO\\b", "skill": "GPIO", "case_sensitive": true}
+{"pattern": "\\bdevice\\s*provisioning\\b", "skill": "Device Provisioning", "case_sensitive": false}
+{"pattern": "\\bOTA\\s*updates\\b", "skill": "OTA Updates", "case_sensitive": false}
+{"pattern": "\\bIoT\\s*security\\b", "skill": "IoT Security", "case_sensitive": false}

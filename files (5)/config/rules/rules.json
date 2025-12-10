@@ -1,0 +1,243 @@
+{
+  "version": "1.0.0",
+  "description": "Rule-based skill extraction rules for job descriptions",
+  "last_updated": "2025-01-01",
+  
+  "categories": {
+    "programming_languages": {
+      "description": "Programming and scripting languages",
+      "rules": [
+        {"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false},
+        {"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false},
+        {"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false},
+        {"pattern": "\\bJS\\b", "skill": "JavaScript", "case_sensitive": true},
+        {"pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false},
+        {"pattern": "\\bTS\\b", "skill": "TypeScript", "case_sensitive": true},
+        {"pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false},
+        {"pattern": "\\bC#\\b", "skill": "C#", "case_sensitive": false},
+        {"pattern": "\\bGo\\b", "skill": "Go", "case_sensitive": true},
+        {"pattern": "\\bGolang\\b", "skill": "Go", "case_sensitive": false},
+        {"pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false},
+        {"pattern": "\\bRuby\\b", "skill": "Ruby", "case_sensitive": false},
+        {"pattern": "\\bPHP\\b", "skill": "PHP", "case_sensitive": false},
+        {"pattern": "\\bScala\\b", "skill": "Scala", "case_sensitive": false},
+        {"pattern": "\\bKotlin\\b", "skill": "Kotlin", "case_sensitive": false},
+        {"pattern": "\\bSwift\\b", "skill": "Swift", "case_sensitive": false},
+        {"pattern": "\\bR\\b", "skill": "R", "case_sensitive": true},
+        {"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false},
+        {"pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false},
+        {"pattern": "\\bShell\\s*Script", "skill": "Shell Scripting", "case_sensitive": false}
+      ]
+    },
+    
+    "frameworks_libraries": {
+      "description": "Web frameworks, libraries, and runtime environments",
+      "rules": [
+        {"pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false},
+        {"pattern": "\\bReact\\.js\\b", "skill": "React", "case_sensitive": false},
+        {"pattern": "\\bReactJS\\b", "skill": "React", "case_sensitive": false},
+        {"pattern": "\\bAngular\\b", "skill": "Angular", "case_sensitive": false},
+        {"pattern": "\\bVue\\b", "skill": "Vue.js", "case_sensitive": false},
+        {"pattern": "\\bVue\\.js\\b", "skill": "Vue.js", "case_sensitive": false},
+        {"pattern": "\\bNode\\.js\\b", "skill": "Node.js", "case_sensitive": false},
+        {"pattern": "\\bNodeJS\\b", "skill": "Node.js", "case_sensitive": false},
+        {"pattern": "\\bExpress\\b", "skill": "Express.js", "case_sensitive": false},
+        {"pattern": "\\bExpress\\.js\\b", "skill": "Express.js", "case_sensitive": false},
+        {"pattern": "\\bDjango\\b", "skill": "Django", "case_sensitive": false},
+        {"pattern": "\\bFlask\\b", "skill": "Flask", "case_sensitive": false},
+        {"pattern": "\\bFastAPI\\b", "skill": "FastAPI", "case_sensitive": false},
+        {"pattern": "\\bSpring\\s*Boot\\b", "skill": "Spring Boot", "case_sensitive": false},
+        {"pattern": "\\bSpring\\b", "skill": "Spring", "case_sensitive": false},
+        {"pattern": "\\bRails\\b", "skill": "Ruby on Rails", "case_sensitive": false},
+        {"pattern": "\\bRuby\\s*on\\s*Rails\\b", "skill": "Ruby on Rails", "case_sensitive": false},
+        {"pattern": "\\bNext\\.js\\b", "skill": "Next.js", "case_sensitive": false},
+        {"pattern": "\\bNextJS\\b", "skill": "Next.js", "case_sensitive": false},
+        {"pattern": "\\b\\.NET\\b", "skill": ".NET", "case_sensitive": false},
+        {"pattern": "\\bASP\\.NET\\b", "skill": "ASP.NET", "case_sensitive": false}
+      ]
+    },
+    
+    "databases": {
+      "description": "Database technologies and data stores",
+      "rules": [
+        {"pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false},
+        {"pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false},
+        {"pattern": "\\bPostgres\\b", "skill": "PostgreSQL", "case_sensitive": false},
+        {"pattern": "\\bMongoDB\\b", "skill": "MongoDB", "case_sensitive": false},
+        {"pattern": "\\bMongo\\b", "skill": "MongoDB", "case_sensitive": false},
+        {"pattern": "\\bRedis\\b", "skill": "Redis", "case_sensitive": false},
+        {"pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false},
+        {"pattern": "\\bCassandra\\b", "skill": "Cassandra", "case_sensitive": false},
+        {"pattern": "\\bDynamoDB\\b", "skill": "DynamoDB", "case_sensitive": false},
+        {"pattern": "\\bSQL\\s*Server\\b", "skill": "SQL Server", "case_sensitive": false},
+        {"pattern": "\\bOracle\\b", "skill": "Oracle", "case_sensitive": false},
+        {"pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false},
+        {"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false},
+        {"pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false},
+        {"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false},
+        {"pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+      ]
+    },
+    
+    "cloud_platforms": {
+      "description": "Cloud service providers and platforms",
+      "rules": [
+        {"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true},
+        {"pattern": "\\bAmazon\\s*Web\\s*Services\\b", "skill": "AWS", "case_sensitive": false},
+        {"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false},
+        {"pattern": "\\bMicrosoft\\s*Azure\\b", "skill": "Azure", "case_sensitive": false},
+        {"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true},
+        {"pattern": "\\bGoogle\\s*Cloud\\b", "skill": "GCP", "case_sensitive": false},
+        {"pattern": "\\bHeroku\\b", "skill": "Heroku", "case_sensitive": false},
+        {"pattern": "\\bDigitalOcean\\b", "skill": "DigitalOcean", "case_sensitive": false},
+        {"pattern": "\\bVercel\\b", "skill": "Vercel", "case_sensitive": false},
+        {"pattern": "\\bNetlify\\b", "skill": "Netlify", "case_sensitive": false}
+      ]
+    },
+    
+    "devops_tools": {
+      "description": "DevOps, CI/CD, and infrastructure tools",
+      "rules": [
+        {"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false},
+        {"pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false},
+        {"pattern": "\\bK8s\\b", "skill": "Kubernetes", "case_sensitive": false},
+        {"pattern": "\\bJenkins\\b", "skill": "Jenkins", "case_sensitive": false},
+        {"pattern": "\\bTerraform\\b", "skill": "Terraform", "case_sensitive": false},
+        {"pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false},
+        {"pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false},
+        {"pattern": "\\bGitHub\\b", "skill": "GitHub", "case_sensitive": false},
+        {"pattern": "\\bGitLab\\b", "skill": "GitLab", "case_sensitive": false},
+        {"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false},
+        {"pattern": "\\bCI\\s*/\\s*CD\\b", "skill": "CI/CD", "case_sensitive": false},
+        {"pattern": "\\bLinux\\b", "skill": "Linux", "case_sensitive": false},
+        {"pattern": "\\bNginx\\b", "skill": "Nginx", "case_sensitive": false},
+        {"pattern": "\\bApache\\b", "skill": "Apache", "case_sensitive": false},
+        {"pattern": "\\bGrafana\\b", "skill": "Grafana", "case_sensitive": false},
+        {"pattern": "\\bPrometheus\\b", "skill": "Prometheus", "case_sensitive": false},
+        {"pattern": "\\bDatadog\\b", "skill": "Datadog", "case_sensitive": false}
+      ]
+    },
+    
+    "ml_ai_tools": {
+      "description": "Machine Learning and AI frameworks",
+      "rules": [
+        {"pattern": "\\bTensorFlow\\b", "skill": "TensorFlow", "case_sensitive": false},
+        {"pattern": "\\bPyTorch\\b", "skill": "PyTorch", "case_sensitive": false},
+        {"pattern": "\\bKeras\\b", "skill": "Keras", "case_sensitive": false},
+        {"pattern": "\\bScikit-Learn\\b", "skill": "Scikit-Learn", "case_sensitive": false},
+        {"pattern": "\\bscikit\\s*learn\\b", "skill": "Scikit-Learn", "case_sensitive": false},
+        {"pattern": "\\bsklearn\\b", "skill": "Scikit-Learn", "case_sensitive": false},
+        {"pattern": "\\bPandas\\b", "skill": "Pandas", "case_sensitive": false},
+        {"pattern": "\\bNumPy\\b", "skill": "NumPy", "case_sensitive": false},
+        {"pattern": "\\bOpenCV\\b", "skill": "OpenCV", "case_sensitive": false},
+        {"pattern": "\\bNLP\\b", "skill": "NLP", "case_sensitive": true},
+        {"pattern": "\\bnatural\\s*language\\s*processing\\b", "skill": "NLP", "case_sensitive": false},
+        {"pattern": "\\bdeep\\s*learning\\b", "skill": "Deep Learning", "case_sensitive": false},
+        {"pattern": "\\bmachine\\s*learning\\b", "skill": "Machine Learning", "case_sensitive": false},
+        {"pattern": "\\bML\\b", "skill": "Machine Learning", "case_sensitive": true},
+        {"pattern": "\\bMLOps\\b", "skill": "MLOps", "case_sensitive": false},
+        {"pattern": "\\bML\\s*Ops\\b", "skill": "MLOps", "case_sensitive": false},
+        {"pattern": "\\bHugging\\s*Face\\b", "skill": "Hugging Face", "case_sensitive": false},
+        {"pattern": "\\bLangChain\\b", "skill": "LangChain", "case_sensitive": false},
+        {"pattern": "\\bLLM\\b", "skill": "LLM", "case_sensitive": true}
+      ]
+    },
+    
+    "data_tools": {
+      "description": "Data engineering and analytics tools",
+      "rules": [
+        {"pattern": "\\bApache\\s*Spark\\b", "skill": "Apache Spark", "case_sensitive": false},
+        {"pattern": "\\bSpark\\b", "skill": "Apache Spark", "case_sensitive": false},
+        {"pattern": "\\bApache\\s*Kafka\\b", "skill": "Apache Kafka", "case_sensitive": false},
+        {"pattern": "\\bKafka\\b", "skill": "Apache Kafka", "case_sensitive": false},
+        {"pattern": "\\bAirflow\\b", "skill": "Apache Airflow", "case_sensitive": false},
+        {"pattern": "\\bDatabricks\\b", "skill": "Databricks", "case_sensitive": false},
+        {"pattern": "\\bdbt\\b", "skill": "dbt", "case_sensitive": true},
+        {"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false},
+        {"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false},
+        {"pattern": "\\bPowerBI\\b", "skill": "Power BI", "case_sensitive": false},
+        {"pattern": "\\bLooker\\b", "skill": "Looker", "case_sensitive": false},
+        {"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false},
+        {"pattern": "\\bETL\\b", "skill": "ETL", "case_sensitive": true},
+        {"pattern": "\\bELT\\b", "skill": "ELT", "case_sensitive": true},
+        {"pattern": "\\bdata\\s*visualization\\b", "skill": "Data Visualization", "case_sensitive": false},
+        {"pattern": "\\bdata\\s*cleaning\\b", "skill": "Data Cleaning", "case_sensitive": false},
+        {"pattern": "\\bdata\\s*modeling\\b", "skill": "Data Modeling", "case_sensitive": false}
+      ]
+    },
+    
+    "testing_tools": {
+      "description": "Testing frameworks and tools",
+      "rules": [
+        {"pattern": "\\bSelenium\\b", "skill": "Selenium", "case_sensitive": false},
+        {"pattern": "\\bJUnit\\b", "skill": "JUnit", "case_sensitive": false},
+        {"pattern": "\\bTestNG\\b", "skill": "TestNG", "case_sensitive": false},
+        {"pattern": "\\bPytest\\b", "skill": "Pytest", "case_sensitive": false},
+        {"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false},
+        {"pattern": "\\bCypress\\b", "skill": "Cypress", "case_sensitive": false},
+        {"pattern": "\\bPlaywright\\b", "skill": "Playwright", "case_sensitive": false},
+        {"pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false},
+        {"pattern": "\\bmanual\\s*testing\\b", "skill": "Manual Testing", "case_sensitive": false},
+        {"pattern": "\\bautomation\\s*testing\\b", "skill": "Automation Testing", "case_sensitive": false},
+        {"pattern": "\\bregression\\s*testing\\b", "skill": "Regression Testing", "case_sensitive": false},
+        {"pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false},
+        {"pattern": "\\btest\\s*case\\b", "skill": "Test Case Writing", "case_sensitive": false}
+      ]
+    },
+    
+    "design_tools": {
+      "description": "UI/UX design tools and concepts",
+      "rules": [
+        {"pattern": "\\bFigma\\b", "skill": "Figma", "case_sensitive": false},
+        {"pattern": "\\bAdobe\\s*XD\\b", "skill": "Adobe XD", "case_sensitive": false},
+        {"pattern": "\\bSketch\\b", "skill": "Sketch", "case_sensitive": false},
+        {"pattern": "\\bInVision\\b", "skill": "InVision", "case_sensitive": false},
+        {"pattern": "\\bPhotoshop\\b", "skill": "Photoshop", "case_sensitive": false},
+        {"pattern": "\\bIllustrator\\b", "skill": "Illustrator", "case_sensitive": false},
+        {"pattern": "\\bwireframing\\b", "skill": "Wireframing", "case_sensitive": false},
+        {"pattern": "\\bprototyping\\b", "skill": "Prototyping", "case_sensitive": false},
+        {"pattern": "\\buser\\s*testing\\b", "skill": "User Testing", "case_sensitive": false},
+        {"pattern": "\\bUX\\s*research\\b", "skill": "UX Research", "case_sensitive": false},
+        {"pattern": "\\bUI/UX\\b", "skill": "UI/UX Design", "case_sensitive": false},
+        {"pattern": "\\bresponsive\\s*design\\b", "skill": "Responsive Design", "case_sensitive": false},
+        {"pattern": "\\bdesign\\s*systems\\b", "skill": "Design Systems", "case_sensitive": false}
+      ]
+    },
+    
+    "soft_skills": {
+      "description": "Soft skills and methodologies",
+      "rules": [
+        {"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false},
+        {"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false},
+        {"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false},
+        {"pattern": "\\bcommunication\\b", "skill": "Communication", "case_sensitive": false},
+        {"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false},
+        {"pattern": "\\brequirement.*gathering\\b", "skill": "Requirement Gathering", "case_sensitive": false},
+        {"pattern": "\\bdocumentation\\b", "skill": "Documentation", "case_sensitive": false},
+        {"pattern": "\\bproblem\\s*solving\\b", "skill": "Problem Solving", "case_sensitive": false},
+        {"pattern": "\\bteam\\s*work\\b", "skill": "Teamwork", "case_sensitive": false}
+      ]
+    },
+    
+    "api_concepts": {
+      "description": "API and web service concepts",
+      "rules": [
+        {"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false},
+        {"pattern": "\\bRESTful\\b", "skill": "REST API", "case_sensitive": false},
+        {"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false},
+        {"pattern": "\\bgRPC\\b", "skill": "gRPC", "case_sensitive": false},
+        {"pattern": "\\bWebSocket\\b", "skill": "WebSocket", "case_sensitive": false},
+        {"pattern": "\\bOAuth\\b", "skill": "OAuth", "case_sensitive": false},
+        {"pattern": "\\bJWT\\b", "skill": "JWT", "case_sensitive": true},
+        {"pattern": "\\bmicroservices\\b", "skill": "Microservices", "case_sensitive": false}
+      ]
+    }
+  },
+  
+  "global_settings": {
+    "default_case_sensitive": false,
+    "remove_duplicates": true,
+    "normalize_skills": true,
+    "min_confidence": 0.8
+  }
+}

@@ -1,0 +1,42 @@
+{"pattern": "\\bQA\\b", "skill": "QA", "case_sensitive": true}
+{"pattern": "\\bquality\\s*assurance\\b", "skill": "Quality Assurance", "case_sensitive": false}
+{"pattern": "\\bsoftware\\s*testing\\b", "skill": "Software Testing", "case_sensitive": false}
+{"pattern": "\\btest\\s*engineer\\b", "skill": "Test Engineer", "case_sensitive": false}
+{"pattern": "\\bmanual\\s*testing\\b", "skill": "Manual Testing", "case_sensitive": false}
+{"pattern": "\\bautomation\\s*testing\\b", "skill": "Automation Testing", "case_sensitive": false}
+{"pattern": "\\bautomated\\s*testing\\b", "skill": "Automation Testing", "case_sensitive": false}
+{"pattern": "\\btest\\s*automation\\b", "skill": "Test Automation", "case_sensitive": false}
+{"pattern": "\\bSelenium\\b", "skill": "Selenium", "case_sensitive": false}
+{"pattern": "\\bSelenium\\s*WebDriver\\b", "skill": "Selenium WebDriver", "case_sensitive": false}
+{"pattern": "\\bCypress\\b", "skill": "Cypress", "case_sensitive": false}
+{"pattern": "\\bPlaywright\\b", "skill": "Playwright", "case_sensitive": false}
+{"pattern": "\\bPuppeteer\\b", "skill": "Puppeteer", "case_sensitive": false}
+{"pattern": "\\bAppium\\b", "skill": "Appium", "case_sensitive": false}
+{"pattern": "\\bTestNG\\b", "skill": "TestNG", "case_sensitive": false}
+{"pattern": "\\bJUnit\\b", "skill": "JUnit", "case_sensitive": false}
+{"pattern": "\\bPytest\\b", "skill": "Pytest", "case_sensitive": false}
+{"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"pattern": "\\bMocha\\b", "skill": "Mocha", "case_sensitive": false}
+{"pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false}
+{"pattern": "\\bSoapUI\\b", "skill": "SoapUI", "case_sensitive": false}
+{"pattern": "\\bJMeter\\b", "skill": "JMeter", "case_sensitive": false}
+{"pattern": "\\bLocust\\b", "skill": "Locust", "case_sensitive": false}
+{"pattern": "\\btest\\s*case\\b", "skill": "Test Case Writing", "case_sensitive": false}
+{"pattern": "\\btest\\s*plan\\b", "skill": "Test Planning", "case_sensitive": false}
+{"pattern": "\\btest\\s*strategy\\b", "skill": "Test Strategy", "case_sensitive": false}
+{"pattern": "\\bregression\\s*testing\\b", "skill": "Regression Testing", "case_sensitive": false}
+{"pattern": "\\bsmoke\\s*testing\\b", "skill": "Smoke Testing", "case_sensitive": false}
+{"pattern": "\\bintegration\\s*testing\\b", "skill": "Integration Testing", "case_sensitive": false}
+{"pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false}
+{"pattern": "\\bperformance\\s*testing\\b", "skill": "Performance Testing", "case_sensitive": false}
+{"pattern": "\\bload\\s*testing\\b", "skill": "Load Testing", "case_sensitive": false}
+{"pattern": "\\bstress\\s*testing\\b", "skill": "Stress Testing", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*testing\\b", "skill": "API Testing", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*testing\\b", "skill": "Security Testing", "case_sensitive": false}
+{"pattern": "\\bTDD\\b", "skill": "TDD", "case_sensitive": true}
+{"pattern": "\\bBDD\\b", "skill": "BDD", "case_sensitive": true}
+{"pattern": "\\bCucumber\\b", "skill": "Cucumber", "case_sensitive": false}
+{"pattern": "\\bGherkin\\b", "skill": "Gherkin", "case_sensitive": false}
+{"pattern": "\\bbug\\s*tracking\\b", "skill": "Bug Tracking", "case_sensitive": false}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bBugzilla\\b", "skill": "Bugzilla", "case_sensitive": false}

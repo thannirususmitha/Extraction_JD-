@@ -1,0 +1,49 @@
+{"pattern": "\\brisk\\s*analysis\\b", "skill": "Risk Analysis", "case_sensitive": false}
+{"pattern": "\\brisk\\s*management\\b", "skill": "Risk Management", "case_sensitive": false}
+{"pattern": "\\brisk\\s*assessment\\b", "skill": "Risk Assessment", "case_sensitive": false}
+{"pattern": "\\brisk\\s*modeling\\b", "skill": "Risk Modeling", "case_sensitive": false}
+{"pattern": "\\brisk\\s*mitigation\\b", "skill": "Risk Mitigation", "case_sensitive": false}
+{"pattern": "\\bcredit\\s*risk\\b", "skill": "Credit Risk", "case_sensitive": false}
+{"pattern": "\\bmarket\\s*risk\\b", "skill": "Market Risk", "case_sensitive": false}
+{"pattern": "\\boperational\\s*risk\\b", "skill": "Operational Risk", "case_sensitive": false}
+{"pattern": "\\bliquidity\\s*risk\\b", "skill": "Liquidity Risk", "case_sensitive": false}
+{"pattern": "\\bcounterparty\\s*risk\\b", "skill": "Counterparty Risk", "case_sensitive": false}
+{"pattern": "\\bregulatory\\s*risk\\b", "skill": "Regulatory Risk", "case_sensitive": false}
+{"pattern": "\\bVaR\\b", "skill": "VaR", "case_sensitive": true}
+{"pattern": "\\bValue\\s*at\\s*Risk\\b", "skill": "Value at Risk", "case_sensitive": false}
+{"pattern": "\\bstress\\s*testing\\b", "skill": "Stress Testing", "case_sensitive": false}
+{"pattern": "\\bscenario\\s*analysis\\b", "skill": "Scenario Analysis", "case_sensitive": false}
+{"pattern": "\\bMonte\\s*Carlo\\b", "skill": "Monte Carlo Simulation", "case_sensitive": false}
+{"pattern": "\\bsensitivity\\s*analysis\\b", "skill": "Sensitivity Analysis", "case_sensitive": false}
+{"pattern": "\\bBasel\\b", "skill": "Basel Framework", "case_sensitive": false}
+{"pattern": "\\bBasel\\s*II\\b", "skill": "Basel II", "case_sensitive": false}
+{"pattern": "\\bBasel\\s*III\\b", "skill": "Basel III", "case_sensitive": false}
+{"pattern": "\\bregulatory\\s*compliance\\b", "skill": "Regulatory Compliance", "case_sensitive": false}
+{"pattern": "\\bSOX\\b", "skill": "SOX", "case_sensitive": true}
+{"pattern": "\\bDodd-Frank\\b", "skill": "Dodd-Frank", "case_sensitive": false}
+{"pattern": "\\bFRM\\b", "skill": "FRM", "case_sensitive": true}
+{"pattern": "\\bPRM\\b", "skill": "PRM", "case_sensitive": true}
+{"pattern": "\\bERM\\b", "skill": "ERM", "case_sensitive": true}
+{"pattern": "\\benterprise\\s*risk\\s*management\\b", "skill": "Enterprise Risk Management", "case_sensitive": false}
+{"pattern": "\\bCOSO\\b", "skill": "COSO", "case_sensitive": true}
+{"pattern": "\\binternal\\s*controls\\b", "skill": "Internal Controls", "case_sensitive": false}
+{"pattern": "\\baudit\\b", "skill": "Audit", "case_sensitive": false}
+{"pattern": "\\bfraud\\s*detection\\b", "skill": "Fraud Detection", "case_sensitive": false}
+{"pattern": "\\bAML\\b", "skill": "AML", "case_sensitive": true}
+{"pattern": "\\banti-money\\s*laundering\\b", "skill": "Anti-Money Laundering", "case_sensitive": false}
+{"pattern": "\\bKYC\\b", "skill": "KYC", "case_sensitive": true}
+{"pattern": "\\bknow\\s*your\\s*customer\\b", "skill": "Know Your Customer", "case_sensitive": false}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bR\\b", "skill": "R", "case_sensitive": true}
+{"pattern": "\\bSAS\\b", "skill": "SAS", "case_sensitive": true}
+{"pattern": "\\bstatistical\\s*analysis\\b", "skill": "Statistical Analysis", "case_sensitive": false}
+{"pattern": "\\bquantitative\\s*analysis\\b", "skill": "Quantitative Analysis", "case_sensitive": false}
+{"pattern": "\\bprobability\\b", "skill": "Probability", "case_sensitive": false}
+{"pattern": "\\bstatistics\\b", "skill": "Statistics", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\brisk\\s*reporting\\b", "skill": "Risk Reporting", "case_sensitive": false}
+{"pattern": "\\bdashboard\\b", "skill": "Dashboard", "case_sensitive": false}
+{"pattern": "\\bGRC\\b", "skill": "GRC", "case_sensitive": true}

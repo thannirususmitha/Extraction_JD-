@@ -1,0 +1,52 @@
+{"pattern": "\\bblockchain\\b", "skill": "Blockchain", "case_sensitive": false}
+{"pattern": "\\bblockchain\\s*development\\b", "skill": "Blockchain Development", "case_sensitive": false}
+{"pattern": "\\bdistributed\\s*ledger\\b", "skill": "Distributed Ledger", "case_sensitive": false}
+{"pattern": "\\bDLT\\b", "skill": "DLT", "case_sensitive": true}
+{"pattern": "\\bEthereum\\b", "skill": "Ethereum", "case_sensitive": false}
+{"pattern": "\\bSolidity\\b", "skill": "Solidity", "case_sensitive": false}
+{"pattern": "\\bsmart\\s*contract\\b", "skill": "Smart Contracts", "case_sensitive": false}
+{"pattern": "\\bERC-20\\b", "skill": "ERC-20", "case_sensitive": false}
+{"pattern": "\\bERC-721\\b", "skill": "ERC-721", "case_sensitive": false}
+{"pattern": "\\bERC-1155\\b", "skill": "ERC-1155", "case_sensitive": false}
+{"pattern": "\\bNFT\\b", "skill": "NFT", "case_sensitive": true}
+{"pattern": "\\bWeb3\\b", "skill": "Web3", "case_sensitive": false}
+{"pattern": "\\bWeb3\\.js\\b", "skill": "Web3.js", "case_sensitive": false}
+{"pattern": "\\bethers\\.js\\b", "skill": "ethers.js", "case_sensitive": false}
+{"pattern": "\\bHardhat\\b", "skill": "Hardhat", "case_sensitive": false}
+{"pattern": "\\bTruffle\\b", "skill": "Truffle", "case_sensitive": false}
+{"pattern": "\\bFoundry\\b", "skill": "Foundry", "case_sensitive": false}
+{"pattern": "\\bGanache\\b", "skill": "Ganache", "case_sensitive": false}
+{"pattern": "\\bRemix\\b", "skill": "Remix IDE", "case_sensitive": false}
+{"pattern": "\\bOpenZeppelin\\b", "skill": "OpenZeppelin", "case_sensitive": false}
+{"pattern": "\\bMetaMask\\b", "skill": "MetaMask", "case_sensitive": false}
+{"pattern": "\\bIPFS\\b", "skill": "IPFS", "case_sensitive": true}
+{"pattern": "\\bdecentralized\\s*storage\\b", "skill": "Decentralized Storage", "case_sensitive": false}
+{"pattern": "\\bPolygon\\b", "skill": "Polygon", "case_sensitive": false}
+{"pattern": "\\bBinance\\s*Smart\\s*Chain\\b", "skill": "Binance Smart Chain", "case_sensitive": false}
+{"pattern": "\\bBSC\\b", "skill": "BSC", "case_sensitive": true}
+{"pattern": "\\bAvalanche\\b", "skill": "Avalanche", "case_sensitive": false}
+{"pattern": "\\bSolana\\b", "skill": "Solana", "case_sensitive": false}
+{"pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false}
+{"pattern": "\\bCardano\\b", "skill": "Cardano", "case_sensitive": false}
+{"pattern": "\\bPolkadot\\b", "skill": "Polkadot", "case_sensitive": false}
+{"pattern": "\\bHyperledger\\b", "skill": "Hyperledger", "case_sensitive": false}
+{"pattern": "\\bHyperledger\\s*Fabric\\b", "skill": "Hyperledger Fabric", "case_sensitive": false}
+{"pattern": "\\bDeFi\\b", "skill": "DeFi", "case_sensitive": false}
+{"pattern": "\\bdecentralized\\s*finance\\b", "skill": "Decentralized Finance", "case_sensitive": false}
+{"pattern": "\\bDAO\\b", "skill": "DAO", "case_sensitive": true}
+{"pattern": "\\bdecentralized\\s*application\\b", "skill": "Decentralized Application", "case_sensitive": false}
+{"pattern": "\\bdApp\\b", "skill": "dApp", "case_sensitive": false}
+{"pattern": "\\btoken\\s*economics\\b", "skill": "Token Economics", "case_sensitive": false}
+{"pattern": "\\btokenomics\\b", "skill": "Tokenomics", "case_sensitive": false}
+{"pattern": "\\bconsensus\\s*mechanism\\b", "skill": "Consensus Mechanism", "case_sensitive": false}
+{"pattern": "\\bProof\\s*of\\s*Stake\\b", "skill": "Proof of Stake", "case_sensitive": false}
+{"pattern": "\\bPoS\\b", "skill": "PoS", "case_sensitive": true}
+{"pattern": "\\bProof\\s*of\\s*Work\\b", "skill": "Proof of Work", "case_sensitive": false}
+{"pattern": "\\bPoW\\b", "skill": "PoW", "case_sensitive": true}
+{"pattern": "\\bcryptography\\b", "skill": "Cryptography", "case_sensitive": false}
+{"pattern": "\\bhashing\\b", "skill": "Hashing", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*audit\\b", "skill": "Security Audit", "case_sensitive": false}
+{"pattern": "\\bgas\\s*optimization\\b", "skill": "Gas Optimization", "case_sensitive": false}
+{"pattern": "\\bThe\\s*Graph\\b", "skill": "The Graph", "case_sensitive": false}
+{"pattern": "\\bChainlink\\b", "skill": "Chainlink", "case_sensitive": false}
+{"pattern": "\\boracle\\b", "skill": "Oracle", "case_sensitive": false}

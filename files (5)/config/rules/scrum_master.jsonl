@@ -1,0 +1,48 @@
+{"pattern": "\\bScrum\\s*Master\\b", "skill": "Scrum Master", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bAgile\\s*coaching\\b", "skill": "Agile Coaching", "case_sensitive": false}
+{"pattern": "\\bservant\\s*leadership\\b", "skill": "Servant Leadership", "case_sensitive": false}
+{"pattern": "\\bfacilitation\\b", "skill": "Facilitation", "case_sensitive": false}
+{"pattern": "\\bsprint\\s*planning\\b", "skill": "Sprint Planning", "case_sensitive": false}
+{"pattern": "\\bsprint\\s*review\\b", "skill": "Sprint Review", "case_sensitive": false}
+{"pattern": "\\bsprint\\s*retrospective\\b", "skill": "Sprint Retrospective", "case_sensitive": false}
+{"pattern": "\\bdaily\\s*standup\\b", "skill": "Daily Standup", "case_sensitive": false}
+{"pattern": "\\bdaily\\s*scrum\\b", "skill": "Daily Scrum", "case_sensitive": false}
+{"pattern": "\\bbacklog\\s*refinement\\b", "skill": "Backlog Refinement", "case_sensitive": false}
+{"pattern": "\\bbacklog\\s*grooming\\b", "skill": "Backlog Grooming", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*backlog\\b", "skill": "Product Backlog", "case_sensitive": false}
+{"pattern": "\\bsprint\\s*backlog\\b", "skill": "Sprint Backlog", "case_sensitive": false}
+{"pattern": "\\buser\\s*stories\\b", "skill": "User Stories", "case_sensitive": false}
+{"pattern": "\\bacceptance\\s*criteria\\b", "skill": "Acceptance Criteria", "case_sensitive": false}
+{"pattern": "\\bdefinition\\s*of\\s*done\\b", "skill": "Definition of Done", "case_sensitive": false}
+{"pattern": "\\bdefinition\\s*of\\s*ready\\b", "skill": "Definition of Ready", "case_sensitive": false}
+{"pattern": "\\bstory\\s*points\\b", "skill": "Story Points", "case_sensitive": false}
+{"pattern": "\\bvelocity\\b", "skill": "Velocity", "case_sensitive": false}
+{"pattern": "\\bburndown\\s*chart\\b", "skill": "Burndown Chart", "case_sensitive": false}
+{"pattern": "\\bburnup\\s*chart\\b", "skill": "Burnup Chart", "case_sensitive": false}
+{"pattern": "\\bcumulative\\s*flow\\b", "skill": "Cumulative Flow Diagram", "case_sensitive": false}
+{"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}
+{"pattern": "\\bSAFe\\b", "skill": "SAFe", "case_sensitive": true}
+{"pattern": "\\bLeSS\\b", "skill": "LeSS", "case_sensitive": true}
+{"pattern": "\\bScrum@Scale\\b", "skill": "Scrum@Scale", "case_sensitive": false}
+{"pattern": "\\bCSM\\b", "skill": "CSM", "case_sensitive": true}
+{"pattern": "\\bPSM\\b", "skill": "PSM", "case_sensitive": true}
+{"pattern": "\\bA-CSM\\b", "skill": "A-CSM", "case_sensitive": true}
+{"pattern": "\\bCSP\\b", "skill": "CSP", "case_sensitive": true}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*DevOps\\b", "skill": "Azure DevOps", "case_sensitive": false}
+{"pattern": "\\bRally\\b", "skill": "Rally", "case_sensitive": false}
+{"pattern": "\\bVersionOne\\b", "skill": "VersionOne", "case_sensitive": false}
+{"pattern": "\\bTrello\\b", "skill": "Trello", "case_sensitive": false}
+{"pattern": "\\bMiro\\b", "skill": "Miro", "case_sensitive": false}
+{"pattern": "\\bMural\\b", "skill": "Mural", "case_sensitive": false}
+{"pattern": "\\bimpediment\\s*removal\\b", "skill": "Impediment Removal", "case_sensitive": false}
+{"pattern": "\\bcontinuous\\s*improvement\\b", "skill": "Continuous Improvement", "case_sensitive": false}
+{"pattern": "\\bkaizen\\b", "skill": "Kaizen", "case_sensitive": false}
+{"pattern": "\\bteam\\s*dynamics\\b", "skill": "Team Dynamics", "case_sensitive": false}
+{"pattern": "\\bconflict\\s*resolution\\b", "skill": "Conflict Resolution", "case_sensitive": false}
+{"pattern": "\\bcoaching\\b", "skill": "Coaching", "case_sensitive": false}
+{"pattern": "\\bmentoring\\b", "skill": "Mentoring", "case_sensitive": false}
+{"pattern": "\\bchange\\s*management\\b", "skill": "Change Management", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}

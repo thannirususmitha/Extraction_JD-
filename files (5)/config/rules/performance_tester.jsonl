@@ -1,0 +1,49 @@
+{"pattern": "\\bperformance\\s*testing\\b", "skill": "Performance Testing", "case_sensitive": false}
+{"pattern": "\\bload\\s*testing\\b", "skill": "Load Testing", "case_sensitive": false}
+{"pattern": "\\bstress\\s*testing\\b", "skill": "Stress Testing", "case_sensitive": false}
+{"pattern": "\\bvolume\\s*testing\\b", "skill": "Volume Testing", "case_sensitive": false}
+{"pattern": "\\bsoak\\s*testing\\b", "skill": "Soak Testing", "case_sensitive": false}
+{"pattern": "\\bendurance\\s*testing\\b", "skill": "Endurance Testing", "case_sensitive": false}
+{"pattern": "\\bspike\\s*testing\\b", "skill": "Spike Testing", "case_sensitive": false}
+{"pattern": "\\bscalability\\s*testing\\b", "skill": "Scalability Testing", "case_sensitive": false}
+{"pattern": "\\bbenchmarking\\b", "skill": "Benchmarking", "case_sensitive": false}
+{"pattern": "\\bJMeter\\b", "skill": "JMeter", "case_sensitive": false}
+{"pattern": "\\bApache\\s*JMeter\\b", "skill": "Apache JMeter", "case_sensitive": false}
+{"pattern": "\\bLoadRunner\\b", "skill": "LoadRunner", "case_sensitive": false}
+{"pattern": "\\bHP\\s*LoadRunner\\b", "skill": "HP LoadRunner", "case_sensitive": false}
+{"pattern": "\\bGatling\\b", "skill": "Gatling", "case_sensitive": false}
+{"pattern": "\\bLocust\\b", "skill": "Locust", "case_sensitive": false}
+{"pattern": "\\bk6\\b", "skill": "k6", "case_sensitive": false}
+{"pattern": "\\bNeoLoad\\b", "skill": "NeoLoad", "case_sensitive": false}
+{"pattern": "\\bBlazeMeter\\b", "skill": "BlazeMeter", "case_sensitive": false}
+{"pattern": "\\bArtillery\\b", "skill": "Artillery", "case_sensitive": false}
+{"pattern": "\\bwrk\\b", "skill": "wrk", "case_sensitive": false}
+{"pattern": "\\bApacheBench\\b", "skill": "ApacheBench", "case_sensitive": false}
+{"pattern": "\\bab\\s*tool\\b", "skill": "ab Tool", "case_sensitive": false}
+{"pattern": "\\bresponse\\s*time\\b", "skill": "Response Time Analysis", "case_sensitive": false}
+{"pattern": "\\bthroughput\\b", "skill": "Throughput Analysis", "case_sensitive": false}
+{"pattern": "\\blatency\\b", "skill": "Latency Analysis", "case_sensitive": false}
+{"pattern": "\\bconcurrent\\s*users\\b", "skill": "Concurrent Users", "case_sensitive": false}
+{"pattern": "\\bTPS\\b", "skill": "TPS", "case_sensitive": true}
+{"pattern": "\\btransactions\\s*per\\s*second\\b", "skill": "Transactions Per Second", "case_sensitive": false}
+{"pattern": "\\bpercentile\\b", "skill": "Percentile Analysis", "case_sensitive": false}
+{"pattern": "\\bbottleneck\\s*analysis\\b", "skill": "Bottleneck Analysis", "case_sensitive": false}
+{"pattern": "\\bprofiling\\b", "skill": "Profiling", "case_sensitive": false}
+{"pattern": "\\bAPM\\b", "skill": "APM", "case_sensitive": true}
+{"pattern": "\\bapplication\\s*performance\\s*monitoring\\b", "skill": "Application Performance Monitoring", "case_sensitive": false}
+{"pattern": "\\bDynatrace\\b", "skill": "Dynatrace", "case_sensitive": false}
+{"pattern": "\\bNew\\s*Relic\\b", "skill": "New Relic", "case_sensitive": false}
+{"pattern": "\\bAppDynamics\\b", "skill": "AppDynamics", "case_sensitive": false}
+{"pattern": "\\bDatadog\\b", "skill": "Datadog", "case_sensitive": false}
+{"pattern": "\\bGrafana\\b", "skill": "Grafana", "case_sensitive": false}
+{"pattern": "\\bPrometheus\\b", "skill": "Prometheus", "case_sensitive": false}
+{"pattern": "\\bSplunk\\b", "skill": "Splunk", "case_sensitive": false}
+{"pattern": "\\bworkload\\s*modeling\\b", "skill": "Workload Modeling", "case_sensitive": false}
+{"pattern": "\\btest\\s*scenario\\s*design\\b", "skill": "Test Scenario Design", "case_sensitive": false}
+{"pattern": "\\bscripting\\b", "skill": "Scripting", "case_sensitive": false}
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bGroovy\\b", "skill": "Groovy", "case_sensitive": false}
+{"pattern": "\\bScala\\b", "skill": "Scala", "case_sensitive": false}
+{"pattern": "\\bperformance\\s*tuning\\b", "skill": "Performance Tuning", "case_sensitive": false}
+{"pattern": "\\bcapacity\\s*planning\\b", "skill": "Capacity Planning", "case_sensitive": false}

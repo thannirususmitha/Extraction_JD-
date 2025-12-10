@@ -1,0 +1,35 @@
+┌────────────────────────────────────────────────────────────────────┐
+│                      BATCH EXTRACTION RESULTS                      │
+├────────────────────────────────────────────────────────────────────┤
+│ Jobs Processed: 7                                                  │
+│ Unique Skills Found: 60                                            │
+│ Total Skill Mentions: 64                                           │
+│ Average Skills per Job: 9.14                                       │
+├────────────────────────────────────────────────────────────────────┤
+│                           TOP 10 SKILLS                            │
+├───────────────────────────────────┬────────────────────────────────┤
+│ Skill                             │ Frequency                      │
+├───────────────────────────────────┼────────────────────────────────┤
+│ Business Intelligence             │ ██████ (2)                     │
+│ Power BI                          │ ██████ (2)                     │
+│ Python                            │ ██████ (2)                     │
+│ SQL                               │ ██████ (2)                     │
+│ Dashboard                         │ ███ (1)                        │
+│ Data Analyst                      │ ███ (1)                        │
+│ Data Cleaning                     │ ███ (1)                        │
+│ Data Visualization                │ ███ (1)                        │
+│ Excel                             │ ███ (1)                        │
+│ Reporting                         │ ███ (1)                        │
+├───────────────────────────────────┴────────────────────────────────┤
+│                           SKILLS BY ROLE                           │
+├─────────────────────────┬──────────────────────────────────────────┤
+│ Role                    │ Skills                                   │
+├─────────────────────────┼──────────────────────────────────────────┤
+│ Data Analyst            │ Business Intelligence, Dashboard, Data A │
+│ Full Stack Developer    │ Express.js, Full Stack, Git, JavaScript, │
+│ Machine Learning Engine │ Feature Engineering, MLOps, Machine Lear │
+│ DevOps Engineer         │ AWS, Azure, CI/CD, DevOps, Docker        │
+│ UI/UX Designer          │ Adobe XD, Design Systems, Figma, Prototy │
+│ Business Analyst        │ Agile, Business Analyst, Business Intell │
+│ Software Tester         │ Automation, Automation Testing, Bug Trac │
+└─────────────────────────┴──────────────────────────────────────────┘

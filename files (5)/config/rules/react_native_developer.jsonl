@@ -1,0 +1,52 @@
+{"pattern": "\\bReact\\s*Native\\b", "skill": "React Native", "case_sensitive": false}
+{"pattern": "\\bReact\\s*Native\\s*development\\b", "skill": "React Native Development", "case_sensitive": false}
+{"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false}
+{"pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false}
+{"pattern": "\\bJSX\\b", "skill": "JSX", "case_sensitive": true}
+{"pattern": "\\bTSX\\b", "skill": "TSX", "case_sensitive": true}
+{"pattern": "\\bExpo\\b", "skill": "Expo", "case_sensitive": false}
+{"pattern": "\\bExpo\\s*CLI\\b", "skill": "Expo CLI", "case_sensitive": false}
+{"pattern": "\\bReact\\s*Native\\s*CLI\\b", "skill": "React Native CLI", "case_sensitive": false}
+{"pattern": "\\bMetro\\b", "skill": "Metro Bundler", "case_sensitive": false}
+{"pattern": "\\bRedux\\b", "skill": "Redux", "case_sensitive": false}
+{"pattern": "\\bRedux\\s*Toolkit\\b", "skill": "Redux Toolkit", "case_sensitive": false}
+{"pattern": "\\bMobX\\b", "skill": "MobX", "case_sensitive": false}
+{"pattern": "\\bZustand\\b", "skill": "Zustand", "case_sensitive": false}
+{"pattern": "\\bRecoil\\b", "skill": "Recoil", "case_sensitive": false}
+{"pattern": "\\bContext\\s*API\\b", "skill": "Context API", "case_sensitive": false}
+{"pattern": "\\bReact\\s*Navigation\\b", "skill": "React Navigation", "case_sensitive": false}
+{"pattern": "\\bStack\\s*Navigator\\b", "skill": "Stack Navigator", "case_sensitive": false}
+{"pattern": "\\bTab\\s*Navigator\\b", "skill": "Tab Navigator", "case_sensitive": false}
+{"pattern": "\\bDeep\\s*Linking\\b", "skill": "Deep Linking", "case_sensitive": false}
+{"pattern": "\\bAxios\\b", "skill": "Axios", "case_sensitive": false}
+{"pattern": "\\bFetch\\s*API\\b", "skill": "Fetch API", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"pattern": "\\bApollo\\s*Client\\b", "skill": "Apollo Client", "case_sensitive": false}
+{"pattern": "\\bAsyncStorage\\b", "skill": "AsyncStorage", "case_sensitive": false}
+{"pattern": "\\bSecureStore\\b", "skill": "SecureStore", "case_sensitive": false}
+{"pattern": "\\bRealm\\b", "skill": "Realm", "case_sensitive": false}
+{"pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false}
+{"pattern": "\\bWatermelonDB\\b", "skill": "WatermelonDB", "case_sensitive": false}
+{"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"pattern": "\\bPush\\s*Notifications\\b", "skill": "Push Notifications", "case_sensitive": false}
+{"pattern": "\\bFCM\\b", "skill": "FCM", "case_sensitive": true}
+{"pattern": "\\bNative\\s*Modules\\b", "skill": "Native Modules", "case_sensitive": false}
+{"pattern": "\\bNative\\s*Bridge\\b", "skill": "Native Bridge", "case_sensitive": false}
+{"pattern": "\\bTurboModules\\b", "skill": "TurboModules", "case_sensitive": false}
+{"pattern": "\\bFabric\\b", "skill": "Fabric", "case_sensitive": false}
+{"pattern": "\\bNew\\s*Architecture\\b", "skill": "React Native New Architecture", "case_sensitive": false}
+{"pattern": "\\bHermes\\b", "skill": "Hermes", "case_sensitive": false}
+{"pattern": "\\bStyleSheet\\b", "skill": "StyleSheet", "case_sensitive": false}
+{"pattern": "\\bStyled\\s*Components\\b", "skill": "Styled Components", "case_sensitive": false}
+{"pattern": "\\bNativeWind\\b", "skill": "NativeWind", "case_sensitive": false}
+{"pattern": "\\bTailwind\\b", "skill": "Tailwind CSS", "case_sensitive": false}
+{"pattern": "\\bReact\\s*Native\\s*Paper\\b", "skill": "React Native Paper", "case_sensitive": false}
+{"pattern": "\\bReanimated\\b", "skill": "Reanimated", "case_sensitive": false}
+{"pattern": "\\bReact\\s*Native\\s*Gesture\\s*Handler\\b", "skill": "React Native Gesture Handler", "case_sensitive": false}
+{"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"pattern": "\\bDetox\\b", "skill": "Detox", "case_sensitive": false}
+{"pattern": "\\bCodePush\\b", "skill": "CodePush", "case_sensitive": false}
+{"pattern": "\\bFastlane\\b", "skill": "Fastlane", "case_sensitive": false}
+{"pattern": "\\bApp\\s*Center\\b", "skill": "App Center", "case_sensitive": false}

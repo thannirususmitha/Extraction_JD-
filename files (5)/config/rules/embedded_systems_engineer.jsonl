@@ -1,0 +1,53 @@
+{"pattern": "\\bembedded\\s*systems\\b", "skill": "Embedded Systems", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*engineer\\b", "skill": "Embedded Engineer", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*software\\b", "skill": "Embedded Software", "case_sensitive": false}
+{"pattern": "\\breal-time\\s*systems\\b", "skill": "Real-Time Systems", "case_sensitive": false}
+{"pattern": "\\bC\\s*programming\\b", "skill": "C Programming", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*C\\b", "skill": "Embedded C", "case_sensitive": false}
+{"pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false}
+{"pattern": "\\bAssembly\\b", "skill": "Assembly", "case_sensitive": false}
+{"pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bmicrocontroller\\b", "skill": "Microcontroller", "case_sensitive": false}
+{"pattern": "\\bmicroprocessor\\b", "skill": "Microprocessor", "case_sensitive": false}
+{"pattern": "\\bARM\\b", "skill": "ARM", "case_sensitive": true}
+{"pattern": "\\bARM\\s*Cortex\\b", "skill": "ARM Cortex", "case_sensitive": false}
+{"pattern": "\\bx86\\b", "skill": "x86", "case_sensitive": false}
+{"pattern": "\\bRISC-V\\b", "skill": "RISC-V", "case_sensitive": false}
+{"pattern": "\\bFPGA\\b", "skill": "FPGA", "case_sensitive": true}
+{"pattern": "\\bVerilog\\b", "skill": "Verilog", "case_sensitive": false}
+{"pattern": "\\bVHDL\\b", "skill": "VHDL", "case_sensitive": true}
+{"pattern": "\\bSystemVerilog\\b", "skill": "SystemVerilog", "case_sensitive": false}
+{"pattern": "\\bXilinx\\b", "skill": "Xilinx", "case_sensitive": false}
+{"pattern": "\\bAltera\\b", "skill": "Altera", "case_sensitive": false}
+{"pattern": "\\bIntel\\s*FPGA\\b", "skill": "Intel FPGA", "case_sensitive": false}
+{"pattern": "\\bRTOS\\b", "skill": "RTOS", "case_sensitive": true}
+{"pattern": "\\bFreeRTOS\\b", "skill": "FreeRTOS", "case_sensitive": false}
+{"pattern": "\\bZephyr\\b", "skill": "Zephyr RTOS", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*Linux\\b", "skill": "Embedded Linux", "case_sensitive": false}
+{"pattern": "\\bYocto\\b", "skill": "Yocto", "case_sensitive": false}
+{"pattern": "\\bBuildroot\\b", "skill": "Buildroot", "case_sensitive": false}
+{"pattern": "\\bLinux\\s*kernel\\b", "skill": "Linux Kernel", "case_sensitive": false}
+{"pattern": "\\bdevice\\s*driver\\b", "skill": "Device Drivers", "case_sensitive": false}
+{"pattern": "\\bkernel\\s*module\\b", "skill": "Kernel Modules", "case_sensitive": false}
+{"pattern": "\\bbootloader\\b", "skill": "Bootloader", "case_sensitive": false}
+{"pattern": "\\bU-Boot\\b", "skill": "U-Boot", "case_sensitive": false}
+{"pattern": "\\bBSP\\b", "skill": "BSP", "case_sensitive": true}
+{"pattern": "\\bI2C\\b", "skill": "I2C", "case_sensitive": true}
+{"pattern": "\\bSPI\\b", "skill": "SPI", "case_sensitive": true}
+{"pattern": "\\bUART\\b", "skill": "UART", "case_sensitive": true}
+{"pattern": "\\bCAN\\s*bus\\b", "skill": "CAN Bus", "case_sensitive": false}
+{"pattern": "\\bLIN\\b", "skill": "LIN Bus", "case_sensitive": true}
+{"pattern": "\\bEthernet\\b", "skill": "Ethernet", "case_sensitive": false}
+{"pattern": "\\bUSB\\b", "skill": "USB", "case_sensitive": true}
+{"pattern": "\\bPCIe\\b", "skill": "PCIe", "case_sensitive": false}
+{"pattern": "\\bPCB\\b", "skill": "PCB", "case_sensitive": true}
+{"pattern": "\\bschematic\\b", "skill": "Schematic Reading", "case_sensitive": false}
+{"pattern": "\\bhardware\\s*debugging\\b", "skill": "Hardware Debugging", "case_sensitive": false}
+{"pattern": "\\bJTAG\\b", "skill": "JTAG", "case_sensitive": true}
+{"pattern": "\\boscilloscope\\b", "skill": "Oscilloscope", "case_sensitive": false}
+{"pattern": "\\blogic\\s*analyzer\\b", "skill": "Logic Analyzer", "case_sensitive": false}
+{"pattern": "\\bsignal\\s*processing\\b", "skill": "Signal Processing", "case_sensitive": false}
+{"pattern": "\\bDSP\\b", "skill": "DSP", "case_sensitive": true}
+{"pattern": "\\bmotor\\s*control\\b", "skill": "Motor Control", "case_sensitive": false}
+{"pattern": "\\bpower\\s*electronics\\b", "skill": "Power Electronics", "case_sensitive": false}

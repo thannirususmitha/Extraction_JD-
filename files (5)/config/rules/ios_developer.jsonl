@@ -1,0 +1,50 @@
+{"pattern": "\\biOS\\b", "skill": "iOS", "case_sensitive": false}
+{"pattern": "\\biOS\\s*development\\b", "skill": "iOS Development", "case_sensitive": false}
+{"pattern": "\\bSwift\\b", "skill": "Swift", "case_sensitive": false}
+{"pattern": "\\bObjective-C\\b", "skill": "Objective-C", "case_sensitive": false}
+{"pattern": "\\bSwiftUI\\b", "skill": "SwiftUI", "case_sensitive": false}
+{"pattern": "\\bUIKit\\b", "skill": "UIKit", "case_sensitive": false}
+{"pattern": "\\bXcode\\b", "skill": "Xcode", "case_sensitive": false}
+{"pattern": "\\bCocoa\\b", "skill": "Cocoa", "case_sensitive": false}
+{"pattern": "\\bCocoa\\s*Touch\\b", "skill": "Cocoa Touch", "case_sensitive": false}
+{"pattern": "\\bInterface\\s*Builder\\b", "skill": "Interface Builder", "case_sensitive": false}
+{"pattern": "\\bStoryboard\\b", "skill": "Storyboard", "case_sensitive": false}
+{"pattern": "\\bAuto\\s*Layout\\b", "skill": "Auto Layout", "case_sensitive": false}
+{"pattern": "\\bCore\\s*Data\\b", "skill": "Core Data", "case_sensitive": false}
+{"pattern": "\\bRealm\\b", "skill": "Realm", "case_sensitive": false}
+{"pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false}
+{"pattern": "\\bUserDefaults\\b", "skill": "UserDefaults", "case_sensitive": false}
+{"pattern": "\\bKeychain\\b", "skill": "Keychain", "case_sensitive": false}
+{"pattern": "\\bURLSession\\b", "skill": "URLSession", "case_sensitive": false}
+{"pattern": "\\bAlamofire\\b", "skill": "Alamofire", "case_sensitive": false}
+{"pattern": "\\bMoya\\b", "skill": "Moya", "case_sensitive": false}
+{"pattern": "\\bCombine\\b", "skill": "Combine", "case_sensitive": false}
+{"pattern": "\\bRxSwift\\b", "skill": "RxSwift", "case_sensitive": false}
+{"pattern": "\\basync/await\\b", "skill": "Async/Await", "case_sensitive": false}
+{"pattern": "\\bGCD\\b", "skill": "GCD", "case_sensitive": true}
+{"pattern": "\\bGrand\\s*Central\\s*Dispatch\\b", "skill": "Grand Central Dispatch", "case_sensitive": false}
+{"pattern": "\\bMVVM\\b", "skill": "MVVM", "case_sensitive": true}
+{"pattern": "\\bMVC\\b", "skill": "MVC", "case_sensitive": true}
+{"pattern": "\\bVIPER\\b", "skill": "VIPER", "case_sensitive": true}
+{"pattern": "\\bClean\\s*Architecture\\b", "skill": "Clean Architecture", "case_sensitive": false}
+{"pattern": "\\bCocoaPods\\b", "skill": "CocoaPods", "case_sensitive": false}
+{"pattern": "\\bCarthage\\b", "skill": "Carthage", "case_sensitive": false}
+{"pattern": "\\bSwift\\s*Package\\s*Manager\\b", "skill": "Swift Package Manager", "case_sensitive": false}
+{"pattern": "\\bSPM\\b", "skill": "SPM", "case_sensitive": true}
+{"pattern": "\\bTestFlight\\b", "skill": "TestFlight", "case_sensitive": false}
+{"pattern": "\\bApp\\s*Store\\b", "skill": "App Store", "case_sensitive": false}
+{"pattern": "\\bApp\\s*Store\\s*Connect\\b", "skill": "App Store Connect", "case_sensitive": false}
+{"pattern": "\\bPush\\s*Notifications\\b", "skill": "Push Notifications", "case_sensitive": false}
+{"pattern": "\\bAPNs\\b", "skill": "APNs", "case_sensitive": true}
+{"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"pattern": "\\bCore\\s*Animation\\b", "skill": "Core Animation", "case_sensitive": false}
+{"pattern": "\\bCore\\s*Graphics\\b", "skill": "Core Graphics", "case_sensitive": false}
+{"pattern": "\\bCore\\s*Location\\b", "skill": "Core Location", "case_sensitive": false}
+{"pattern": "\\bMapKit\\b", "skill": "MapKit", "case_sensitive": false}
+{"pattern": "\\bHealthKit\\b", "skill": "HealthKit", "case_sensitive": false}
+{"pattern": "\\bARKit\\b", "skill": "ARKit", "case_sensitive": false}
+{"pattern": "\\bXCTest\\b", "skill": "XCTest", "case_sensitive": false}
+{"pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false}
+{"pattern": "\\bUI\\s*testing\\b", "skill": "UI Testing", "case_sensitive": false}
+{"pattern": "\\bFastlane\\b", "skill": "Fastlane", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}

@@ -1,0 +1,36 @@
+{"pattern": "\\bUI\\b", "skill": "UI Design", "case_sensitive": true}
+{"pattern": "\\bUX\\b", "skill": "UX Design", "case_sensitive": true}
+{"pattern": "\\bUI/UX\\b", "skill": "UI/UX Design", "case_sensitive": false}
+{"pattern": "\\buser\\s*interface\\b", "skill": "User Interface", "case_sensitive": false}
+{"pattern": "\\buser\\s*experience\\b", "skill": "User Experience", "case_sensitive": false}
+{"pattern": "\\bFigma\\b", "skill": "Figma", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*XD\\b", "skill": "Adobe XD", "case_sensitive": false}
+{"pattern": "\\bSketch\\b", "skill": "Sketch", "case_sensitive": false}
+{"pattern": "\\bInVision\\b", "skill": "InVision", "case_sensitive": false}
+{"pattern": "\\bPhotoshop\\b", "skill": "Photoshop", "case_sensitive": false}
+{"pattern": "\\bIllustrator\\b", "skill": "Illustrator", "case_sensitive": false}
+{"pattern": "\\bAfter\\s*Effects\\b", "skill": "After Effects", "case_sensitive": false}
+{"pattern": "\\bPremiere\\b", "skill": "Premiere Pro", "case_sensitive": false}
+{"pattern": "\\bCanva\\b", "skill": "Canva", "case_sensitive": false}
+{"pattern": "\\bZeplin\\b", "skill": "Zeplin", "case_sensitive": false}
+{"pattern": "\\bMiro\\b", "skill": "Miro", "case_sensitive": false}
+{"pattern": "\\bwireframing\\b", "skill": "Wireframing", "case_sensitive": false}
+{"pattern": "\\bwireframe\\b", "skill": "Wireframing", "case_sensitive": false}
+{"pattern": "\\bprototyping\\b", "skill": "Prototyping", "case_sensitive": false}
+{"pattern": "\\bprototype\\b", "skill": "Prototyping", "case_sensitive": false}
+{"pattern": "\\bmockup\\b", "skill": "Mockups", "case_sensitive": false}
+{"pattern": "\\buser\\s*testing\\b", "skill": "User Testing", "case_sensitive": false}
+{"pattern": "\\busability\\s*testing\\b", "skill": "Usability Testing", "case_sensitive": false}
+{"pattern": "\\bUX\\s*research\\b", "skill": "UX Research", "case_sensitive": false}
+{"pattern": "\\buser\\s*research\\b", "skill": "User Research", "case_sensitive": false}
+{"pattern": "\\bdesign\\s*system\\b", "skill": "Design Systems", "case_sensitive": false}
+{"pattern": "\\bresponsive\\s*design\\b", "skill": "Responsive Design", "case_sensitive": false}
+{"pattern": "\\bmobile\\s*design\\b", "skill": "Mobile Design", "case_sensitive": false}
+{"pattern": "\\binteraction\\s*design\\b", "skill": "Interaction Design", "case_sensitive": false}
+{"pattern": "\\bvisual\\s*design\\b", "skill": "Visual Design", "case_sensitive": false}
+{"pattern": "\\binformation\\s*architecture\\b", "skill": "Information Architecture", "case_sensitive": false}
+{"pattern": "\\buser\\s*flow\\b", "skill": "User Flow", "case_sensitive": false}
+{"pattern": "\\bpersona\\b", "skill": "Personas", "case_sensitive": false}
+{"pattern": "\\bA/B\\s*testing\\b", "skill": "A/B Testing", "case_sensitive": false}
+{"pattern": "\\baccessibility\\b", "skill": "Accessibility", "case_sensitive": false}
+{"pattern": "\\bWCAG\\b", "skill": "WCAG", "case_sensitive": true}

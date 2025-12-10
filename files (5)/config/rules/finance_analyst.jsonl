@@ -1,0 +1,50 @@
+{"pattern": "\\bfinancial\\s*analysis\\b", "skill": "Financial Analysis", "case_sensitive": false}
+{"pattern": "\\bfinancial\\s*modeling\\b", "skill": "Financial Modeling", "case_sensitive": false}
+{"pattern": "\\bfinancial\\s*reporting\\b", "skill": "Financial Reporting", "case_sensitive": false}
+{"pattern": "\\bfinancial\\s*statements\\b", "skill": "Financial Statements", "case_sensitive": false}
+{"pattern": "\\bP&L\\b", "skill": "P&L", "case_sensitive": true}
+{"pattern": "\\bprofit\\s*and\\s*loss\\b", "skill": "Profit and Loss", "case_sensitive": false}
+{"pattern": "\\bbalance\\s*sheet\\b", "skill": "Balance Sheet", "case_sensitive": false}
+{"pattern": "\\bcash\\s*flow\\b", "skill": "Cash Flow", "case_sensitive": false}
+{"pattern": "\\bbudgeting\\b", "skill": "Budgeting", "case_sensitive": false}
+{"pattern": "\\bforecasting\\b", "skill": "Forecasting", "case_sensitive": false}
+{"pattern": "\\bvariance\\s*analysis\\b", "skill": "Variance Analysis", "case_sensitive": false}
+{"pattern": "\\bFP&A\\b", "skill": "FP&A", "case_sensitive": true}
+{"pattern": "\\bfinancial\\s*planning\\b", "skill": "Financial Planning", "case_sensitive": false}
+{"pattern": "\\bvaluation\\b", "skill": "Valuation", "case_sensitive": false}
+{"pattern": "\\bDCF\\b", "skill": "DCF", "case_sensitive": true}
+{"pattern": "\\bdiscounted\\s*cash\\s*flow\\b", "skill": "Discounted Cash Flow", "case_sensitive": false}
+{"pattern": "\\bNPV\\b", "skill": "NPV", "case_sensitive": true}
+{"pattern": "\\bIRR\\b", "skill": "IRR", "case_sensitive": true}
+{"pattern": "\\bROI\\b", "skill": "ROI", "case_sensitive": true}
+{"pattern": "\\bROE\\b", "skill": "ROE", "case_sensitive": true}
+{"pattern": "\\bROA\\b", "skill": "ROA", "case_sensitive": true}
+{"pattern": "\\bEBITDA\\b", "skill": "EBITDA", "case_sensitive": true}
+{"pattern": "\\bratio\\s*analysis\\b", "skill": "Ratio Analysis", "case_sensitive": false}
+{"pattern": "\\bfinancial\\s*ratios\\b", "skill": "Financial Ratios", "case_sensitive": false}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\badvanced\\s*Excel\\b", "skill": "Advanced Excel", "case_sensitive": false}
+{"pattern": "\\bVLOOKUP\\b", "skill": "VLOOKUP", "case_sensitive": true}
+{"pattern": "\\bXLOOKUP\\b", "skill": "XLOOKUP", "case_sensitive": true}
+{"pattern": "\\bpivot\\s*table\\b", "skill": "Pivot Tables", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bSAP\\b", "skill": "SAP", "case_sensitive": true}
+{"pattern": "\\bOracle\\s*Financials\\b", "skill": "Oracle Financials", "case_sensitive": false}
+{"pattern": "\\bHyperion\\b", "skill": "Hyperion", "case_sensitive": false}
+{"pattern": "\\bAdaptive\\s*Insights\\b", "skill": "Adaptive Insights", "case_sensitive": false}
+{"pattern": "\\bAnaplan\\b", "skill": "Anaplan", "case_sensitive": false}
+{"pattern": "\\bNetSuite\\b", "skill": "NetSuite", "case_sensitive": false}
+{"pattern": "\\bQuickBooks\\b", "skill": "QuickBooks", "case_sensitive": false}
+{"pattern": "\\bGAAP\\b", "skill": "GAAP", "case_sensitive": true}
+{"pattern": "\\bIFRS\\b", "skill": "IFRS", "case_sensitive": true}
+{"pattern": "\\baccounting\\b", "skill": "Accounting", "case_sensitive": false}
+{"pattern": "\\bcost\\s*accounting\\b", "skill": "Cost Accounting", "case_sensitive": false}
+{"pattern": "\\bmanagement\\s*accounting\\b", "skill": "Management Accounting", "case_sensitive": false}
+{"pattern": "\\bCFA\\b", "skill": "CFA", "case_sensitive": true}
+{"pattern": "\\bCPA\\b", "skill": "CPA", "case_sensitive": true}
+{"pattern": "\\binvestment\\s*analysis\\b", "skill": "Investment Analysis", "case_sensitive": false}
+{"pattern": "\\bequity\\s*research\\b", "skill": "Equity Research", "case_sensitive": false}
+{"pattern": "\\bM&A\\b", "skill": "M&A", "case_sensitive": true}

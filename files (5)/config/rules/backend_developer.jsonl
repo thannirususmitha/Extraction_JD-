@@ -1,0 +1,53 @@
+{"pattern": "\\bbackend\\s*development\\b", "skill": "Backend Development", "case_sensitive": false}
+{"pattern": "\\bback-end\\b", "skill": "Backend", "case_sensitive": false}
+{"pattern": "\\bserver-side\\b", "skill": "Server-Side Development", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bNode\\.js\\b", "skill": "Node.js", "case_sensitive": false}
+{"pattern": "\\bGo\\b", "skill": "Go", "case_sensitive": true}
+{"pattern": "\\bGolang\\b", "skill": "Golang", "case_sensitive": false}
+{"pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false}
+{"pattern": "\\bC#\\b", "skill": "C#", "case_sensitive": false}
+{"pattern": "\\b\\.NET\\b", "skill": ".NET", "case_sensitive": false}
+{"pattern": "\\bRuby\\b", "skill": "Ruby", "case_sensitive": false}
+{"pattern": "\\bRuby\\s*on\\s*Rails\\b", "skill": "Ruby on Rails", "case_sensitive": false}
+{"pattern": "\\bRails\\b", "skill": "Rails", "case_sensitive": false}
+{"pattern": "\\bPHP\\b", "skill": "PHP", "case_sensitive": true}
+{"pattern": "\\bLaravel\\b", "skill": "Laravel", "case_sensitive": false}
+{"pattern": "\\bDjango\\b", "skill": "Django", "case_sensitive": false}
+{"pattern": "\\bFlask\\b", "skill": "Flask", "case_sensitive": false}
+{"pattern": "\\bFastAPI\\b", "skill": "FastAPI", "case_sensitive": false}
+{"pattern": "\\bSpring\\s*Boot\\b", "skill": "Spring Boot", "case_sensitive": false}
+{"pattern": "\\bSpring\\s*Framework\\b", "skill": "Spring Framework", "case_sensitive": false}
+{"pattern": "\\bExpress\\.js\\b", "skill": "Express.js", "case_sensitive": false}
+{"pattern": "\\bNestJS\\b", "skill": "NestJS", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bRESTful\\b", "skill": "RESTful", "case_sensitive": false}
+{"pattern": "\\bGraphQL\\b", "skill": "GraphQL", "case_sensitive": false}
+{"pattern": "\\bgRPC\\b", "skill": "gRPC", "case_sensitive": false}
+{"pattern": "\\bWebSocket\\b", "skill": "WebSocket", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*design\\b", "skill": "API Design", "case_sensitive": false}
+{"pattern": "\\bmicroservices\\b", "skill": "Microservices", "case_sensitive": false}
+{"pattern": "\\bmonolithic\\b", "skill": "Monolithic Architecture", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false}
+{"pattern": "\\bMongoDB\\b", "skill": "MongoDB", "case_sensitive": false}
+{"pattern": "\\bRedis\\b", "skill": "Redis", "case_sensitive": false}
+{"pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"pattern": "\\bORM\\b", "skill": "ORM", "case_sensitive": true}
+{"pattern": "\\bHibernate\\b", "skill": "Hibernate", "case_sensitive": false}
+{"pattern": "\\bSQLAlchemy\\b", "skill": "SQLAlchemy", "case_sensitive": false}
+{"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false}
+{"pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bmessage\\s*queue\\b", "skill": "Message Queue", "case_sensitive": false}
+{"pattern": "\\bRabbitMQ\\b", "skill": "RabbitMQ", "case_sensitive": false}
+{"pattern": "\\bKafka\\b", "skill": "Kafka", "case_sensitive": false}
+{"pattern": "\\bcaching\\b", "skill": "Caching", "case_sensitive": false}
+{"pattern": "\\bauthentication\\b", "skill": "Authentication", "case_sensitive": false}
+{"pattern": "\\bauthorization\\b", "skill": "Authorization", "case_sensitive": false}
+{"pattern": "\\bOAuth\\b", "skill": "OAuth", "case_sensitive": false}
+{"pattern": "\\bJWT\\b", "skill": "JWT", "case_sensitive": true}

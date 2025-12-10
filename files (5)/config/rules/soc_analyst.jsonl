@@ -1,0 +1,46 @@
+{"pattern": "\\bSOC\\b", "skill": "SOC", "case_sensitive": true}
+{"pattern": "\\bsecurity\\s*operations\\s*center\\b", "skill": "Security Operations Center", "case_sensitive": false}
+{"pattern": "\\bSIEM\\b", "skill": "SIEM", "case_sensitive": true}
+{"pattern": "\\bSplunk\\b", "skill": "Splunk", "case_sensitive": false}
+{"pattern": "\\bQRadar\\b", "skill": "QRadar", "case_sensitive": false}
+{"pattern": "\\bArcSight\\b", "skill": "ArcSight", "case_sensitive": false}
+{"pattern": "\\bLogRhythm\\b", "skill": "LogRhythm", "case_sensitive": false}
+{"pattern": "\\bElastic\\s*SIEM\\b", "skill": "Elastic SIEM", "case_sensitive": false}
+{"pattern": "\\bMicrosoft\\s*Sentinel\\b", "skill": "Microsoft Sentinel", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Sentinel\\b", "skill": "Azure Sentinel", "case_sensitive": false}
+{"pattern": "\\blog\\s*analysis\\b", "skill": "Log Analysis", "case_sensitive": false}
+{"pattern": "\\blog\\s*management\\b", "skill": "Log Management", "case_sensitive": false}
+{"pattern": "\\bincident\\s*response\\b", "skill": "Incident Response", "case_sensitive": false}
+{"pattern": "\\bincident\\s*handling\\b", "skill": "Incident Handling", "case_sensitive": false}
+{"pattern": "\\bincident\\s*management\\b", "skill": "Incident Management", "case_sensitive": false}
+{"pattern": "\\bthreat\\s*detection\\b", "skill": "Threat Detection", "case_sensitive": false}
+{"pattern": "\\bthreat\\s*analysis\\b", "skill": "Threat Analysis", "case_sensitive": false}
+{"pattern": "\\bthreat\\s*hunting\\b", "skill": "Threat Hunting", "case_sensitive": false}
+{"pattern": "\\bthreat\\s*intelligence\\b", "skill": "Threat Intelligence", "case_sensitive": false}
+{"pattern": "\\bMITRE\\s*ATT&CK\\b", "skill": "MITRE ATT&CK", "case_sensitive": false}
+{"pattern": "\\bMITRE\\b", "skill": "MITRE", "case_sensitive": true}
+{"pattern": "\\balert\\s*triage\\b", "skill": "Alert Triage", "case_sensitive": false}
+{"pattern": "\\balert\\s*management\\b", "skill": "Alert Management", "case_sensitive": false}
+{"pattern": "\\bEDR\\b", "skill": "EDR", "case_sensitive": true}
+{"pattern": "\\bXDR\\b", "skill": "XDR", "case_sensitive": true}
+{"pattern": "\\bCrowdStrike\\b", "skill": "CrowdStrike", "case_sensitive": false}
+{"pattern": "\\bCarbon\\s*Black\\b", "skill": "Carbon Black", "case_sensitive": false}
+{"pattern": "\\bSentinelOne\\b", "skill": "SentinelOne", "case_sensitive": false}
+{"pattern": "\\bMicrosoft\\s*Defender\\b", "skill": "Microsoft Defender", "case_sensitive": false}
+{"pattern": "\\bSOAR\\b", "skill": "SOAR", "case_sensitive": true}
+{"pattern": "\\bPhantom\\b", "skill": "Phantom", "case_sensitive": false}
+{"pattern": "\\bDemisto\\b", "skill": "Demisto", "case_sensitive": false}
+{"pattern": "\\bmalware\\s*analysis\\b", "skill": "Malware Analysis", "case_sensitive": false}
+{"pattern": "\\bpacket\\s*analysis\\b", "skill": "Packet Analysis", "case_sensitive": false}
+{"pattern": "\\bWireshark\\b", "skill": "Wireshark", "case_sensitive": false}
+{"pattern": "\\btcpdump\\b", "skill": "tcpdump", "case_sensitive": false}
+{"pattern": "\\bIDS\\b", "skill": "IDS", "case_sensitive": true}
+{"pattern": "\\bIPS\\b", "skill": "IPS", "case_sensitive": true}
+{"pattern": "\\bfirewall\\b", "skill": "Firewall", "case_sensitive": false}
+{"pattern": "\\bnetwork\\s*security\\b", "skill": "Network Security", "case_sensitive": false}
+{"pattern": "\\bIOC\\b", "skill": "IOC", "case_sensitive": true}
+{"pattern": "\\bindicators\\s*of\\s*compromise\\b", "skill": "Indicators of Compromise", "case_sensitive": false}
+{"pattern": "\\bplaybook\\b", "skill": "Playbook", "case_sensitive": false}
+{"pattern": "\\brunbook\\b", "skill": "Runbook", "case_sensitive": false}
+{"pattern": "\\bticket\\s*management\\b", "skill": "Ticket Management", "case_sensitive": false}
+{"pattern": "\\bServiceNow\\b", "skill": "ServiceNow", "case_sensitive": false}

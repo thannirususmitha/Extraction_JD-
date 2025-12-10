@@ -1,0 +1,43 @@
+{"pattern": "\\bDevOps\\b", "skill": "DevOps", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bCI\\s*/\\s*CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bcontinuous\\s*integration\\b", "skill": "Continuous Integration", "case_sensitive": false}
+{"pattern": "\\bcontinuous\\s*deployment\\b", "skill": "Continuous Deployment", "case_sensitive": false}
+{"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false}
+{"pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bK8s\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bJenkins\\b", "skill": "Jenkins", "case_sensitive": false}
+{"pattern": "\\bGitHub\\s*Actions\\b", "skill": "GitHub Actions", "case_sensitive": false}
+{"pattern": "\\bGitLab\\s*CI\\b", "skill": "GitLab CI", "case_sensitive": false}
+{"pattern": "\\bCircleCI\\b", "skill": "CircleCI", "case_sensitive": false}
+{"pattern": "\\bTravis\\s*CI\\b", "skill": "Travis CI", "case_sensitive": false}
+{"pattern": "\\bArgoCD\\b", "skill": "ArgoCD", "case_sensitive": false}
+{"pattern": "\\bTerraform\\b", "skill": "Terraform", "case_sensitive": false}
+{"pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false}
+{"pattern": "\\bPuppet\\b", "skill": "Puppet", "case_sensitive": false}
+{"pattern": "\\bChef\\b", "skill": "Chef", "case_sensitive": false}
+{"pattern": "\\bPulumi\\b", "skill": "Pulumi", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bGoogle\\s*Cloud\\b", "skill": "Google Cloud", "case_sensitive": false}
+{"pattern": "\\bLinux\\b", "skill": "Linux", "case_sensitive": false}
+{"pattern": "\\bUbuntu\\b", "skill": "Ubuntu", "case_sensitive": false}
+{"pattern": "\\bCentOS\\b", "skill": "CentOS", "case_sensitive": false}
+{"pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false}
+{"pattern": "\\bShell\\s*Script\\b", "skill": "Shell Scripting", "case_sensitive": false}
+{"pattern": "\\bNginx\\b", "skill": "Nginx", "case_sensitive": false}
+{"pattern": "\\bApache\\b", "skill": "Apache", "case_sensitive": false}
+{"pattern": "\\bHelm\\b", "skill": "Helm", "case_sensitive": false}
+{"pattern": "\\bPrometheus\\b", "skill": "Prometheus", "case_sensitive": false}
+{"pattern": "\\bGrafana\\b", "skill": "Grafana", "case_sensitive": false}
+{"pattern": "\\bDatadog\\b", "skill": "Datadog", "case_sensitive": false}
+{"pattern": "\\bNew\\s*Relic\\b", "skill": "New Relic", "case_sensitive": false}
+{"pattern": "\\bSplunk\\b", "skill": "Splunk", "case_sensitive": false}
+{"pattern": "\\bELK\\b", "skill": "ELK Stack", "case_sensitive": true}
+{"pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"pattern": "\\bLogstash\\b", "skill": "Logstash", "case_sensitive": false}
+{"pattern": "\\bKibana\\b", "skill": "Kibana", "case_sensitive": false}
+{"pattern": "\\bVagrant\\b", "skill": "Vagrant", "case_sensitive": false}
+{"pattern": "\\bPacker\\b", "skill": "Packer", "case_sensitive": false}
+{"pattern": "\\bFlyway\\b", "skill": "Flyway", "case_sensitive": false}

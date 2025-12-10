@@ -1,0 +1,50 @@
+{"pattern": "\\bnetwork\\s*engineer\\b", "skill": "Network Engineer", "case_sensitive": false}
+{"pattern": "\\bnetworking\\b", "skill": "Networking", "case_sensitive": false}
+{"pattern": "\\bTCP/IP\\b", "skill": "TCP/IP", "case_sensitive": false}
+{"pattern": "\\bOSI\\s*model\\b", "skill": "OSI Model", "case_sensitive": false}
+{"pattern": "\\bDNS\\b", "skill": "DNS", "case_sensitive": true}
+{"pattern": "\\bDHCP\\b", "skill": "DHCP", "case_sensitive": true}
+{"pattern": "\\bHTTP\\b", "skill": "HTTP", "case_sensitive": true}
+{"pattern": "\\bHTTPS\\b", "skill": "HTTPS", "case_sensitive": true}
+{"pattern": "\\bSSL\\b", "skill": "SSL", "case_sensitive": true}
+{"pattern": "\\bTLS\\b", "skill": "TLS", "case_sensitive": true}
+{"pattern": "\\bVPN\\b", "skill": "VPN", "case_sensitive": true}
+{"pattern": "\\bIPsec\\b", "skill": "IPsec", "case_sensitive": false}
+{"pattern": "\\bVLAN\\b", "skill": "VLAN", "case_sensitive": true}
+{"pattern": "\\bsubnetting\\b", "skill": "Subnetting", "case_sensitive": false}
+{"pattern": "\\bCIDR\\b", "skill": "CIDR", "case_sensitive": true}
+{"pattern": "\\bBGP\\b", "skill": "BGP", "case_sensitive": true}
+{"pattern": "\\bOSPF\\b", "skill": "OSPF", "case_sensitive": true}
+{"pattern": "\\bEIGRP\\b", "skill": "EIGRP", "case_sensitive": true}
+{"pattern": "\\brouting\\b", "skill": "Routing", "case_sensitive": false}
+{"pattern": "\\bswitching\\b", "skill": "Switching", "case_sensitive": false}
+{"pattern": "\\bCisco\\b", "skill": "Cisco", "case_sensitive": false}
+{"pattern": "\\bCisco\\s*IOS\\b", "skill": "Cisco IOS", "case_sensitive": false}
+{"pattern": "\\bJuniper\\b", "skill": "Juniper", "case_sensitive": false}
+{"pattern": "\\bJunOS\\b", "skill": "JunOS", "case_sensitive": false}
+{"pattern": "\\bArista\\b", "skill": "Arista", "case_sensitive": false}
+{"pattern": "\\bPalo\\s*Alto\\b", "skill": "Palo Alto", "case_sensitive": false}
+{"pattern": "\\bFortinet\\b", "skill": "Fortinet", "case_sensitive": false}
+{"pattern": "\\bfirewall\\b", "skill": "Firewall", "case_sensitive": false}
+{"pattern": "\\bload\\s*balancer\\b", "skill": "Load Balancer", "case_sensitive": false}
+{"pattern": "\\bF5\\b", "skill": "F5", "case_sensitive": true}
+{"pattern": "\\bNginx\\b", "skill": "Nginx", "case_sensitive": false}
+{"pattern": "\\bHAProxy\\b", "skill": "HAProxy", "case_sensitive": false}
+{"pattern": "\\bWAN\\b", "skill": "WAN", "case_sensitive": true}
+{"pattern": "\\bLAN\\b", "skill": "LAN", "case_sensitive": true}
+{"pattern": "\\bSD-WAN\\b", "skill": "SD-WAN", "case_sensitive": false}
+{"pattern": "\\bMPLS\\b", "skill": "MPLS", "case_sensitive": true}
+{"pattern": "\\bQoS\\b", "skill": "QoS", "case_sensitive": true}
+{"pattern": "\\bSNMP\\b", "skill": "SNMP", "case_sensitive": true}
+{"pattern": "\\bNetFlow\\b", "skill": "NetFlow", "case_sensitive": false}
+{"pattern": "\\bWireshark\\b", "skill": "Wireshark", "case_sensitive": false}
+{"pattern": "\\bpacket\\s*capture\\b", "skill": "Packet Capture", "case_sensitive": false}
+{"pattern": "\\bnetwork\\s*troubleshooting\\b", "skill": "Network Troubleshooting", "case_sensitive": false}
+{"pattern": "\\bCCNA\\b", "skill": "CCNA", "case_sensitive": true}
+{"pattern": "\\bCCNP\\b", "skill": "CCNP", "case_sensitive": true}
+{"pattern": "\\bCCIE\\b", "skill": "CCIE", "case_sensitive": true}
+{"pattern": "\\bJNCIA\\b", "skill": "JNCIA", "case_sensitive": true}
+{"pattern": "\\bJNCIS\\b", "skill": "JNCIS", "case_sensitive": true}
+{"pattern": "\\bwireless\\b", "skill": "Wireless Networking", "case_sensitive": false}
+{"pattern": "\\bWi-Fi\\b", "skill": "Wi-Fi", "case_sensitive": false}
+{"pattern": "\\b802\\.11\\b", "skill": "802.11", "case_sensitive": false}

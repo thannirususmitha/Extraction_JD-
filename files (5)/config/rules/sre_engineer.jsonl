@@ -1,0 +1,55 @@
+{"pattern": "\\bSRE\\b", "skill": "SRE", "case_sensitive": true}
+{"pattern": "\\bsite\\s*reliability\\b", "skill": "Site Reliability Engineering", "case_sensitive": false}
+{"pattern": "\\bsite\\s*reliability\\s*engineer\\b", "skill": "Site Reliability Engineer", "case_sensitive": false}
+{"pattern": "\\breliability\\s*engineering\\b", "skill": "Reliability Engineering", "case_sensitive": false}
+{"pattern": "\\bSLO\\b", "skill": "SLO", "case_sensitive": true}
+{"pattern": "\\bservice\\s*level\\s*objective\\b", "skill": "Service Level Objective", "case_sensitive": false}
+{"pattern": "\\bSLI\\b", "skill": "SLI", "case_sensitive": true}
+{"pattern": "\\bservice\\s*level\\s*indicator\\b", "skill": "Service Level Indicator", "case_sensitive": false}
+{"pattern": "\\bSLA\\b", "skill": "SLA", "case_sensitive": true}
+{"pattern": "\\berror\\s*budget\\b", "skill": "Error Budget", "case_sensitive": false}
+{"pattern": "\\bincident\\s*management\\b", "skill": "Incident Management", "case_sensitive": false}
+{"pattern": "\\bon-call\\b", "skill": "On-Call", "case_sensitive": false}
+{"pattern": "\\bpostmortem\\b", "skill": "Postmortem", "case_sensitive": false}
+{"pattern": "\\broot\\s*cause\\s*analysis\\b", "skill": "Root Cause Analysis", "case_sensitive": false}
+{"pattern": "\\bRCA\\b", "skill": "RCA", "case_sensitive": true}
+{"pattern": "\\btoil\\s*reduction\\b", "skill": "Toil Reduction", "case_sensitive": false}
+{"pattern": "\\bautomation\\b", "skill": "Automation", "case_sensitive": false}
+{"pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bK8s\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false}
+{"pattern": "\\bcontainer\\s*orchestration\\b", "skill": "Container Orchestration", "case_sensitive": false}
+{"pattern": "\\bTerraform\\b", "skill": "Terraform", "case_sensitive": false}
+{"pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false}
+{"pattern": "\\binfrastructure\\s*as\\s*code\\b", "skill": "Infrastructure as Code", "case_sensitive": false}
+{"pattern": "\\bIaC\\b", "skill": "IaC", "case_sensitive": true}
+{"pattern": "\\bPrometheus\\b", "skill": "Prometheus", "case_sensitive": false}
+{"pattern": "\\bGrafana\\b", "skill": "Grafana", "case_sensitive": false}
+{"pattern": "\\bDatadog\\b", "skill": "Datadog", "case_sensitive": false}
+{"pattern": "\\bNew\\s*Relic\\b", "skill": "New Relic", "case_sensitive": false}
+{"pattern": "\\bPagerDuty\\b", "skill": "PagerDuty", "case_sensitive": false}
+{"pattern": "\\bOpsGenie\\b", "skill": "OpsGenie", "case_sensitive": false}
+{"pattern": "\\bobservability\\b", "skill": "Observability", "case_sensitive": false}
+{"pattern": "\\bmonitoring\\b", "skill": "Monitoring", "case_sensitive": false}
+{"pattern": "\\balerting\\b", "skill": "Alerting", "case_sensitive": false}
+{"pattern": "\\blogging\\b", "skill": "Logging", "case_sensitive": false}
+{"pattern": "\\btracing\\b", "skill": "Tracing", "case_sensitive": false}
+{"pattern": "\\bJaeger\\b", "skill": "Jaeger", "case_sensitive": false}
+{"pattern": "\\bZipkin\\b", "skill": "Zipkin", "case_sensitive": false}
+{"pattern": "\\bELK\\b", "skill": "ELK Stack", "case_sensitive": true}
+{"pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bJenkins\\b", "skill": "Jenkins", "case_sensitive": false}
+{"pattern": "\\bGitHub\\s*Actions\\b", "skill": "GitHub Actions", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bGo\\b", "skill": "Go", "case_sensitive": true}
+{"pattern": "\\bGolang\\b", "skill": "Golang", "case_sensitive": false}
+{"pattern": "\\bcapacity\\s*planning\\b", "skill": "Capacity Planning", "case_sensitive": false}
+{"pattern": "\\bperformance\\s*tuning\\b", "skill": "Performance Tuning", "case_sensitive": false}
+{"pattern": "\\bload\\s*balancing\\b", "skill": "Load Balancing", "case_sensitive": false}
+{"pattern": "\\bscalability\\b", "skill": "Scalability", "case_sensitive": false}
+{"pattern": "\\bhigh\\s*availability\\b", "skill": "High Availability", "case_sensitive": false}
+{"pattern": "\\bchaos\\s*engineering\\b", "skill": "Chaos Engineering", "case_sensitive": false}

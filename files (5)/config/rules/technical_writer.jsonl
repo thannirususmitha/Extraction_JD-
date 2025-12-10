@@ -1,0 +1,50 @@
+{"pattern": "\\btechnical\\s*writing\\b", "skill": "Technical Writing", "case_sensitive": false}
+{"pattern": "\\btechnical\\s*documentation\\b", "skill": "Technical Documentation", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*documentation\\b", "skill": "API Documentation", "case_sensitive": false}
+{"pattern": "\\buser\\s*manual\\b", "skill": "User Manual", "case_sensitive": false}
+{"pattern": "\\buser\\s*guide\\b", "skill": "User Guide", "case_sensitive": false}
+{"pattern": "\\bdeveloper\\s*documentation\\b", "skill": "Developer Documentation", "case_sensitive": false}
+{"pattern": "\\bproduct\\s*documentation\\b", "skill": "Product Documentation", "case_sensitive": false}
+{"pattern": "\\brelease\\s*notes\\b", "skill": "Release Notes", "case_sensitive": false}
+{"pattern": "\\bknowledge\\s*base\\b", "skill": "Knowledge Base", "case_sensitive": false}
+{"pattern": "\\bhelp\\s*documentation\\b", "skill": "Help Documentation", "case_sensitive": false}
+{"pattern": "\\bSOPs\\b", "skill": "SOPs", "case_sensitive": true}
+{"pattern": "\\bstandard\\s*operating\\s*procedures\\b", "skill": "Standard Operating Procedures", "case_sensitive": false}
+{"pattern": "\\bprocess\\s*documentation\\b", "skill": "Process Documentation", "case_sensitive": false}
+{"pattern": "\\bMarkdown\\b", "skill": "Markdown", "case_sensitive": false}
+{"pattern": "\\bReStructuredText\\b", "skill": "ReStructuredText", "case_sensitive": false}
+{"pattern": "\\bAsciiDoc\\b", "skill": "AsciiDoc", "case_sensitive": false}
+{"pattern": "\\bDITA\\b", "skill": "DITA", "case_sensitive": true}
+{"pattern": "\\bXML\\b", "skill": "XML", "case_sensitive": true}
+{"pattern": "\\bHTML\\b", "skill": "HTML", "case_sensitive": true}
+{"pattern": "\\bCSS\\b", "skill": "CSS", "case_sensitive": true}
+{"pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"pattern": "\\bNotion\\b", "skill": "Notion", "case_sensitive": false}
+{"pattern": "\\bGitBook\\b", "skill": "GitBook", "case_sensitive": false}
+{"pattern": "\\bReadMe\\b", "skill": "ReadMe", "case_sensitive": false}
+{"pattern": "\\bDocusaurus\\b", "skill": "Docusaurus", "case_sensitive": false}
+{"pattern": "\\bMkDocs\\b", "skill": "MkDocs", "case_sensitive": false}
+{"pattern": "\\bSphinx\\b", "skill": "Sphinx", "case_sensitive": false}
+{"pattern": "\\bSwagger\\b", "skill": "Swagger", "case_sensitive": false}
+{"pattern": "\\bOpenAPI\\b", "skill": "OpenAPI", "case_sensitive": false}
+{"pattern": "\\bPostman\\b", "skill": "Postman", "case_sensitive": false}
+{"pattern": "\\bMadCap\\s*Flare\\b", "skill": "MadCap Flare", "case_sensitive": false}
+{"pattern": "\\bFrameMaker\\b", "skill": "FrameMaker", "case_sensitive": false}
+{"pattern": "\\bRoboHelp\\b", "skill": "RoboHelp", "case_sensitive": false}
+{"pattern": "\\bSnagit\\b", "skill": "Snagit", "case_sensitive": false}
+{"pattern": "\\bCamtasia\\b", "skill": "Camtasia", "case_sensitive": false}
+{"pattern": "\\bscreenshot\\b", "skill": "Screenshot Tools", "case_sensitive": false}
+{"pattern": "\\bdiagram\\b", "skill": "Diagramming", "case_sensitive": false}
+{"pattern": "\\bLucidchart\\b", "skill": "Lucidchart", "case_sensitive": false}
+{"pattern": "\\bdraw\\.io\\b", "skill": "draw.io", "case_sensitive": false}
+{"pattern": "\\bVisio\\b", "skill": "Visio", "case_sensitive": false}
+{"pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false}
+{"pattern": "\\bversion\\s*control\\b", "skill": "Version Control", "case_sensitive": false}
+{"pattern": "\\bdocs-as-code\\b", "skill": "Docs as Code", "case_sensitive": false}
+{"pattern": "\\binformation\\s*architecture\\b", "skill": "Information Architecture", "case_sensitive": false}
+{"pattern": "\\bcontent\\s*strategy\\b", "skill": "Content Strategy", "case_sensitive": false}
+{"pattern": "\\bediting\\b", "skill": "Editing", "case_sensitive": false}
+{"pattern": "\\bproofreading\\b", "skill": "Proofreading", "case_sensitive": false}
+{"pattern": "\\bstyle\\s*guide\\b", "skill": "Style Guide", "case_sensitive": false}
+{"pattern": "\\blocalization\\b", "skill": "Localization", "case_sensitive": false}
+{"pattern": "\\btranslation\\b", "skill": "Translation", "case_sensitive": false}

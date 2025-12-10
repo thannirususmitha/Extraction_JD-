@@ -1,0 +1,33 @@
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false}
+{"pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"pattern": "\\bPostgres\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"pattern": "\\bOracle\\b", "skill": "Oracle", "case_sensitive": false}
+{"pattern": "\\bSQL\\s*Server\\b", "skill": "SQL Server", "case_sensitive": false}
+{"pattern": "\\bMSSQL\\b", "skill": "SQL Server", "case_sensitive": false}
+{"pattern": "\\bSQLite\\b", "skill": "SQLite", "case_sensitive": false}
+{"pattern": "\\bMariaDB\\b", "skill": "MariaDB", "case_sensitive": false}
+{"pattern": "\\bMongoDB\\b", "skill": "MongoDB", "case_sensitive": false}
+{"pattern": "\\bCassandra\\b", "skill": "Cassandra", "case_sensitive": false}
+{"pattern": "\\bRedis\\b", "skill": "Redis", "case_sensitive": false}
+{"pattern": "\\bElasticsearch\\b", "skill": "Elasticsearch", "case_sensitive": false}
+{"pattern": "\\bCouchDB\\b", "skill": "CouchDB", "case_sensitive": false}
+{"pattern": "\\bCouchbase\\b", "skill": "Couchbase", "case_sensitive": false}
+{"pattern": "\\bNeo4j\\b", "skill": "Neo4j", "case_sensitive": false}
+{"pattern": "\\bDynamoDB\\b", "skill": "DynamoDB", "case_sensitive": false}
+{"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"pattern": "\\bFirestore\\b", "skill": "Firestore", "case_sensitive": false}
+{"pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false}
+{"pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+{"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"pattern": "\\bInfluxDB\\b", "skill": "InfluxDB", "case_sensitive": false}
+{"pattern": "\\bTimescaleDB\\b", "skill": "TimescaleDB", "case_sensitive": false}
+{"pattern": "\\bClickHouse\\b", "skill": "ClickHouse", "case_sensitive": false}
+{"pattern": "\\bPinecone\\b", "skill": "Pinecone", "case_sensitive": false}
+{"pattern": "\\bWeaviate\\b", "skill": "Weaviate", "case_sensitive": false}
+{"pattern": "\\bMilvus\\b", "skill": "Milvus", "case_sensitive": false}
+{"pattern": "\\bSupabase\\b", "skill": "Supabase", "case_sensitive": false}
+{"pattern": "\\bPlanetScale\\b", "skill": "PlanetScale", "case_sensitive": false}
+{"pattern": "\\bnoSQL\\b", "skill": "NoSQL", "case_sensitive": false}
+{"pattern": "\\brelational\\s*database\\b", "skill": "Relational Database", "case_sensitive": false}
+{"pattern": "\\bRDBMS\\b", "skill": "RDBMS", "case_sensitive": true}

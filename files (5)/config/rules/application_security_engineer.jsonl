@@ -1,0 +1,48 @@
+{"pattern": "\\bapplication\\s*security\\b", "skill": "Application Security", "case_sensitive": false}
+{"pattern": "\\bAppSec\\b", "skill": "AppSec", "case_sensitive": false}
+{"pattern": "\\bsecure\\s*coding\\b", "skill": "Secure Coding", "case_sensitive": false}
+{"pattern": "\\bsecure\\s*SDLC\\b", "skill": "Secure SDLC", "case_sensitive": false}
+{"pattern": "\\bSDLC\\b", "skill": "SDLC", "case_sensitive": true}
+{"pattern": "\\bDevSecOps\\b", "skill": "DevSecOps", "case_sensitive": false}
+{"pattern": "\\bshift\\s*left\\b", "skill": "Shift Left Security", "case_sensitive": false}
+{"pattern": "\\bOWASP\\b", "skill": "OWASP", "case_sensitive": true}
+{"pattern": "\\bOWASP\\s*Top\\s*10\\b", "skill": "OWASP Top 10", "case_sensitive": false}
+{"pattern": "\\bSAST\\b", "skill": "SAST", "case_sensitive": true}
+{"pattern": "\\bstatic\\s*analysis\\b", "skill": "Static Analysis", "case_sensitive": false}
+{"pattern": "\\bDAST\\b", "skill": "DAST", "case_sensitive": true}
+{"pattern": "\\bdynamic\\s*analysis\\b", "skill": "Dynamic Analysis", "case_sensitive": false}
+{"pattern": "\\bIAST\\b", "skill": "IAST", "case_sensitive": true}
+{"pattern": "\\bSCA\\b", "skill": "SCA", "case_sensitive": true}
+{"pattern": "\\bsoftware\\s*composition\\s*analysis\\b", "skill": "Software Composition Analysis", "case_sensitive": false}
+{"pattern": "\\bSonarQube\\b", "skill": "SonarQube", "case_sensitive": false}
+{"pattern": "\\bCheckmarx\\b", "skill": "Checkmarx", "case_sensitive": false}
+{"pattern": "\\bVeracode\\b", "skill": "Veracode", "case_sensitive": false}
+{"pattern": "\\bFortify\\b", "skill": "Fortify", "case_sensitive": false}
+{"pattern": "\\bSnyk\\b", "skill": "Snyk", "case_sensitive": false}
+{"pattern": "\\bWhiteSource\\b", "skill": "WhiteSource", "case_sensitive": false}
+{"pattern": "\\bMend\\b", "skill": "Mend", "case_sensitive": false}
+{"pattern": "\\bBurp\\s*Suite\\b", "skill": "Burp Suite", "case_sensitive": false}
+{"pattern": "\\bZAP\\b", "skill": "OWASP ZAP", "case_sensitive": true}
+{"pattern": "\\bOWASP\\s*ZAP\\b", "skill": "OWASP ZAP", "case_sensitive": false}
+{"pattern": "\\bthreat\\s*modeling\\b", "skill": "Threat Modeling", "case_sensitive": false}
+{"pattern": "\\bSTRIDE\\b", "skill": "STRIDE", "case_sensitive": true}
+{"pattern": "\\bcode\\s*review\\b", "skill": "Code Review", "case_sensitive": false}
+{"pattern": "\\bsecurity\\s*code\\s*review\\b", "skill": "Security Code Review", "case_sensitive": false}
+{"pattern": "\\bAPI\\s*security\\b", "skill": "API Security", "case_sensitive": false}
+{"pattern": "\\bOAuth\\b", "skill": "OAuth", "case_sensitive": false}
+{"pattern": "\\bOAuth\\s*2\\.0\\b", "skill": "OAuth 2.0", "case_sensitive": false}
+{"pattern": "\\bOpenID\\s*Connect\\b", "skill": "OpenID Connect", "case_sensitive": false}
+{"pattern": "\\bJWT\\b", "skill": "JWT", "case_sensitive": true}
+{"pattern": "\\bSAML\\b", "skill": "SAML", "case_sensitive": true}
+{"pattern": "\\bSQL\\s*injection\\b", "skill": "SQL Injection", "case_sensitive": false}
+{"pattern": "\\bXSS\\b", "skill": "XSS", "case_sensitive": true}
+{"pattern": "\\bCSRF\\b", "skill": "CSRF", "case_sensitive": true}
+{"pattern": "\\binput\\s*validation\\b", "skill": "Input Validation", "case_sensitive": false}
+{"pattern": "\\bsecret\\s*management\\b", "skill": "Secret Management", "case_sensitive": false}
+{"pattern": "\\bencryption\\b", "skill": "Encryption", "case_sensitive": false}
+{"pattern": "\\bhashing\\b", "skill": "Hashing", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\s*security\\b", "skill": "CI/CD Security", "case_sensitive": false}
+{"pattern": "\\bpipeline\\s*security\\b", "skill": "Pipeline Security", "case_sensitive": false}

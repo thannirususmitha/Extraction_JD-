@@ -1,0 +1,53 @@
+{"pattern": "\\bembedded\\s*systems\\b", "skill": "Embedded Systems", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*software\\b", "skill": "Embedded Software", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*development\\b", "skill": "Embedded Development", "case_sensitive": false}
+{"pattern": "\\bC\\s*programming\\b", "skill": "C Programming", "case_sensitive": false}
+{"pattern": "\\bC\\+\\+\\b", "skill": "C++", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*C\\b", "skill": "Embedded C", "case_sensitive": false}
+{"pattern": "\\bRust\\b", "skill": "Rust", "case_sensitive": false}
+{"pattern": "\\bAssembly\\b", "skill": "Assembly", "case_sensitive": false}
+{"pattern": "\\bARM\\b", "skill": "ARM", "case_sensitive": true}
+{"pattern": "\\bARM\\s*Cortex\\b", "skill": "ARM Cortex", "case_sensitive": false}
+{"pattern": "\\bmicrocontroller\\b", "skill": "Microcontroller", "case_sensitive": false}
+{"pattern": "\\bMCU\\b", "skill": "MCU", "case_sensitive": true}
+{"pattern": "\\bmicroprocessor\\b", "skill": "Microprocessor", "case_sensitive": false}
+{"pattern": "\\bSTM32\\b", "skill": "STM32", "case_sensitive": true}
+{"pattern": "\\bArduino\\b", "skill": "Arduino", "case_sensitive": false}
+{"pattern": "\\bRaspberry\\s*Pi\\b", "skill": "Raspberry Pi", "case_sensitive": false}
+{"pattern": "\\bESP32\\b", "skill": "ESP32", "case_sensitive": true}
+{"pattern": "\\bESP8266\\b", "skill": "ESP8266", "case_sensitive": true}
+{"pattern": "\\bPIC\\b", "skill": "PIC Microcontroller", "case_sensitive": true}
+{"pattern": "\\bAVR\\b", "skill": "AVR", "case_sensitive": true}
+{"pattern": "\\bATmega\\b", "skill": "ATmega", "case_sensitive": false}
+{"pattern": "\\bRTOS\\b", "skill": "RTOS", "case_sensitive": true}
+{"pattern": "\\bFreeRTOS\\b", "skill": "FreeRTOS", "case_sensitive": false}
+{"pattern": "\\bZephyr\\b", "skill": "Zephyr RTOS", "case_sensitive": false}
+{"pattern": "\\bVxWorks\\b", "skill": "VxWorks", "case_sensitive": false}
+{"pattern": "\\bembedded\\s*Linux\\b", "skill": "Embedded Linux", "case_sensitive": false}
+{"pattern": "\\bYocto\\b", "skill": "Yocto", "case_sensitive": false}
+{"pattern": "\\bBuildroot\\b", "skill": "Buildroot", "case_sensitive": false}
+{"pattern": "\\bdevice\\s*drivers\\b", "skill": "Device Drivers", "case_sensitive": false}
+{"pattern": "\\bdriver\\s*development\\b", "skill": "Driver Development", "case_sensitive": false}
+{"pattern": "\\bBSP\\b", "skill": "BSP", "case_sensitive": true}
+{"pattern": "\\bboard\\s*support\\s*package\\b", "skill": "Board Support Package", "case_sensitive": false}
+{"pattern": "\\bbootloader\\b", "skill": "Bootloader", "case_sensitive": false}
+{"pattern": "\\bU-Boot\\b", "skill": "U-Boot", "case_sensitive": false}
+{"pattern": "\\bI2C\\b", "skill": "I2C", "case_sensitive": true}
+{"pattern": "\\bSPI\\b", "skill": "SPI", "case_sensitive": true}
+{"pattern": "\\bUART\\b", "skill": "UART", "case_sensitive": true}
+{"pattern": "\\bCAN\\s*bus\\b", "skill": "CAN Bus", "case_sensitive": false}
+{"pattern": "\\bGPIO\\b", "skill": "GPIO", "case_sensitive": true}
+{"pattern": "\\bPWM\\b", "skill": "PWM", "case_sensitive": true}
+{"pattern": "\\bADC\\b", "skill": "ADC", "case_sensitive": true}
+{"pattern": "\\bDAC\\b", "skill": "DAC", "case_sensitive": true}
+{"pattern": "\\bJTAG\\b", "skill": "JTAG", "case_sensitive": true}
+{"pattern": "\\bSWD\\b", "skill": "SWD", "case_sensitive": true}
+{"pattern": "\\bdebugging\\b", "skill": "Debugging", "case_sensitive": false}
+{"pattern": "\\boscilloscope\\b", "skill": "Oscilloscope", "case_sensitive": false}
+{"pattern": "\\blogic\\s*analyzer\\b", "skill": "Logic Analyzer", "case_sensitive": false}
+{"pattern": "\\bPCB\\b", "skill": "PCB", "case_sensitive": true}
+{"pattern": "\\bschematic\\b", "skill": "Schematic Reading", "case_sensitive": false}
+{"pattern": "\\bfirmware\\b", "skill": "Firmware", "case_sensitive": false}
+{"pattern": "\\bOTA\\s*updates\\b", "skill": "OTA Updates", "case_sensitive": false}
+{"pattern": "\\blow-power\\b", "skill": "Low-Power Design", "case_sensitive": false}
+{"pattern": "\\bpower\\s*management\\b", "skill": "Power Management", "case_sensitive": false}

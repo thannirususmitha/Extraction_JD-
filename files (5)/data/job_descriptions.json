@@ -1,0 +1,39 @@
+{
+  "job_descriptions": [
+    {
+      "id": 1,
+      "role": "Data Analyst",
+      "description": "We are looking for a Data Analyst skilled in SQL, Python, Excel, Power BI, and data visualization. Experience with data cleaning, reporting, and dashboard creation is required."
+    },
+    {
+      "id": 2,
+      "role": "Full Stack Developer",
+      "description": "Seeking a Full Stack Developer with expertise in JavaScript, React, Node.js, Express, MongoDB, and REST API development. Knowledge of version control using Git is essential."
+    },
+    {
+      "id": 3,
+      "role": "Machine Learning Engineer",
+      "description": "Hiring a Machine Learning Engineer proficient in Python, TensorFlow, PyTorch, machine learning algorithms, feature engineering, and deployment of ML models. Experience with MLOps is a plus."
+    },
+    {
+      "id": 4,
+      "role": "DevOps Engineer",
+      "description": "Looking for a DevOps Engineer with experience in CI/CD pipelines, Docker, Kubernetes, Jenkins, Linux, Terraform, and cloud platforms like AWS or Azure. Must be able to automate deployment workflows."
+    },
+    {
+      "id": 5,
+      "role": "UI/UX Designer",
+      "description": "UI/UX Designer needed with strong skills in Figma, Adobe XD, wireframing, prototyping, user testing, and UX research. Must understand design systems and responsive design principles."
+    },
+    {
+      "id": 6,
+      "role": "Business Analyst",
+      "description": "Business Analyst with strong communication, documentation, SQL, Power BI, and requirement-gathering skills. Knowledge of Agile methodology and stakeholder management is required."
+    },
+    {
+      "id": 7,
+      "role": "Software Tester",
+      "description": "Software Tester required with experience in manual testing, automation testing using Selenium, test case writing, bug tracking tools, and regression testing. Knowledge of TestNG or JUnit is preferred."
+    }
+  ]
+}

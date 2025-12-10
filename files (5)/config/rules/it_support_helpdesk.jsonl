@@ -1,0 +1,49 @@
+{"pattern": "\\bIT\\s*support\\b", "skill": "IT Support", "case_sensitive": false}
+{"pattern": "\\bhelpdesk\\b", "skill": "Helpdesk", "case_sensitive": false}
+{"pattern": "\\bhelp\\s*desk\\b", "skill": "Help Desk", "case_sensitive": false}
+{"pattern": "\\btechnical\\s*support\\b", "skill": "Technical Support", "case_sensitive": false}
+{"pattern": "\\bdesktop\\s*support\\b", "skill": "Desktop Support", "case_sensitive": false}
+{"pattern": "\\bservice\\s*desk\\b", "skill": "Service Desk", "case_sensitive": false}
+{"pattern": "\\bLevel\\s*1\\b", "skill": "Level 1 Support", "case_sensitive": false}
+{"pattern": "\\bL1\\s*support\\b", "skill": "L1 Support", "case_sensitive": false}
+{"pattern": "\\bLevel\\s*2\\b", "skill": "Level 2 Support", "case_sensitive": false}
+{"pattern": "\\bL2\\s*support\\b", "skill": "L2 Support", "case_sensitive": false}
+{"pattern": "\\bticketing\\b", "skill": "Ticketing", "case_sensitive": false}
+{"pattern": "\\bServiceNow\\b", "skill": "ServiceNow", "case_sensitive": false}
+{"pattern": "\\bZendesk\\b", "skill": "Zendesk", "case_sensitive": false}
+{"pattern": "\\bFreshdesk\\b", "skill": "Freshdesk", "case_sensitive": false}
+{"pattern": "\\bJira\\s*Service\\b", "skill": "Jira Service Management", "case_sensitive": false}
+{"pattern": "\\bRemedyforce\\b", "skill": "Remedyforce", "case_sensitive": false}
+{"pattern": "\\bITIL\\b", "skill": "ITIL", "case_sensitive": true}
+{"pattern": "\\bincident\\s*management\\b", "skill": "Incident Management", "case_sensitive": false}
+{"pattern": "\\bproblem\\s*management\\b", "skill": "Problem Management", "case_sensitive": false}
+{"pattern": "\\bchange\\s*management\\b", "skill": "Change Management", "case_sensitive": false}
+{"pattern": "\\bWindows\\b", "skill": "Windows", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*10\\b", "skill": "Windows 10", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*11\\b", "skill": "Windows 11", "case_sensitive": false}
+{"pattern": "\\bmacOS\\b", "skill": "macOS", "case_sensitive": false}
+{"pattern": "\\bMac\\s*OS\\b", "skill": "Mac OS", "case_sensitive": false}
+{"pattern": "\\bActive\\s*Directory\\b", "skill": "Active Directory", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*AD\\b", "skill": "Azure AD", "case_sensitive": false}
+{"pattern": "\\bOffice\\s*365\\b", "skill": "Office 365", "case_sensitive": false}
+{"pattern": "\\bMicrosoft\\s*365\\b", "skill": "Microsoft 365", "case_sensitive": false}
+{"pattern": "\\bM365\\b", "skill": "M365", "case_sensitive": true}
+{"pattern": "\\bOutlook\\b", "skill": "Outlook", "case_sensitive": false}
+{"pattern": "\\bTeams\\b", "skill": "Microsoft Teams", "case_sensitive": false}
+{"pattern": "\\bExchange\\b", "skill": "Exchange", "case_sensitive": false}
+{"pattern": "\\bSharePoint\\b", "skill": "SharePoint", "case_sensitive": false}
+{"pattern": "\\bVPN\\b", "skill": "VPN", "case_sensitive": true}
+{"pattern": "\\bremote\\s*desktop\\b", "skill": "Remote Desktop", "case_sensitive": false}
+{"pattern": "\\bRDP\\b", "skill": "RDP", "case_sensitive": true}
+{"pattern": "\\bTeamViewer\\b", "skill": "TeamViewer", "case_sensitive": false}
+{"pattern": "\\bprinter\\b", "skill": "Printer Support", "case_sensitive": false}
+{"pattern": "\\bhardware\\s*troubleshooting\\b", "skill": "Hardware Troubleshooting", "case_sensitive": false}
+{"pattern": "\\bsoftware\\s*installation\\b", "skill": "Software Installation", "case_sensitive": false}
+{"pattern": "\\bnetwork\\s*troubleshooting\\b", "skill": "Network Troubleshooting", "case_sensitive": false}
+{"pattern": "\\bpassword\\s*reset\\b", "skill": "Password Reset", "case_sensitive": false}
+{"pattern": "\\baccount\\s*management\\b", "skill": "Account Management", "case_sensitive": false}
+{"pattern": "\\basset\\s*management\\b", "skill": "Asset Management", "case_sensitive": false}
+{"pattern": "\\bCompTIA\\s*A\\+\\b", "skill": "CompTIA A+", "case_sensitive": false}
+{"pattern": "\\bHDI\\b", "skill": "HDI", "case_sensitive": true}
+{"pattern": "\\bcustomer\\s*service\\b", "skill": "Customer Service", "case_sensitive": false}
+{"pattern": "\\bcommunication\\b", "skill": "Communication", "case_sensitive": false}

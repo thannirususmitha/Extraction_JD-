@@ -1,0 +1,49 @@
+{"pattern": "\\bproject\\s*management\\b", "skill": "Project Management", "case_sensitive": false}
+{"pattern": "\\bproject\\s*planning\\b", "skill": "Project Planning", "case_sensitive": false}
+{"pattern": "\\bproject\\s*execution\\b", "skill": "Project Execution", "case_sensitive": false}
+{"pattern": "\\bproject\\s*delivery\\b", "skill": "Project Delivery", "case_sensitive": false}
+{"pattern": "\\bproject\\s*lifecycle\\b", "skill": "Project Lifecycle", "case_sensitive": false}
+{"pattern": "\\bPMBOK\\b", "skill": "PMBOK", "case_sensitive": true}
+{"pattern": "\\bPMP\\b", "skill": "PMP", "case_sensitive": true}
+{"pattern": "\\bPRINCE2\\b", "skill": "PRINCE2", "case_sensitive": true}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}
+{"pattern": "\\bWaterfall\\b", "skill": "Waterfall", "case_sensitive": false}
+{"pattern": "\\bhybrid\\s*methodology\\b", "skill": "Hybrid Methodology", "case_sensitive": false}
+{"pattern": "\\bscope\\s*management\\b", "skill": "Scope Management", "case_sensitive": false}
+{"pattern": "\\bschedule\\s*management\\b", "skill": "Schedule Management", "case_sensitive": false}
+{"pattern": "\\bcost\\s*management\\b", "skill": "Cost Management", "case_sensitive": false}
+{"pattern": "\\bbudget\\s*management\\b", "skill": "Budget Management", "case_sensitive": false}
+{"pattern": "\\bresource\\s*management\\b", "skill": "Resource Management", "case_sensitive": false}
+{"pattern": "\\bresource\\s*allocation\\b", "skill": "Resource Allocation", "case_sensitive": false}
+{"pattern": "\\brisk\\s*management\\b", "skill": "Risk Management", "case_sensitive": false}
+{"pattern": "\\brisk\\s*assessment\\b", "skill": "Risk Assessment", "case_sensitive": false}
+{"pattern": "\\brisk\\s*mitigation\\b", "skill": "Risk Mitigation", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"pattern": "\\bchange\\s*management\\b", "skill": "Change Management", "case_sensitive": false}
+{"pattern": "\\bcommunication\\s*management\\b", "skill": "Communication Management", "case_sensitive": false}
+{"pattern": "\\bWBS\\b", "skill": "WBS", "case_sensitive": true}
+{"pattern": "\\bwork\\s*breakdown\\s*structure\\b", "skill": "Work Breakdown Structure", "case_sensitive": false}
+{"pattern": "\\bGantt\\s*chart\\b", "skill": "Gantt Chart", "case_sensitive": false}
+{"pattern": "\\bcritical\\s*path\\b", "skill": "Critical Path Method", "case_sensitive": false}
+{"pattern": "\\bMicrosoft\\s*Project\\b", "skill": "Microsoft Project", "case_sensitive": false}
+{"pattern": "\\bMS\\s*Project\\b", "skill": "MS Project", "case_sensitive": false}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bAsana\\b", "skill": "Asana", "case_sensitive": false}
+{"pattern": "\\bMonday\\.com\\b", "skill": "Monday.com", "case_sensitive": false}
+{"pattern": "\\bTrello\\b", "skill": "Trello", "case_sensitive": false}
+{"pattern": "\\bSmartsheet\\b", "skill": "Smartsheet", "case_sensitive": false}
+{"pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"pattern": "\\bstatus\\s*reporting\\b", "skill": "Status Reporting", "case_sensitive": false}
+{"pattern": "\\bproject\\s*reporting\\b", "skill": "Project Reporting", "case_sensitive": false}
+{"pattern": "\\bRACI\\b", "skill": "RACI Matrix", "case_sensitive": true}
+{"pattern": "\\bKPIs\\b", "skill": "KPIs", "case_sensitive": true}
+{"pattern": "\\bproject\\s*metrics\\b", "skill": "Project Metrics", "case_sensitive": false}
+{"pattern": "\\bvendor\\s*management\\b", "skill": "Vendor Management", "case_sensitive": false}
+{"pattern": "\\bcontract\\s*management\\b", "skill": "Contract Management", "case_sensitive": false}
+{"pattern": "\\bprocurement\\b", "skill": "Procurement", "case_sensitive": false}
+{"pattern": "\\bteam\\s*leadership\\b", "skill": "Team Leadership", "case_sensitive": false}
+{"pattern": "\\bconflict\\s*resolution\\b", "skill": "Conflict Resolution", "case_sensitive": false}
+{"pattern": "\\bnegotiation\\b", "skill": "Negotiation", "case_sensitive": false}
+{"pattern": "\\bCSM\\b", "skill": "CSM", "case_sensitive": true}

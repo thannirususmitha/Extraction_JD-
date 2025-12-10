@@ -1,0 +1,45 @@
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAmazon\\s*Web\\s*Services\\b", "skill": "AWS", "case_sensitive": false}
+{"pattern": "\\bEC2\\b", "skill": "AWS EC2", "case_sensitive": true}
+{"pattern": "\\bS3\\b", "skill": "AWS S3", "case_sensitive": true}
+{"pattern": "\\bLambda\\b", "skill": "AWS Lambda", "case_sensitive": false}
+{"pattern": "\\bRDS\\b", "skill": "AWS RDS", "case_sensitive": true}
+{"pattern": "\\bDynamoDB\\b", "skill": "DynamoDB", "case_sensitive": false}
+{"pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+{"pattern": "\\bAWS\\s*Glue\\b", "skill": "AWS Glue", "case_sensitive": false}
+{"pattern": "\\bAthena\\b", "skill": "AWS Athena", "case_sensitive": false}
+{"pattern": "\\bKinesis\\b", "skill": "AWS Kinesis", "case_sensitive": false}
+{"pattern": "\\bSageMaker\\b", "skill": "AWS SageMaker", "case_sensitive": false}
+{"pattern": "\\bCloudFormation\\b", "skill": "CloudFormation", "case_sensitive": false}
+{"pattern": "\\bCloudWatch\\b", "skill": "CloudWatch", "case_sensitive": false}
+{"pattern": "\\bEKS\\b", "skill": "AWS EKS", "case_sensitive": true}
+{"pattern": "\\bECS\\b", "skill": "AWS ECS", "case_sensitive": true}
+{"pattern": "\\bFargate\\b", "skill": "AWS Fargate", "case_sensitive": false}
+{"pattern": "\\bSQS\\b", "skill": "AWS SQS", "case_sensitive": true}
+{"pattern": "\\bSNS\\b", "skill": "AWS SNS", "case_sensitive": true}
+{"pattern": "\\bIAM\\b", "skill": "IAM", "case_sensitive": true}
+{"pattern": "\\bVPC\\b", "skill": "VPC", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bMicrosoft\\s*Azure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Functions\\b", "skill": "Azure Functions", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*DevOps\\b", "skill": "Azure DevOps", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Data\\s*Factory\\b", "skill": "Azure Data Factory", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Synapse\\b", "skill": "Azure Synapse", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*Blob\\b", "skill": "Azure Blob Storage", "case_sensitive": false}
+{"pattern": "\\bCosmos\\s*DB\\b", "skill": "Cosmos DB", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*SQL\\b", "skill": "Azure SQL", "case_sensitive": false}
+{"pattern": "\\bAKS\\b", "skill": "Azure AKS", "case_sensitive": true}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bGoogle\\s*Cloud\\b", "skill": "Google Cloud", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Cloud\\s*Platform\\b", "skill": "GCP", "case_sensitive": false}
+{"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"pattern": "\\bCloud\\s*Storage\\b", "skill": "Cloud Storage", "case_sensitive": false}
+{"pattern": "\\bCloud\\s*Functions\\b", "skill": "Cloud Functions", "case_sensitive": false}
+{"pattern": "\\bDataflow\\b", "skill": "Dataflow", "case_sensitive": false}
+{"pattern": "\\bDataproc\\b", "skill": "Dataproc", "case_sensitive": false}
+{"pattern": "\\bPub/Sub\\b", "skill": "Pub/Sub", "case_sensitive": false}
+{"pattern": "\\bVertex\\s*AI\\b", "skill": "Vertex AI", "case_sensitive": false}
+{"pattern": "\\bGKE\\b", "skill": "GKE", "case_sensitive": true}
+{"pattern": "\\bCompute\\s*Engine\\b", "skill": "Compute Engine", "case_sensitive": false}
+{"pattern": "\\bFirestore\\b", "skill": "Firestore", "case_sensitive": false}
+{"pattern": "\\bCloud\\s*Run\\b", "skill": "Cloud Run", "case_sensitive": false}

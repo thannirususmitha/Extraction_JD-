@@ -1,0 +1,50 @@
+{"pattern": "\\bautomation\\s*architect\\b", "skill": "Automation Architect", "case_sensitive": false}
+{"pattern": "\\btest\\s*automation\\b", "skill": "Test Automation", "case_sensitive": false}
+{"pattern": "\\bautomation\\s*framework\\b", "skill": "Automation Framework", "case_sensitive": false}
+{"pattern": "\\bframework\\s*design\\b", "skill": "Framework Design", "case_sensitive": false}
+{"pattern": "\\bSelenium\\b", "skill": "Selenium", "case_sensitive": false}
+{"pattern": "\\bSelenium\\s*WebDriver\\b", "skill": "Selenium WebDriver", "case_sensitive": false}
+{"pattern": "\\bSelenium\\s*Grid\\b", "skill": "Selenium Grid", "case_sensitive": false}
+{"pattern": "\\bCypress\\b", "skill": "Cypress", "case_sensitive": false}
+{"pattern": "\\bPlaywright\\b", "skill": "Playwright", "case_sensitive": false}
+{"pattern": "\\bPuppeteer\\b", "skill": "Puppeteer", "case_sensitive": false}
+{"pattern": "\\bWebDriverIO\\b", "skill": "WebDriverIO", "case_sensitive": false}
+{"pattern": "\\bAppium\\b", "skill": "Appium", "case_sensitive": false}
+{"pattern": "\\bTestNG\\b", "skill": "TestNG", "case_sensitive": false}
+{"pattern": "\\bJUnit\\b", "skill": "JUnit", "case_sensitive": false}
+{"pattern": "\\bPytest\\b", "skill": "Pytest", "case_sensitive": false}
+{"pattern": "\\bJest\\b", "skill": "Jest", "case_sensitive": false}
+{"pattern": "\\bMocha\\b", "skill": "Mocha", "case_sensitive": false}
+{"pattern": "\\bCucumber\\b", "skill": "Cucumber", "case_sensitive": false}
+{"pattern": "\\bSpecFlow\\b", "skill": "SpecFlow", "case_sensitive": false}
+{"pattern": "\\bBDD\\b", "skill": "BDD", "case_sensitive": true}
+{"pattern": "\\bbehavior\\s*driven\\s*development\\b", "skill": "Behavior Driven Development", "case_sensitive": false}
+{"pattern": "\\bTDD\\b", "skill": "TDD", "case_sensitive": true}
+{"pattern": "\\btest\\s*driven\\s*development\\b", "skill": "Test Driven Development", "case_sensitive": false}
+{"pattern": "\\bPage\\s*Object\\s*Model\\b", "skill": "Page Object Model", "case_sensitive": false}
+{"pattern": "\\bPOM\\b", "skill": "POM", "case_sensitive": true}
+{"pattern": "\\bdata\\s*driven\\s*testing\\b", "skill": "Data Driven Testing", "case_sensitive": false}
+{"pattern": "\\bkeyword\\s*driven\\s*testing\\b", "skill": "Keyword Driven Testing", "case_sensitive": false}
+{"pattern": "\\bhybrid\\s*framework\\b", "skill": "Hybrid Framework", "case_sensitive": false}
+{"pattern": "\\bRobot\\s*Framework\\b", "skill": "Robot Framework", "case_sensitive": false}
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false}
+{"pattern": "\\bTypeScript\\b", "skill": "TypeScript", "case_sensitive": false}
+{"pattern": "\\bC#\\b", "skill": "C#", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bJenkins\\b", "skill": "Jenkins", "case_sensitive": false}
+{"pattern": "\\bGitHub\\s*Actions\\b", "skill": "GitHub Actions", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*DevOps\\b", "skill": "Azure DevOps", "case_sensitive": false}
+{"pattern": "\\bGitLab\\s*CI\\b", "skill": "GitLab CI", "case_sensitive": false}
+{"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false}
+{"pattern": "\\bKubernetes\\b", "skill": "Kubernetes", "case_sensitive": false}
+{"pattern": "\\bcontainerized\\s*testing\\b", "skill": "Containerized Testing", "case_sensitive": false}
+{"pattern": "\\bparallel\\s*execution\\b", "skill": "Parallel Execution", "case_sensitive": false}
+{"pattern": "\\bcross-browser\\s*testing\\b", "skill": "Cross-Browser Testing", "case_sensitive": false}
+{"pattern": "\\bBrowserStack\\b", "skill": "BrowserStack", "case_sensitive": false}
+{"pattern": "\\bSauce\\s*Labs\\b", "skill": "Sauce Labs", "case_sensitive": false}
+{"pattern": "\\bLambdaTest\\b", "skill": "LambdaTest", "case_sensitive": false}
+{"pattern": "\\bAllure\\b", "skill": "Allure Reports", "case_sensitive": false}
+{"pattern": "\\bExtentReports\\b", "skill": "ExtentReports", "case_sensitive": false}
+{"pattern": "\\btest\\s*reporting\\b", "skill": "Test Reporting", "case_sensitive": false}

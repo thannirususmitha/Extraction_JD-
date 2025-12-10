@@ -1,0 +1,49 @@
+{"pattern": "\\bLinux\\b", "skill": "Linux", "case_sensitive": false}
+{"pattern": "\\bLinux\\s*admin\\b", "skill": "Linux Administration", "case_sensitive": false}
+{"pattern": "\\bUbuntu\\b", "skill": "Ubuntu", "case_sensitive": false}
+{"pattern": "\\bCentOS\\b", "skill": "CentOS", "case_sensitive": false}
+{"pattern": "\\bRHEL\\b", "skill": "RHEL", "case_sensitive": true}
+{"pattern": "\\bRed\\s*Hat\\b", "skill": "Red Hat", "case_sensitive": false}
+{"pattern": "\\bDebian\\b", "skill": "Debian", "case_sensitive": false}
+{"pattern": "\\bFedora\\b", "skill": "Fedora", "case_sensitive": false}
+{"pattern": "\\bSUSE\\b", "skill": "SUSE", "case_sensitive": true}
+{"pattern": "\\bBash\\b", "skill": "Bash", "case_sensitive": false}
+{"pattern": "\\bshell\\s*scripting\\b", "skill": "Shell Scripting", "case_sensitive": false}
+{"pattern": "\\bsystemd\\b", "skill": "systemd", "case_sensitive": false}
+{"pattern": "\\bsystemctl\\b", "skill": "systemctl", "case_sensitive": false}
+{"pattern": "\\bcron\\b", "skill": "Cron", "case_sensitive": false}
+{"pattern": "\\bcrontab\\b", "skill": "Crontab", "case_sensitive": false}
+{"pattern": "\\biptables\\b", "skill": "iptables", "case_sensitive": false}
+{"pattern": "\\bfirewalld\\b", "skill": "firewalld", "case_sensitive": false}
+{"pattern": "\\bSELinux\\b", "skill": "SELinux", "case_sensitive": false}
+{"pattern": "\\bLVM\\b", "skill": "LVM", "case_sensitive": true}
+{"pattern": "\\bfile\\s*system\\b", "skill": "File System", "case_sensitive": false}
+{"pattern": "\\bext4\\b", "skill": "ext4", "case_sensitive": false}
+{"pattern": "\\bXFS\\b", "skill": "XFS", "case_sensitive": true}
+{"pattern": "\\bNFS\\b", "skill": "NFS", "case_sensitive": true}
+{"pattern": "\\bSamba\\b", "skill": "Samba", "case_sensitive": false}
+{"pattern": "\\bSSH\\b", "skill": "SSH", "case_sensitive": true}
+{"pattern": "\\bApache\\b", "skill": "Apache", "case_sensitive": false}
+{"pattern": "\\bNginx\\b", "skill": "Nginx", "case_sensitive": false}
+{"pattern": "\\bWindows\\b", "skill": "Windows", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*Server\\b", "skill": "Windows Server", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*10\\b", "skill": "Windows 10", "case_sensitive": false}
+{"pattern": "\\bWindows\\s*11\\b", "skill": "Windows 11", "case_sensitive": false}
+{"pattern": "\\bActive\\s*Directory\\b", "skill": "Active Directory", "case_sensitive": false}
+{"pattern": "\\bGroup\\s*Policy\\b", "skill": "Group Policy", "case_sensitive": false}
+{"pattern": "\\bGPO\\b", "skill": "GPO", "case_sensitive": true}
+{"pattern": "\\bPowerShell\\b", "skill": "PowerShell", "case_sensitive": false}
+{"pattern": "\\bRegistry\\b", "skill": "Registry", "case_sensitive": false}
+{"pattern": "\\bIIS\\b", "skill": "IIS", "case_sensitive": true}
+{"pattern": "\\bWSUS\\b", "skill": "WSUS", "case_sensitive": true}
+{"pattern": "\\bSCCM\\b", "skill": "SCCM", "case_sensitive": true}
+{"pattern": "\\bMECM\\b", "skill": "MECM", "case_sensitive": true}
+{"pattern": "\\bHyper-V\\b", "skill": "Hyper-V", "case_sensitive": false}
+{"pattern": "\\bRHCSA\\b", "skill": "RHCSA", "case_sensitive": true}
+{"pattern": "\\bRHCE\\b", "skill": "RHCE", "case_sensitive": true}
+{"pattern": "\\bLPIC\\b", "skill": "LPIC", "case_sensitive": true}
+{"pattern": "\\bMCSA\\b", "skill": "MCSA", "case_sensitive": true}
+{"pattern": "\\bMCSE\\b", "skill": "MCSE", "case_sensitive": true}
+{"pattern": "\\bAnsible\\b", "skill": "Ansible", "case_sensitive": false}
+{"pattern": "\\bPuppet\\b", "skill": "Puppet", "case_sensitive": false}
+{"pattern": "\\bChef\\b", "skill": "Chef", "case_sensitive": false}

@@ -1,0 +1,49 @@
+{"pattern": "\\bgraphic\\s*design\\b", "skill": "Graphic Design", "case_sensitive": false}
+{"pattern": "\\bvisual\\s*design\\b", "skill": "Visual Design", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*Photoshop\\b", "skill": "Adobe Photoshop", "case_sensitive": false}
+{"pattern": "\\bPhotoshop\\b", "skill": "Photoshop", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*Illustrator\\b", "skill": "Adobe Illustrator", "case_sensitive": false}
+{"pattern": "\\bIllustrator\\b", "skill": "Illustrator", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*InDesign\\b", "skill": "Adobe InDesign", "case_sensitive": false}
+{"pattern": "\\bInDesign\\b", "skill": "InDesign", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*XD\\b", "skill": "Adobe XD", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*Creative\\s*Suite\\b", "skill": "Adobe Creative Suite", "case_sensitive": false}
+{"pattern": "\\bAdobe\\s*Creative\\s*Cloud\\b", "skill": "Adobe Creative Cloud", "case_sensitive": false}
+{"pattern": "\\bFigma\\b", "skill": "Figma", "case_sensitive": false}
+{"pattern": "\\bSketch\\b", "skill": "Sketch", "case_sensitive": false}
+{"pattern": "\\bCanva\\b", "skill": "Canva", "case_sensitive": false}
+{"pattern": "\\bCorelDRAW\\b", "skill": "CorelDRAW", "case_sensitive": false}
+{"pattern": "\\bAffinity\\s*Designer\\b", "skill": "Affinity Designer", "case_sensitive": false}
+{"pattern": "\\bAffinity\\s*Photo\\b", "skill": "Affinity Photo", "case_sensitive": false}
+{"pattern": "\\bProcreate\\b", "skill": "Procreate", "case_sensitive": false}
+{"pattern": "\\btypography\\b", "skill": "Typography", "case_sensitive": false}
+{"pattern": "\\bcolor\\s*theory\\b", "skill": "Color Theory", "case_sensitive": false}
+{"pattern": "\\blayout\\s*design\\b", "skill": "Layout Design", "case_sensitive": false}
+{"pattern": "\\bprint\\s*design\\b", "skill": "Print Design", "case_sensitive": false}
+{"pattern": "\\bdigital\\s*design\\b", "skill": "Digital Design", "case_sensitive": false}
+{"pattern": "\\blogo\\s*design\\b", "skill": "Logo Design", "case_sensitive": false}
+{"pattern": "\\bbrand\\s*identity\\b", "skill": "Brand Identity", "case_sensitive": false}
+{"pattern": "\\bbranding\\b", "skill": "Branding", "case_sensitive": false}
+{"pattern": "\\bpackaging\\s*design\\b", "skill": "Packaging Design", "case_sensitive": false}
+{"pattern": "\\billustration\\b", "skill": "Illustration", "case_sensitive": false}
+{"pattern": "\\bicon\\s*design\\b", "skill": "Icon Design", "case_sensitive": false}
+{"pattern": "\\binfographic\\b", "skill": "Infographic Design", "case_sensitive": false}
+{"pattern": "\\bsocial\\s*media\\s*design\\b", "skill": "Social Media Design", "case_sensitive": false}
+{"pattern": "\\bmarketing\\s*collateral\\b", "skill": "Marketing Collateral", "case_sensitive": false}
+{"pattern": "\\bvector\\s*graphics\\b", "skill": "Vector Graphics", "case_sensitive": false}
+{"pattern": "\\braster\\s*graphics\\b", "skill": "Raster Graphics", "case_sensitive": false}
+{"pattern": "\\bimage\\s*editing\\b", "skill": "Image Editing", "case_sensitive": false}
+{"pattern": "\\bphoto\\s*retouching\\b", "skill": "Photo Retouching", "case_sensitive": false}
+{"pattern": "\\bphoto\\s*manipulation\\b", "skill": "Photo Manipulation", "case_sensitive": false}
+{"pattern": "\\bcomposition\\b", "skill": "Composition", "case_sensitive": false}
+{"pattern": "\\bvisual\\s*hierarchy\\b", "skill": "Visual Hierarchy", "case_sensitive": false}
+{"pattern": "\\bgrid\\s*systems\\b", "skill": "Grid Systems", "case_sensitive": false}
+{"pattern": "\\bmotion\\s*graphics\\b", "skill": "Motion Graphics", "case_sensitive": false}
+{"pattern": "\\bAfter\\s*Effects\\b", "skill": "After Effects", "case_sensitive": false}
+{"pattern": "\\bPremiere\\s*Pro\\b", "skill": "Premiere Pro", "case_sensitive": false}
+{"pattern": "\\bstoryboarding\\b", "skill": "Storyboarding", "case_sensitive": false}
+{"pattern": "\\bdesign\\s*systems\\b", "skill": "Design Systems", "case_sensitive": false}
+{"pattern": "\\bstyle\\s*guide\\b", "skill": "Style Guide", "case_sensitive": false}
+{"pattern": "\\bcreative\\s*direction\\b", "skill": "Creative Direction", "case_sensitive": false}
+{"pattern": "\\bDribbble\\b", "skill": "Dribbble", "case_sensitive": false}
+{"pattern": "\\bBehance\\b", "skill": "Behance", "case_sensitive": false}

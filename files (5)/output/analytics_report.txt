@@ -1,0 +1,45 @@
+======================================================================
+SKILL EXTRACTION ANALYTICS REPORT
+======================================================================
+
+Jobs Processed: 7
+Unique Skills Found: 60
+Total Skill Mentions: 64
+Average Skills per Job: 9.14
+
+Top 10 Skills:
+----------------------------------------
+  Business Intelligence     ██████ (2)
+  Power BI                  ██████ (2)
+  Python                    ██████ (2)
+  SQL                       ██████ (2)
+  Dashboard                 ███ (1)
+  Data Analyst              ███ (1)
+  Data Cleaning             ███ (1)
+  Data Visualization        ███ (1)
+  Excel                     ███ (1)
+  Reporting                 ███ (1)
+
+Skills by Role:
+----------------------------------------
+
+Data Analyst:
+  Business Intelligence, Dashboard, Data Analyst, Data Cleaning, Data Visualization, Excel, Power BI, Python, Reporting, SQL
+
+Full Stack Developer:
+  Express.js, Full Stack, Git, JavaScript, MongoDB, Node.js, REST API, React, Version Control
+
+Machine Learning Engineer:
+  Feature Engineering, MLOps, Machine Learning, PyTorch, Python, TensorFlow
+
+DevOps Engineer:
+  AWS, Azure, CI/CD, DevOps, Docker, Jenkins, Kubernetes, Linux, Terraform
+
+UI/UX Designer:
+  Adobe XD, Design Systems, Figma, Prototyping, Responsive Design, UI Design, UI/UX Design, UX Design, UX Research, User Testing, Wireframing
+
+Business Analyst:
+  Agile, Business Analyst, Business Intelligence, Communication, Documentation, Power BI, Requirement Gathering, SQL, Stakeholder Management
+
+Software Tester:
+  Automation, Automation Testing, Bug Tracking, JUnit, Manual Testing, Regression, Regression Testing, Selenium, Test Case Writing, TestNG

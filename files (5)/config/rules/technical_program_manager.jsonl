@@ -1,0 +1,49 @@
+{"pattern": "\\btechnical\\s*program\\s*management\\b", "skill": "Technical Program Management", "case_sensitive": false}
+{"pattern": "\\bTPM\\b", "skill": "TPM", "case_sensitive": true}
+{"pattern": "\\bprogram\\s*management\\b", "skill": "Program Management", "case_sensitive": false}
+{"pattern": "\\bprogram\\s*roadmap\\b", "skill": "Program Roadmap", "case_sensitive": false}
+{"pattern": "\\bcross-functional\\s*coordination\\b", "skill": "Cross-Functional Coordination", "case_sensitive": false}
+{"pattern": "\\btechnical\\s*leadership\\b", "skill": "Technical Leadership", "case_sensitive": false}
+{"pattern": "\\bsoftware\\s*development\\s*lifecycle\\b", "skill": "Software Development Lifecycle", "case_sensitive": false}
+{"pattern": "\\bSDLC\\b", "skill": "SDLC", "case_sensitive": true}
+{"pattern": "\\bsystem\\s*design\\b", "skill": "System Design", "case_sensitive": false}
+{"pattern": "\\barchitecture\\s*review\\b", "skill": "Architecture Review", "case_sensitive": false}
+{"pattern": "\\btechnical\\s*requirements\\b", "skill": "Technical Requirements", "case_sensitive": false}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bSAFe\\b", "skill": "SAFe", "case_sensitive": true}
+{"pattern": "\\brelease\\s*management\\b", "skill": "Release Management", "case_sensitive": false}
+{"pattern": "\\brelease\\s*planning\\b", "skill": "Release Planning", "case_sensitive": false}
+{"pattern": "\\bdependency\\s*management\\b", "skill": "Dependency Management", "case_sensitive": false}
+{"pattern": "\\brisk\\s*management\\b", "skill": "Risk Management", "case_sensitive": false}
+{"pattern": "\\btechnical\\s*risk\\b", "skill": "Technical Risk Assessment", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"pattern": "\\bexecutive\\s*communication\\b", "skill": "Executive Communication", "case_sensitive": false}
+{"pattern": "\\bstatus\\s*reporting\\b", "skill": "Status Reporting", "case_sensitive": false}
+{"pattern": "\\bJira\\b", "skill": "Jira", "case_sensitive": false}
+{"pattern": "\\bAsana\\b", "skill": "Asana", "case_sensitive": false}
+{"pattern": "\\bConfluence\\b", "skill": "Confluence", "case_sensitive": false}
+{"pattern": "\\bSmartsheet\\b", "skill": "Smartsheet", "case_sensitive": false}
+{"pattern": "\\bMS\\s*Project\\b", "skill": "MS Project", "case_sensitive": false}
+{"pattern": "\\bCI/CD\\b", "skill": "CI/CD", "case_sensitive": false}
+{"pattern": "\\bDevOps\\b", "skill": "DevOps", "case_sensitive": false}
+{"pattern": "\\bcloud\\s*infrastructure\\b", "skill": "Cloud Infrastructure", "case_sensitive": false}
+{"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+{"pattern": "\\bAzure\\b", "skill": "Azure", "case_sensitive": false}
+{"pattern": "\\bGCP\\b", "skill": "GCP", "case_sensitive": true}
+{"pattern": "\\bAPI\\s*integration\\b", "skill": "API Integration", "case_sensitive": false}
+{"pattern": "\\bmicroservices\\b", "skill": "Microservices", "case_sensitive": false}
+{"pattern": "\\bdata\\s*pipelines\\b", "skill": "Data Pipelines", "case_sensitive": false}
+{"pattern": "\\binfrastructure\\s*planning\\b", "skill": "Infrastructure Planning", "case_sensitive": false}
+{"pattern": "\\bcapacity\\s*planning\\b", "skill": "Capacity Planning", "case_sensitive": false}
+{"pattern": "\\bscalability\\b", "skill": "Scalability", "case_sensitive": false}
+{"pattern": "\\bperformance\\s*optimization\\b", "skill": "Performance Optimization", "case_sensitive": false}
+{"pattern": "\\bvendor\\s*management\\b", "skill": "Vendor Management", "case_sensitive": false}
+{"pattern": "\\bcontract\\s*negotiation\\b", "skill": "Contract Negotiation", "case_sensitive": false}
+{"pattern": "\\bbudget\\s*management\\b", "skill": "Budget Management", "case_sensitive": false}
+{"pattern": "\\bresource\\s*planning\\b", "skill": "Resource Planning", "case_sensitive": false}
+{"pattern": "\\bOKRs\\b", "skill": "OKRs", "case_sensitive": true}
+{"pattern": "\\bKPIs\\b", "skill": "KPIs", "case_sensitive": true}
+{"pattern": "\\bPgMP\\b", "skill": "PgMP", "case_sensitive": true}
+{"pattern": "\\bPMP\\b", "skill": "PMP", "case_sensitive": true}
+{"pattern": "\\bprocess\\s*improvement\\b", "skill": "Process Improvement", "case_sensitive": false}

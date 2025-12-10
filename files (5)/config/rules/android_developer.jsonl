@@ -1,0 +1,50 @@
+{"pattern": "\\bAndroid\\b", "skill": "Android", "case_sensitive": false}
+{"pattern": "\\bAndroid\\s*development\\b", "skill": "Android Development", "case_sensitive": false}
+{"pattern": "\\bAndroid\\s*SDK\\b", "skill": "Android SDK", "case_sensitive": false}
+{"pattern": "\\bAndroid\\s*Studio\\b", "skill": "Android Studio", "case_sensitive": false}
+{"pattern": "\\bKotlin\\b", "skill": "Kotlin", "case_sensitive": false}
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bJetpack\\b", "skill": "Jetpack", "case_sensitive": false}
+{"pattern": "\\bJetpack\\s*Compose\\b", "skill": "Jetpack Compose", "case_sensitive": false}
+{"pattern": "\\bCompose\\b", "skill": "Jetpack Compose", "case_sensitive": false}
+{"pattern": "\\bMaterial\\s*Design\\b", "skill": "Material Design", "case_sensitive": false}
+{"pattern": "\\bMaterial\\s*3\\b", "skill": "Material 3", "case_sensitive": false}
+{"pattern": "\\bXML\\s*layouts\\b", "skill": "XML Layouts", "case_sensitive": false}
+{"pattern": "\\bConstraintLayout\\b", "skill": "ConstraintLayout", "case_sensitive": false}
+{"pattern": "\\bRecyclerView\\b", "skill": "RecyclerView", "case_sensitive": false}
+{"pattern": "\\bFragment\\b", "skill": "Fragments", "case_sensitive": false}
+{"pattern": "\\bActivity\\b", "skill": "Activities", "case_sensitive": false}
+{"pattern": "\\bViewModel\\b", "skill": "ViewModel", "case_sensitive": false}
+{"pattern": "\\bLiveData\\b", "skill": "LiveData", "case_sensitive": false}
+{"pattern": "\\bRoom\\b", "skill": "Room Database", "case_sensitive": false}
+{"pattern": "\\bRoom\\s*Database\\b", "skill": "Room Database", "case_sensitive": false}
+{"pattern": "\\bDataStore\\b", "skill": "DataStore", "case_sensitive": false}
+{"pattern": "\\bSharedPreferences\\b", "skill": "SharedPreferences", "case_sensitive": false}
+{"pattern": "\\bRetrofit\\b", "skill": "Retrofit", "case_sensitive": false}
+{"pattern": "\\bOkHttp\\b", "skill": "OkHttp", "case_sensitive": false}
+{"pattern": "\\bVolley\\b", "skill": "Volley", "case_sensitive": false}
+{"pattern": "\\bKtor\\b", "skill": "Ktor", "case_sensitive": false}
+{"pattern": "\\bDagger\\b", "skill": "Dagger", "case_sensitive": false}
+{"pattern": "\\bHilt\\b", "skill": "Hilt", "case_sensitive": false}
+{"pattern": "\\bKoin\\b", "skill": "Koin", "case_sensitive": false}
+{"pattern": "\\bdependency\\s*injection\\b", "skill": "Dependency Injection", "case_sensitive": false}
+{"pattern": "\\bCoroutines\\b", "skill": "Coroutines", "case_sensitive": false}
+{"pattern": "\\bKotlin\\s*Coroutines\\b", "skill": "Kotlin Coroutines", "case_sensitive": false}
+{"pattern": "\\bFlow\\b", "skill": "Kotlin Flow", "case_sensitive": false}
+{"pattern": "\\bRxJava\\b", "skill": "RxJava", "case_sensitive": false}
+{"pattern": "\\bRxKotlin\\b", "skill": "RxKotlin", "case_sensitive": false}
+{"pattern": "\\bMVVM\\b", "skill": "MVVM", "case_sensitive": true}
+{"pattern": "\\bMVP\\b", "skill": "MVP", "case_sensitive": true}
+{"pattern": "\\bMVI\\b", "skill": "MVI", "case_sensitive": true}
+{"pattern": "\\bClean\\s*Architecture\\b", "skill": "Clean Architecture", "case_sensitive": false}
+{"pattern": "\\bFirebase\\b", "skill": "Firebase", "case_sensitive": false}
+{"pattern": "\\bFirebase\\s*Cloud\\s*Messaging\\b", "skill": "Firebase Cloud Messaging", "case_sensitive": false}
+{"pattern": "\\bFCM\\b", "skill": "FCM", "case_sensitive": true}
+{"pattern": "\\bGoogle\\s*Play\\b", "skill": "Google Play", "case_sensitive": false}
+{"pattern": "\\bPlay\\s*Store\\b", "skill": "Play Store", "case_sensitive": false}
+{"pattern": "\\bProGuard\\b", "skill": "ProGuard", "case_sensitive": false}
+{"pattern": "\\bR8\\b", "skill": "R8", "case_sensitive": true}
+{"pattern": "\\bGradle\\b", "skill": "Gradle", "case_sensitive": false}
+{"pattern": "\\bunit\\s*testing\\b", "skill": "Unit Testing", "case_sensitive": false}
+{"pattern": "\\bEspresso\\b", "skill": "Espresso", "case_sensitive": false}
+{"pattern": "\\bMockito\\b", "skill": "Mockito", "case_sensitive": false}

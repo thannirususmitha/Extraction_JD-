@@ -1,0 +1,51 @@
+{"pattern": "\\boperations\\s*analysis\\b", "skill": "Operations Analysis", "case_sensitive": false}
+{"pattern": "\\boperations\\s*management\\b", "skill": "Operations Management", "case_sensitive": false}
+{"pattern": "\\bprocess\\s*improvement\\b", "skill": "Process Improvement", "case_sensitive": false}
+{"pattern": "\\bprocess\\s*optimization\\b", "skill": "Process Optimization", "case_sensitive": false}
+{"pattern": "\\bprocess\\s*mapping\\b", "skill": "Process Mapping", "case_sensitive": false}
+{"pattern": "\\bworkflow\\s*analysis\\b", "skill": "Workflow Analysis", "case_sensitive": false}
+{"pattern": "\\bworkflow\\s*optimization\\b", "skill": "Workflow Optimization", "case_sensitive": false}
+{"pattern": "\\bLean\\b", "skill": "Lean", "case_sensitive": false}
+{"pattern": "\\bSix\\s*Sigma\\b", "skill": "Six Sigma", "case_sensitive": false}
+{"pattern": "\\bLean\\s*Six\\s*Sigma\\b", "skill": "Lean Six Sigma", "case_sensitive": false}
+{"pattern": "\\bKaizen\\b", "skill": "Kaizen", "case_sensitive": false}
+{"pattern": "\\bcontinuous\\s*improvement\\b", "skill": "Continuous Improvement", "case_sensitive": false}
+{"pattern": "\\bDMAIC\\b", "skill": "DMAIC", "case_sensitive": true}
+{"pattern": "\\broot\\s*cause\\s*analysis\\b", "skill": "Root Cause Analysis", "case_sensitive": false}
+{"pattern": "\\b5\\s*Whys\\b", "skill": "5 Whys", "case_sensitive": false}
+{"pattern": "\\bfishbone\\s*diagram\\b", "skill": "Fishbone Diagram", "case_sensitive": false}
+{"pattern": "\\bPareto\\s*analysis\\b", "skill": "Pareto Analysis", "case_sensitive": false}
+{"pattern": "\\bsupply\\s*chain\\b", "skill": "Supply Chain", "case_sensitive": false}
+{"pattern": "\\bsupply\\s*chain\\s*management\\b", "skill": "Supply Chain Management", "case_sensitive": false}
+{"pattern": "\\binventory\\s*management\\b", "skill": "Inventory Management", "case_sensitive": false}
+{"pattern": "\\bdemand\\s*forecasting\\b", "skill": "Demand Forecasting", "case_sensitive": false}
+{"pattern": "\\bdemand\\s*planning\\b", "skill": "Demand Planning", "case_sensitive": false}
+{"pattern": "\\bcapacity\\s*planning\\b", "skill": "Capacity Planning", "case_sensitive": false}
+{"pattern": "\\bresource\\s*planning\\b", "skill": "Resource Planning", "case_sensitive": false}
+{"pattern": "\\bKPI\\b", "skill": "KPI", "case_sensitive": true}
+{"pattern": "\\bkey\\s*performance\\s*indicator\\b", "skill": "Key Performance Indicator", "case_sensitive": false}
+{"pattern": "\\bmetrics\\b", "skill": "Metrics", "case_sensitive": false}
+{"pattern": "\\bdashboard\\b", "skill": "Dashboard", "case_sensitive": false}
+{"pattern": "\\breporting\\b", "skill": "Reporting", "case_sensitive": false}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bSAP\\b", "skill": "SAP", "case_sensitive": true}
+{"pattern": "\\bOracle\\b", "skill": "Oracle", "case_sensitive": false}
+{"pattern": "\\bERP\\b", "skill": "ERP", "case_sensitive": true}
+{"pattern": "\\benterprise\\s*resource\\s*planning\\b", "skill": "Enterprise Resource Planning", "case_sensitive": false}
+{"pattern": "\\bdata\\s*analysis\\b", "skill": "Data Analysis", "case_sensitive": false}
+{"pattern": "\\bstatistical\\s*analysis\\b", "skill": "Statistical Analysis", "case_sensitive": false}
+{"pattern": "\\bcost\\s*analysis\\b", "skill": "Cost Analysis", "case_sensitive": false}
+{"pattern": "\\bcost\\s*reduction\\b", "skill": "Cost Reduction", "case_sensitive": false}
+{"pattern": "\\befficiency\\b", "skill": "Efficiency", "case_sensitive": false}
+{"pattern": "\\bproductivity\\b", "skill": "Productivity", "case_sensitive": false}
+{"pattern": "\\bautomation\\b", "skill": "Automation", "case_sensitive": false}
+{"pattern": "\\bRPA\\b", "skill": "RPA", "case_sensitive": true}
+{"pattern": "\\brobotic\\s*process\\s*automation\\b", "skill": "Robotic Process Automation", "case_sensitive": false}
+{"pattern": "\\bUiPath\\b", "skill": "UiPath", "case_sensitive": false}
+{"pattern": "\\bBlue\\s*Prism\\b", "skill": "Blue Prism", "case_sensitive": false}
+{"pattern": "\\bVisio\\b", "skill": "Visio", "case_sensitive": false}
+{"pattern": "\\bLucidchart\\b", "skill": "Lucidchart", "case_sensitive": false}

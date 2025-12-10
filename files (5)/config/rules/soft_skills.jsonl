@@ -1,0 +1,25 @@
+{"pattern": "\\bcommunication\\b", "skill": "Communication", "case_sensitive": false}
+{"pattern": "\\bteamwork\\b", "skill": "Teamwork", "case_sensitive": false}
+{"pattern": "\\bteam\\s*player\\b", "skill": "Team Player", "case_sensitive": false}
+{"pattern": "\\bleadership\\b", "skill": "Leadership", "case_sensitive": false}
+{"pattern": "\\bproblem\\s*solving\\b", "skill": "Problem Solving", "case_sensitive": false}
+{"pattern": "\\bcritical\\s*thinking\\b", "skill": "Critical Thinking", "case_sensitive": false}
+{"pattern": "\\btime\\s*management\\b", "skill": "Time Management", "case_sensitive": false}
+{"pattern": "\\bproject\\s*management\\b", "skill": "Project Management", "case_sensitive": false}
+{"pattern": "\\bstakeholder\\s*management\\b", "skill": "Stakeholder Management", "case_sensitive": false}
+{"pattern": "\\bdocumentation\\b", "skill": "Documentation", "case_sensitive": false}
+{"pattern": "\\bpresentation\\b", "skill": "Presentation", "case_sensitive": false}
+{"pattern": "\\bnegotiation\\b", "skill": "Negotiation", "case_sensitive": false}
+{"pattern": "\\bconflict\\s*resolution\\b", "skill": "Conflict Resolution", "case_sensitive": false}
+{"pattern": "\\bmentoring\\b", "skill": "Mentoring", "case_sensitive": false}
+{"pattern": "\\bcoaching\\b", "skill": "Coaching", "case_sensitive": false}
+{"pattern": "\\bcollaboration\\b", "skill": "Collaboration", "case_sensitive": false}
+{"pattern": "\\badaptability\\b", "skill": "Adaptability", "case_sensitive": false}
+{"pattern": "\\bflexibility\\b", "skill": "Flexibility", "case_sensitive": false}
+{"pattern": "\\bcreativity\\b", "skill": "Creativity", "case_sensitive": false}
+{"pattern": "\\battention\\s*to\\s*detail\\b", "skill": "Attention to Detail", "case_sensitive": false}
+{"pattern": "\\banalytical\\s*skills\\b", "skill": "Analytical Skills", "case_sensitive": false}
+{"pattern": "\\borganizational\\s*skills\\b", "skill": "Organizational Skills", "case_sensitive": false}
+{"pattern": "\\bAgile\\b", "skill": "Agile", "case_sensitive": false}
+{"pattern": "\\bScrum\\b", "skill": "Scrum", "case_sensitive": false}
+{"pattern": "\\bKanban\\b", "skill": "Kanban", "case_sensitive": false}

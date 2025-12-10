@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "description": "Initial simplified rules template - extend this for custom skill extraction",
+  "last_updated": "2025-01-01",
+  
+  "instructions": {
+    "how_to_add_rules": "Add new rules under the appropriate category in the 'categories' section",
+    "rule_format": {
+      "pattern": "Regular expression pattern to match (use \\b for word boundaries)",
+      "skill": "The normalized skill name to extract",
+      "case_sensitive": "Boolean - whether matching should be case sensitive"
+    },
+    "example": {
+      "pattern": "\\bPython\\b",
+      "skill": "Python",
+      "case_sensitive": false
+    }
+  },
+  
+  "categories": {
+    "programming_languages": {
+      "description": "Add programming languages here",
+      "rules": [
+        {"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false},
+        {"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false},
+        {"pattern": "\\bJavaScript\\b", "skill": "JavaScript", "case_sensitive": false},
+        {"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+      ]
+    },
+    
+    "frameworks": {
+      "description": "Add frameworks and libraries here",
+      "rules": [
+        {"pattern": "\\bReact\\b", "skill": "React", "case_sensitive": false},
+        {"pattern": "\\bNode\\.js\\b", "skill": "Node.js", "case_sensitive": false},
+        {"pattern": "\\bDjango\\b", "skill": "Django", "case_sensitive": false}
+      ]
+    },
+    
+    "tools": {
+      "description": "Add tools and platforms here",
+      "rules": [
+        {"pattern": "\\bDocker\\b", "skill": "Docker", "case_sensitive": false},
+        {"pattern": "\\bGit\\b", "skill": "Git", "case_sensitive": false},
+        {"pattern": "\\bAWS\\b", "skill": "AWS", "case_sensitive": true}
+      ]
+    },
+    
+    "custom": {
+      "description": "Add your custom rules here",
+      "rules": []
+    }
+  },
+  
+  "global_settings": {
+    "default_case_sensitive": false,
+    "remove_duplicates": true,
+    "normalize_skills": true
+  }
+}

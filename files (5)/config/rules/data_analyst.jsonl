@@ -1,0 +1,32 @@
+{"pattern": "\\bdata\\s*analyst\\b", "skill": "Data Analyst", "case_sensitive": false}
+{"pattern": "\\bdata\\s*analysis\\b", "skill": "Data Analysis", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bR\\b", "skill": "R", "case_sensitive": true}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Sheets\\b", "skill": "Google Sheets", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bPowerBI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bLooker\\b", "skill": "Looker", "case_sensitive": false}
+{"pattern": "\\bMetabase\\b", "skill": "Metabase", "case_sensitive": false}
+{"pattern": "\\bQlik\\b", "skill": "Qlik", "case_sensitive": false}
+{"pattern": "\\bdata\\s*visualization\\b", "skill": "Data Visualization", "case_sensitive": false}
+{"pattern": "\\bdata\\s*cleaning\\b", "skill": "Data Cleaning", "case_sensitive": false}
+{"pattern": "\\breporting\\b", "skill": "Reporting", "case_sensitive": false}
+{"pattern": "\\bdashboard\\b", "skill": "Dashboard", "case_sensitive": false}
+{"pattern": "\\bBI\\b", "skill": "Business Intelligence", "case_sensitive": true}
+{"pattern": "\\bbusiness\\s*intelligence\\b", "skill": "Business Intelligence", "case_sensitive": false}
+{"pattern": "\\bKPI\\b", "skill": "KPI", "case_sensitive": true}
+{"pattern": "\\bmetrics\\b", "skill": "Metrics", "case_sensitive": false}
+{"pattern": "\\bdata\\s*mining\\b", "skill": "Data Mining", "case_sensitive": false}
+{"pattern": "\\bstatistical\\s*analysis\\b", "skill": "Statistical Analysis", "case_sensitive": false}
+{"pattern": "\\btrend\\s*analysis\\b", "skill": "Trend Analysis", "case_sensitive": false}
+{"pattern": "\\bMySQL\\b", "skill": "MySQL", "case_sensitive": false}
+{"pattern": "\\bPostgreSQL\\b", "skill": "PostgreSQL", "case_sensitive": false}
+{"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false}
+{"pattern": "\\bVLOOKUP\\b", "skill": "VLOOKUP", "case_sensitive": false}
+{"pattern": "\\bpivot\\s*table\\b", "skill": "Pivot Tables", "case_sensitive": false}
+{"pattern": "\\bDAX\\b", "skill": "DAX", "case_sensitive": true}
+{"pattern": "\\bM\\s*Query\\b", "skill": "M Query", "case_sensitive": false}

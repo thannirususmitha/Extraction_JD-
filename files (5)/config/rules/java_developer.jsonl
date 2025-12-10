@@ -1,0 +1,40 @@
+{"pattern": "\\bJava\\b", "skill": "Java", "case_sensitive": false}
+{"pattern": "\\bSpring\\b", "skill": "Spring", "case_sensitive": false}
+{"pattern": "\\bSpring\\s*Boot\\b", "skill": "Spring Boot", "case_sensitive": false}
+{"pattern": "\\bHibernate\\b", "skill": "Hibernate", "case_sensitive": false}
+{"pattern": "\\bJPA\\b", "skill": "JPA", "case_sensitive": true}
+{"pattern": "\\bMaven\\b", "skill": "Maven", "case_sensitive": false}
+{"pattern": "\\bGradle\\b", "skill": "Gradle", "case_sensitive": false}
+{"pattern": "\\bJUnit\\b", "skill": "JUnit", "case_sensitive": false}
+{"pattern": "\\bMockito\\b", "skill": "Mockito", "case_sensitive": false}
+{"pattern": "\\bJDBC\\b", "skill": "JDBC", "case_sensitive": true}
+{"pattern": "\\bServlet\\b", "skill": "Servlet", "case_sensitive": false}
+{"pattern": "\\bJSP\\b", "skill": "JSP", "case_sensitive": true}
+{"pattern": "\\bJSF\\b", "skill": "JSF", "case_sensitive": true}
+{"pattern": "\\bStruts\\b", "skill": "Struts", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Tomcat\\b", "skill": "Apache Tomcat", "case_sensitive": false}
+{"pattern": "\\bTomcat\\b", "skill": "Tomcat", "case_sensitive": false}
+{"pattern": "\\bJBoss\\b", "skill": "JBoss", "case_sensitive": false}
+{"pattern": "\\bWildFly\\b", "skill": "WildFly", "case_sensitive": false}
+{"pattern": "\\bWebLogic\\b", "skill": "WebLogic", "case_sensitive": false}
+{"pattern": "\\bWebSphere\\b", "skill": "WebSphere", "case_sensitive": false}
+{"pattern": "\\bJava\\s*EE\\b", "skill": "Java EE", "case_sensitive": false}
+{"pattern": "\\bJ2EE\\b", "skill": "J2EE", "case_sensitive": true}
+{"pattern": "\\bJakarta\\s*EE\\b", "skill": "Jakarta EE", "case_sensitive": false}
+{"pattern": "\\bJMS\\b", "skill": "JMS", "case_sensitive": true}
+{"pattern": "\\bEJB\\b", "skill": "EJB", "case_sensitive": true}
+{"pattern": "\\bJAX-RS\\b", "skill": "JAX-RS", "case_sensitive": true}
+{"pattern": "\\bJAX-WS\\b", "skill": "JAX-WS", "case_sensitive": true}
+{"pattern": "\\bLombok\\b", "skill": "Lombok", "case_sensitive": false}
+{"pattern": "\\bLog4j\\b", "skill": "Log4j", "case_sensitive": false}
+{"pattern": "\\bSLF4J\\b", "skill": "SLF4J", "case_sensitive": true}
+{"pattern": "\\bJackson\\b", "skill": "Jackson", "case_sensitive": false}
+{"pattern": "\\bGson\\b", "skill": "Gson", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Kafka\\b", "skill": "Apache Kafka", "case_sensitive": false}
+{"pattern": "\\bKafka\\b", "skill": "Kafka", "case_sensitive": false}
+{"pattern": "\\bMicroservices\\b", "skill": "Microservices", "case_sensitive": false}
+{"pattern": "\\bREST\\s*API\\b", "skill": "REST API", "case_sensitive": false}
+{"pattern": "\\bRESTful\\b", "skill": "RESTful", "case_sensitive": false}
+{"pattern": "\\bSOAP\\b", "skill": "SOAP", "case_sensitive": true}
+{"pattern": "\\bSwagger\\b", "skill": "Swagger", "case_sensitive": false}
+{"pattern": "\\bOpenAPI\\b", "skill": "OpenAPI", "case_sensitive": false}

@@ -1,0 +1,40 @@
+{"pattern": "\\bdata\\s*scientist\\b", "skill": "Data Scientist", "case_sensitive": false}
+{"pattern": "\\bdata\\s*science\\b", "skill": "Data Science", "case_sensitive": false}
+{"pattern": "\\bstatistics\\b", "skill": "Statistics", "case_sensitive": false}
+{"pattern": "\\bstatistical\\s*analysis\\b", "skill": "Statistical Analysis", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bR\\b", "skill": "R", "case_sensitive": true}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"pattern": "\\bPandas\\b", "skill": "Pandas", "case_sensitive": false}
+{"pattern": "\\bNumPy\\b", "skill": "NumPy", "case_sensitive": false}
+{"pattern": "\\bSciPy\\b", "skill": "SciPy", "case_sensitive": false}
+{"pattern": "\\bScikit-Learn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"pattern": "\\bsklearn\\b", "skill": "Scikit-Learn", "case_sensitive": false}
+{"pattern": "\\bMatplotlib\\b", "skill": "Matplotlib", "case_sensitive": false}
+{"pattern": "\\bSeaborn\\b", "skill": "Seaborn", "case_sensitive": false}
+{"pattern": "\\bPlotly\\b", "skill": "Plotly", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bdata\\s*visualization\\b", "skill": "Data Visualization", "case_sensitive": false}
+{"pattern": "\\bdata\\s*cleaning\\b", "skill": "Data Cleaning", "case_sensitive": false}
+{"pattern": "\\bdata\\s*wrangling\\b", "skill": "Data Wrangling", "case_sensitive": false}
+{"pattern": "\\bEDA\\b", "skill": "EDA", "case_sensitive": true}
+{"pattern": "\\bexploratory\\s*data\\s*analysis\\b", "skill": "Exploratory Data Analysis", "case_sensitive": false}
+{"pattern": "\\bfeature\\s*engineering\\b", "skill": "Feature Engineering", "case_sensitive": false}
+{"pattern": "\\bA/B\\s*testing\\b", "skill": "A/B Testing", "case_sensitive": false}
+{"pattern": "\\bhypothesis\\s*testing\\b", "skill": "Hypothesis Testing", "case_sensitive": false}
+{"pattern": "\\bregression\\b", "skill": "Regression", "case_sensitive": false}
+{"pattern": "\\bclassification\\b", "skill": "Classification", "case_sensitive": false}
+{"pattern": "\\bclustering\\b", "skill": "Clustering", "case_sensitive": false}
+{"pattern": "\\btime\\s*series\\b", "skill": "Time Series", "case_sensitive": false}
+{"pattern": "\\bpredictive\\s*modeling\\b", "skill": "Predictive Modeling", "case_sensitive": false}
+{"pattern": "\\bpredictive\\s*analytics\\b", "skill": "Predictive Analytics", "case_sensitive": false}
+{"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false}
+{"pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+{"pattern": "\\bJupyter\\b", "skill": "Jupyter", "case_sensitive": false}
+{"pattern": "\\bDatabricks\\b", "skill": "Databricks", "case_sensitive": false}
+{"pattern": "\\bSAS\\b", "skill": "SAS", "case_sensitive": true}
+{"pattern": "\\bSPSS\\b", "skill": "SPSS", "case_sensitive": true}
+{"pattern": "\\bMATLAB\\b", "skill": "MATLAB", "case_sensitive": false}

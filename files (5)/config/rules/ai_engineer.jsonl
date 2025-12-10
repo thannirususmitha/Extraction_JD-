@@ -1,0 +1,52 @@
+{"pattern": "\\bAI\\s*engineer\\b", "skill": "AI Engineer", "case_sensitive": false}
+{"pattern": "\\bartificial\\s*intelligence\\b", "skill": "Artificial Intelligence", "case_sensitive": false}
+{"pattern": "\\bmachine\\s*learning\\b", "skill": "Machine Learning", "case_sensitive": false}
+{"pattern": "\\bdeep\\s*learning\\b", "skill": "Deep Learning", "case_sensitive": false}
+{"pattern": "\\bneural\\s*network\\b", "skill": "Neural Networks", "case_sensitive": false}
+{"pattern": "\\bLLM\\b", "skill": "LLM", "case_sensitive": true}
+{"pattern": "\\blarge\\s*language\\s*model\\b", "skill": "Large Language Model", "case_sensitive": false}
+{"pattern": "\\bGPT\\b", "skill": "GPT", "case_sensitive": true}
+{"pattern": "\\bChatGPT\\b", "skill": "ChatGPT", "case_sensitive": false}
+{"pattern": "\\bOpenAI\\b", "skill": "OpenAI", "case_sensitive": false}
+{"pattern": "\\bClaude\\b", "skill": "Claude", "case_sensitive": false}
+{"pattern": "\\bAnthropic\\b", "skill": "Anthropic", "case_sensitive": false}
+{"pattern": "\\bLLaMA\\b", "skill": "LLaMA", "case_sensitive": false}
+{"pattern": "\\bMistral\\b", "skill": "Mistral", "case_sensitive": false}
+{"pattern": "\\bGemini\\b", "skill": "Gemini", "case_sensitive": false}
+{"pattern": "\\bprompt\\s*engineering\\b", "skill": "Prompt Engineering", "case_sensitive": false}
+{"pattern": "\\bRAG\\b", "skill": "RAG", "case_sensitive": true}
+{"pattern": "\\bretrieval\\s*augmented\\s*generation\\b", "skill": "Retrieval Augmented Generation", "case_sensitive": false}
+{"pattern": "\\bLangChain\\b", "skill": "LangChain", "case_sensitive": false}
+{"pattern": "\\bLlamaIndex\\b", "skill": "LlamaIndex", "case_sensitive": false}
+{"pattern": "\\bvector\\s*database\\b", "skill": "Vector Database", "case_sensitive": false}
+{"pattern": "\\bPinecone\\b", "skill": "Pinecone", "case_sensitive": false}
+{"pattern": "\\bWeaviate\\b", "skill": "Weaviate", "case_sensitive": false}
+{"pattern": "\\bChroma\\b", "skill": "Chroma", "case_sensitive": false}
+{"pattern": "\\bMilvus\\b", "skill": "Milvus", "case_sensitive": false}
+{"pattern": "\\bembeddings\\b", "skill": "Embeddings", "case_sensitive": false}
+{"pattern": "\\bfine-tuning\\b", "skill": "Fine-Tuning", "case_sensitive": false}
+{"pattern": "\\btransfer\\s*learning\\b", "skill": "Transfer Learning", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bPyTorch\\b", "skill": "PyTorch", "case_sensitive": false}
+{"pattern": "\\bTensorFlow\\b", "skill": "TensorFlow", "case_sensitive": false}
+{"pattern": "\\bKeras\\b", "skill": "Keras", "case_sensitive": false}
+{"pattern": "\\bHugging\\s*Face\\b", "skill": "Hugging Face", "case_sensitive": false}
+{"pattern": "\\bTransformers\\b", "skill": "Transformers", "case_sensitive": false}
+{"pattern": "\\bBERT\\b", "skill": "BERT", "case_sensitive": true}
+{"pattern": "\\bNLP\\b", "skill": "NLP", "case_sensitive": true}
+{"pattern": "\\bnatural\\s*language\\s*processing\\b", "skill": "Natural Language Processing", "case_sensitive": false}
+{"pattern": "\\bcomputer\\s*vision\\b", "skill": "Computer Vision", "case_sensitive": false}
+{"pattern": "\\bOpenCV\\b", "skill": "OpenCV", "case_sensitive": false}
+{"pattern": "\\bYOLO\\b", "skill": "YOLO", "case_sensitive": true}
+{"pattern": "\\bimage\\s*classification\\b", "skill": "Image Classification", "case_sensitive": false}
+{"pattern": "\\bobject\\s*detection\\b", "skill": "Object Detection", "case_sensitive": false}
+{"pattern": "\\bMLOps\\b", "skill": "MLOps", "case_sensitive": false}
+{"pattern": "\\bMLflow\\b", "skill": "MLflow", "case_sensitive": false}
+{"pattern": "\\bKubeflow\\b", "skill": "Kubeflow", "case_sensitive": false}
+{"pattern": "\\bSageMaker\\b", "skill": "SageMaker", "case_sensitive": false}
+{"pattern": "\\bVertex\\s*AI\\b", "skill": "Vertex AI", "case_sensitive": false}
+{"pattern": "\\bAzure\\s*ML\\b", "skill": "Azure ML", "case_sensitive": false}
+{"pattern": "\\bmodel\\s*deployment\\b", "skill": "Model Deployment", "case_sensitive": false}
+{"pattern": "\\bmodel\\s*serving\\b", "skill": "Model Serving", "case_sensitive": false}
+{"pattern": "\\bAI\\s*ethics\\b", "skill": "AI Ethics", "case_sensitive": false}
+{"pattern": "\\bresponsible\\s*AI\\b", "skill": "Responsible AI", "case_sensitive": false}

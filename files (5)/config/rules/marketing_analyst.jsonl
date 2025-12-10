@@ -1,0 +1,50 @@
+{"pattern": "\\bmarketing\\s*analytics\\b", "skill": "Marketing Analytics", "case_sensitive": false}
+{"pattern": "\\bmarketing\\s*analysis\\b", "skill": "Marketing Analysis", "case_sensitive": false}
+{"pattern": "\\bdigital\\s*marketing\\b", "skill": "Digital Marketing", "case_sensitive": false}
+{"pattern": "\\bmarketing\\s*strategy\\b", "skill": "Marketing Strategy", "case_sensitive": false}
+{"pattern": "\\bcampaign\\s*analysis\\b", "skill": "Campaign Analysis", "case_sensitive": false}
+{"pattern": "\\bcampaign\\s*management\\b", "skill": "Campaign Management", "case_sensitive": false}
+{"pattern": "\\bROI\\s*analysis\\b", "skill": "ROI Analysis", "case_sensitive": false}
+{"pattern": "\\bmarketing\\s*ROI\\b", "skill": "Marketing ROI", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Analytics\\b", "skill": "Google Analytics", "case_sensitive": false}
+{"pattern": "\\bGA4\\b", "skill": "GA4", "case_sensitive": true}
+{"pattern": "\\bAdobe\\s*Analytics\\b", "skill": "Adobe Analytics", "case_sensitive": false}
+{"pattern": "\\bMixpanel\\b", "skill": "Mixpanel", "case_sensitive": false}
+{"pattern": "\\bAmplitude\\b", "skill": "Amplitude", "case_sensitive": false}
+{"pattern": "\\bSEO\\b", "skill": "SEO", "case_sensitive": true}
+{"pattern": "\\bsearch\\s*engine\\s*optimization\\b", "skill": "Search Engine Optimization", "case_sensitive": false}
+{"pattern": "\\bSEM\\b", "skill": "SEM", "case_sensitive": true}
+{"pattern": "\\bPPC\\b", "skill": "PPC", "case_sensitive": true}
+{"pattern": "\\bpay-per-click\\b", "skill": "Pay-Per-Click", "case_sensitive": false}
+{"pattern": "\\bGoogle\\s*Ads\\b", "skill": "Google Ads", "case_sensitive": false}
+{"pattern": "\\bFacebook\\s*Ads\\b", "skill": "Facebook Ads", "case_sensitive": false}
+{"pattern": "\\bMeta\\s*Ads\\b", "skill": "Meta Ads", "case_sensitive": false}
+{"pattern": "\\bLinkedIn\\s*Ads\\b", "skill": "LinkedIn Ads", "case_sensitive": false}
+{"pattern": "\\bsocial\\s*media\\s*analytics\\b", "skill": "Social Media Analytics", "case_sensitive": false}
+{"pattern": "\\bsocial\\s*media\\s*marketing\\b", "skill": "Social Media Marketing", "case_sensitive": false}
+{"pattern": "\\bemail\\s*marketing\\b", "skill": "Email Marketing", "case_sensitive": false}
+{"pattern": "\\bMailchimp\\b", "skill": "Mailchimp", "case_sensitive": false}
+{"pattern": "\\bHubSpot\\b", "skill": "HubSpot", "case_sensitive": false}
+{"pattern": "\\bMarketo\\b", "skill": "Marketo", "case_sensitive": false}
+{"pattern": "\\bSalesforce\\s*Marketing\\b", "skill": "Salesforce Marketing Cloud", "case_sensitive": false}
+{"pattern": "\\bCRM\\b", "skill": "CRM", "case_sensitive": true}
+{"pattern": "\\bSalesforce\\b", "skill": "Salesforce", "case_sensitive": false}
+{"pattern": "\\bcustomer\\s*segmentation\\b", "skill": "Customer Segmentation", "case_sensitive": false}
+{"pattern": "\\bmarket\\s*segmentation\\b", "skill": "Market Segmentation", "case_sensitive": false}
+{"pattern": "\\bA/B\\s*testing\\b", "skill": "A/B Testing", "case_sensitive": false}
+{"pattern": "\\bconversion\\s*rate\\s*optimization\\b", "skill": "Conversion Rate Optimization", "case_sensitive": false}
+{"pattern": "\\bCRO\\b", "skill": "CRO", "case_sensitive": true}
+{"pattern": "\\battribution\\s*modeling\\b", "skill": "Attribution Modeling", "case_sensitive": false}
+{"pattern": "\\bcustomer\\s*journey\\b", "skill": "Customer Journey Analysis", "case_sensitive": false}
+{"pattern": "\\bfunnel\\s*analysis\\b", "skill": "Funnel Analysis", "case_sensitive": false}
+{"pattern": "\\bchurn\\s*analysis\\b", "skill": "Churn Analysis", "case_sensitive": false}
+{"pattern": "\\bLTV\\b", "skill": "LTV", "case_sensitive": true}
+{"pattern": "\\bcustomer\\s*lifetime\\s*value\\b", "skill": "Customer Lifetime Value", "case_sensitive": false}
+{"pattern": "\\bCAC\\b", "skill": "CAC", "case_sensitive": true}
+{"pattern": "\\bcustomer\\s*acquisition\\s*cost\\b", "skill": "Customer Acquisition Cost", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": true}
+{"pattern": "\\bExcel\\b", "skill": "Excel", "case_sensitive": false}
+{"pattern": "\\bTableau\\b", "skill": "Tableau", "case_sensitive": false}
+{"pattern": "\\bPower\\s*BI\\b", "skill": "Power BI", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bR\\b", "skill": "R", "case_sensitive": true}

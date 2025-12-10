@@ -1,0 +1,41 @@
+{"pattern": "\\bdata\\s*engineer\\b", "skill": "Data Engineer", "case_sensitive": false}
+{"pattern": "\\bdata\\s*engineering\\b", "skill": "Data Engineering", "case_sensitive": false}
+{"pattern": "\\bETL\\b", "skill": "ETL", "case_sensitive": true}
+{"pattern": "\\bELT\\b", "skill": "ELT", "case_sensitive": true}
+{"pattern": "\\bdata\\s*pipeline\\b", "skill": "Data Pipeline", "case_sensitive": false}
+{"pattern": "\\bdata\\s*warehouse\\b", "skill": "Data Warehouse", "case_sensitive": false}
+{"pattern": "\\bdata\\s*warehousing\\b", "skill": "Data Warehousing", "case_sensitive": false}
+{"pattern": "\\bdata\\s*lake\\b", "skill": "Data Lake", "case_sensitive": false}
+{"pattern": "\\bdata\\s*modeling\\b", "skill": "Data Modeling", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Spark\\b", "skill": "Apache Spark", "case_sensitive": false}
+{"pattern": "\\bSpark\\b", "skill": "Spark", "case_sensitive": false}
+{"pattern": "\\bPySpark\\b", "skill": "PySpark", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Kafka\\b", "skill": "Apache Kafka", "case_sensitive": false}
+{"pattern": "\\bKafka\\b", "skill": "Kafka", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Airflow\\b", "skill": "Apache Airflow", "case_sensitive": false}
+{"pattern": "\\bAirflow\\b", "skill": "Airflow", "case_sensitive": false}
+{"pattern": "\\bDatabricks\\b", "skill": "Databricks", "case_sensitive": false}
+{"pattern": "\\bSnowflake\\b", "skill": "Snowflake", "case_sensitive": false}
+{"pattern": "\\bRedshift\\b", "skill": "Redshift", "case_sensitive": false}
+{"pattern": "\\bBigQuery\\b", "skill": "BigQuery", "case_sensitive": false}
+{"pattern": "\\bdbt\\b", "skill": "dbt", "case_sensitive": true}
+{"pattern": "\\bdata\\s*build\\s*tool\\b", "skill": "dbt", "case_sensitive": false}
+{"pattern": "\\bFivetran\\b", "skill": "Fivetran", "case_sensitive": false}
+{"pattern": "\\bTalend\\b", "skill": "Talend", "case_sensitive": false}
+{"pattern": "\\bInformatica\\b", "skill": "Informatica", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Hive\\b", "skill": "Apache Hive", "case_sensitive": false}
+{"pattern": "\\bHive\\b", "skill": "Hive", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Hadoop\\b", "skill": "Apache Hadoop", "case_sensitive": false}
+{"pattern": "\\bHadoop\\b", "skill": "Hadoop", "case_sensitive": false}
+{"pattern": "\\bHDFS\\b", "skill": "HDFS", "case_sensitive": true}
+{"pattern": "\\bApache\\s*Flink\\b", "skill": "Apache Flink", "case_sensitive": false}
+{"pattern": "\\bFlink\\b", "skill": "Flink", "case_sensitive": false}
+{"pattern": "\\bApache\\s*Beam\\b", "skill": "Apache Beam", "case_sensitive": false}
+{"pattern": "\\bPrefect\\b", "skill": "Prefect", "case_sensitive": false}
+{"pattern": "\\bDagster\\b", "skill": "Dagster", "case_sensitive": false}
+{"pattern": "\\bGreat\\s*Expectations\\b", "skill": "Great Expectations", "case_sensitive": false}
+{"pattern": "\\bdata\\s*quality\\b", "skill": "Data Quality", "case_sensitive": false}
+{"pattern": "\\bSQL\\b", "skill": "SQL", "case_sensitive": false}
+{"pattern": "\\bPython\\b", "skill": "Python", "case_sensitive": false}
+{"pattern": "\\bScala\\b", "skill": "Scala", "case_sensitive": false}
+{"pattern": "\\bIceberg\\b", "skill": "Apache Iceberg", "case_sensitive": false}
